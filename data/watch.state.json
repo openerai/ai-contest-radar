@@ -3181,8 +3181,133 @@
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd0RFY2ZEbE5SRWhJSVZXQTRPM2xyQmZMdXU3VnlSYkd1R0lkbGVXb3E5RldyMmFPSFZFQl9mZFo0V1gzR0doY3Ewek5BWHdPOGtXNlNzY1BQMU5QS3hZcGthMHJXd1JPUFM3UGJRbGZPNmRWeC1CMEh5MnJnSTR5TDJ0N1I4Y0paQUw4OWVjYW9pZ0VpbjlJRldlazcyd1Z2?oc=5": {
    "first": "2026-11-21",
    "brand": "news"
+  },
+  "https://www.artbreeder.com/contests/373896e72accff2cc4c03689d24f": {
+   "first": "2026-11-25",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://www.artbreeder.com/contests/3939c67f97f19fa46bd5adbfc87c": {
+   "first": "2026-11-25",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://www.artbreeder.com/contests/8a03eb851a4b9b44b33cff685a2f": {
+   "first": "2026-11-25",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://www.artbreeder.com/contests/9e1e9b2c84926042332993b48ce0": {
+   "first": "2026-11-25",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://civitai.com/articles/39478/twintails-day-second-coming-challenge": {
+   "first": "2026-11-25",
+   "brand": "Civitai",
+   "skipped": "noisy"
+  },
+  "https://pixai.art/contest/pixai-zundamon-collab": {
+   "first": "2026-11-25",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-anime-irl": {
+   "first": "2026-11-25",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-dark-gothic": {
+   "first": "2026-11-25",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-headwear-cutouts": {
+   "first": "2026-11-25",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-lets-go-skiing": {
+   "first": "2026-11-25",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-lets-wear-colored-tights": {
+   "first": "2026-11-25",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-obscure-amg": {
+   "first": "2026-11-25",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-open-back": {
+   "first": "2026-11-25",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-petite-bust": {
+   "first": "2026-11-25",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-santa-in-a-sea-of-red": {
+   "first": "2026-11-25",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-sugar-rush-sweet-imagination": {
+   "first": "2026-11-25",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-xmas-party": {
+   "first": "2026-11-25",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-yu-gi-oh-female-monster-card-theme": {
+   "first": "2026-11-25",
+   "brand": "PixAI"
+  },
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOG9jWFNYYzBUc05EQmtQQ3ZJcGdxcTNvZXBRc1UxWE95SFluUmdCcEZlWGlvd1NQTjZYZncyc2xpS1AyZC1yby1EdWdDNzk4QmZTS3g4MXM4SHJPdkVLZTZjV0VucjdKM2x5dTI3QS1zMHVodkhIbE1jMWRlVU42ZkhqSU5yVWE1V1FsOVdIRWRzeUFnVDVDdXFLeUhGM3F3b3R2UjhVUXNiN2NHN2NFSUEtLUVpNVdnSk5sOS1CSmZLQllobkE?oc=5": {
+   "first": "2026-11-25",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56VHk4dDBNNU05MG9kRzlzNWVNdFR6Y2hwNDhrRkxjYVFVMUwxSXJEbjRocXRjcHd5bEQ4Tm95Zy14ampJdHJOaGlmMEpJUkN3OFZfQjd4Vzk?oc=5": {
+   "first": "2026-11-25",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMEcxZ25MaVhkYXdsTlJ3M0twUTlqVk8weWd1bXEyZWVrUnlWNXUzZjdUZnhtZnJ5enRvVGIxQU9yX1AyVFliUGZOWGNYNnhpMFVJZ2tHLW9FdlZhWDRkdEZnVU14VC0xSDBZakVxZ01KdWJfX3dCLU9meGktc01aXzJBd2o5cFNKOU5RS2xWV21RUi1RaHJHUUdCbk91clNCY1pnenYyakgxdzlPeE9wQkVzdkt5ZDB6cC14YXNLLUZ6bUhmV3lCZFJaLUdnSWIyUWhsWGRzdzZaSE5KdHBjMkdrM0JfekFZcXhaRy1odVNvUTVNMlE2eWVTNWd5RjRjbm4yWA?oc=5": {
+   "first": "2026-11-25",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcnlfalRDTXhTYkIwVXdHRlY2b1dBLUhyTzVReGZjRWYtRFY5RFAzUGhCVHZtZ3lHNmJqLUFSZ1ZUdkZESUg5MGp4a19OSGM4Nk9UYzBZWEpjUGRQc3BhdHhuazU1NlJneG9qN29Ibk5MVGtyR205eEJYaVFqM0ZEam9EV2NWT1VhMnJXQVpR?oc=5": {
+   "first": "2026-11-25",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGV1BDZ3BqMTBFTlpyX09iUERNMV9DVEFBQ21EQzNnR1pKdmZxVVFkeDFOS0lJZVNWbnZyeGNOc2NpcFM3TGtKS1JzeTFpbWE0akpqUk10M0hYeDg?oc=5": {
+   "first": "2026-11-25",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PTEpzQVVHVkFIbDVOS1Y0WUczdUNUN0ZTdnlfZDdJbjZwemRiOEV5NEg2dGFiY3JOZFJvaXNsVmVVYWNfa2R2WDVYdzlGUklvY1lXSlRFSC1UWHJvZWkzQ1VIeWUweTNaeU9N?oc=5": {
+   "first": "2026-11-25",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTNndpZXNJYmplWEg4R1ZMVFhXWFZBNjBQd24tbjdpb1ZaSXYwZ1p4d2RnSGVsTW1RVXhvWnAwOU5sSG1ISnRYZ29zZ0pVUnU1S2lzVlFpbXVyTjc5WEd3WXJrQlhZZG1HQzUyeTR5MzFuQXVYWlE?oc=5": {
+   "first": "2026-11-25",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWXlWdHRRNFdFbm9EcDR0dHhHTXlTRDk5ellhNXV3UFE0ek9hek8yWk1WLVJsNVh0czNQWlU3djc2dVRuYWRNRmgwVHQ5SVdoYUM5VkZhTnVUd0lGS0hGRXNyYkxYQy1GSWNzOVQyZ3dEbFE2cnY2aGZtblZIaElfQlo4LUxtVDBoQTJCdDVXWUtfc0lwUXZjMnBqTTVFYWZWYndzbWt0NHJIUmhyUkIw?oc=5": {
+   "first": "2026-11-25",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcmhRX1VvSUlHdGQyOTN2Y3BmdEIwaVNUcXVaTzlTU25QNzI5VEtScVRGM1dpWlRZSEo0TmxuSFJUQUJKa2puTkJ0U2dvVDFaWmJ2TlZNLW9lZHVzYWZnYWw3VGVxZ0syV0JmUUVKSnM2cnhpempmdVVfRmJUbUQ0STdrUnBIcEpvRFZuTS1NTmowaVJt?oc=5": {
+   "first": "2026-11-25",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE45TVE3dEU0VVBzWi1rakFZbHBfYWVYYTNWbXR4SXNCQU51bzdlQm9tUm1WSDFxbm5HTUNETXY4STg1aU93RmNRVTlBdGYwRDFybDg1dnNsOXZRR1phbEhOUWFWcE9pQmF5dG45OEpRSjBHZmM?oc=5": {
+   "first": "2026-11-25",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YRUF4VG9RT3FVTEtSRWg1OVB2ajdpQmN1bE5wVlhVZXlOTVFuTTVVN3dTZWRhWlREb2Q0LW53aUhtaGM3TXROTmQyZFRYaWxZZnViai1ORmNXMi1fb0hJd1NoSjRLZkNvdklkOXpzdG9IOG8?oc=5": {
+   "first": "2026-11-25",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMjZUcDBkODAwaXRPZjdrRzlGd3V3MXhvUXBOYkhuMGdjSUJ2ODJoa2ZRbXJFRnN2T011UFh5WnQ3Y3o2SF9TdDcwQjNoOG5XSTViVks3dlpEXzdNcnd1WjhWREVuRGdjRXM4UE9vTkNDMUphTm9LcnVTYkV3SU9FdzFTQ2lrVHhmM3NxZm9CMW9EbUdVbFNVcEJCeFU1bzk4cHR3el80TllHSjFMZ3NTalh3YnZhUW1qVXlaUUtfZUJhaXFw?oc=5": {
+   "first": "2026-11-25",
+   "brand": "news"
   }
  },
- "updatedAt": "2026-11-21T02:06:07+00:00",
- "seenCount": 759
+ "updatedAt": "2026-11-25T04:05:18+00:00",
+ "seenCount": 789
 }
