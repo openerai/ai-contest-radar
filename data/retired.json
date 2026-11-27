@@ -258,6 +258,16 @@
    "reason": "dead",
    "why": "페이지 없음 (HTTP 404)",
    "cross": []
+  },
+  {
+   "id": "afc-svaiiff-korea-2026",
+   "title": "SVAIFF Korea 2026",
+   "url": "https://n.news.naver.com/mnews/article/029/0003054981",
+   "source": "aifilmcontests",
+   "retiredAt": "2026-11-27",
+   "reason": "ended",
+   "why": "페이지의 마지막 날짜가 2026-10-25 (이미 과거)",
+   "cross": []
   }
  ]
 }
