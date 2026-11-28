@@ -3306,8 +3306,108 @@
   "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMjZUcDBkODAwaXRPZjdrRzlGd3V3MXhvUXBOYkhuMGdjSUJ2ODJoa2ZRbXJFRnN2T011UFh5WnQ3Y3o2SF9TdDcwQjNoOG5XSTViVks3dlpEXzdNcnd1WjhWREVuRGdjRXM4UE9vTkNDMUphTm9LcnVTYkV3SU9FdzFTQ2lrVHhmM3NxZm9CMW9EbUdVbFNVcEJCeFU1bzk4cHR3el80TllHSjFMZ3NTalh3YnZhUW1qVXlaUUtfZUJhaXFw?oc=5": {
    "first": "2026-11-25",
    "brand": "news"
+  },
+  "https://www.artbreeder.com/contests/080f08d58b958e8f9b438aac9472": {
+   "first": "2026-11-28",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://www.artbreeder.com/contests/2e8f33c0d171e9055931b53e31e3": {
+   "first": "2026-11-28",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://www.artbreeder.com/contests/c383eaceddcf6708d7d249213ee2": {
+   "first": "2026-11-28",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://civitai.com/articles/39814/upcoming-changes-to-daily-challenges": {
+   "first": "2026-11-28",
+   "brand": "Civitai",
+   "skipped": "noisy"
+  },
+  "https://higgsfield.ai/community/rooms/contest-open-source": {
+   "first": "2026-11-28",
+   "brand": "Higgsfield"
+  },
+  "https://pixai.art/contest/user-a-magical-christmas-wedding": {
+   "first": "2026-11-28",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-failed-generations-memorial-festival": {
+   "first": "2026-11-28",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-find-miumi": {
+   "first": "2026-11-28",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-keqings-birthday-day-off": {
+   "first": "2026-11-28",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-lets-put-your-fave-on-a-motorcycle": {
+   "first": "2026-11-28",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-linnea-s-diary": {
+   "first": "2026-11-28",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-remembering-komaiko-beach-with-my-favorite": {
+   "first": "2026-11-28",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-the-guardians-of-the-seasons": {
+   "first": "2026-11-28",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-winter-fashion-show": {
+   "first": "2026-11-28",
+   "brand": "PixAI"
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40VFRjTVhuQ1I0R2tKTnFTemU5UzdUdWdDX3hfcnJnRWMtdmtHSW9wX0NaMWxoX25uREpWUFBTZV9uUWtOamZIS0dLZi1MREtVdVFMZVZFeHFNY0tsZy1ZRFBHZS0?oc=5": {
+   "first": "2026-11-28",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNXVsU0RqTFZCazN3WDdsT3QzSXBCbHRORm5Hc19MbGZNVHhxMjh1cXlvTnVvdjBWeGxySmIxVEJZVjlfRnJCaV9uenZtTlB4QncwbGFyZ0VnU0hUeFdZdnVadWJkOEpSNVFYcDFyWDc2ZHBDeGQ1OFcwd2hnRm1KQ0RpeE9vZw?oc=5": {
+   "first": "2026-11-28",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVWdLdWxZSkxGcjRYLTF6VXV3M0hnblpKSlllUnk3WGtrM0U1SnJ3X1ZCWXlyWmNzY2Y4a3ZNb0VjdHN5NU5DV1N3US1BdENjWmFsaTlTUzJwSWo2blFibmRFZGgtOVBNY0lOOGNNOXpBSFJ4LV80MGVKeG5DSVAza2x3OFh1NS1lN2dHU0ZJekFTR2ljRmJPZ0U3VUdjV0pVdHYzdTdxVzhMZlJjNTFlQmltMGxENGdESnc?oc=5": {
+   "first": "2026-11-28",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE93T19HbXFJWG15UlFnM0VrSjFIUG82ajQ3dDZBRElFR2hXRHU5R3BMWURFTUlBTmcwbmJxTjk4dzZJQzZydmNhdnAyTzFlLUFvZGg3TXRqOFBxZTZfWXFqTjczNDlIWTkzcnV30gFvQVVfeXFMTzFraTFLYmNCVzJncXg4R1VGQlFCbEpGR0YySWw4aEdETkRkcnFUemFIRGhUQW94TC1ocmI0SW9EUGllNVdIUXVCTFJOdFlUVFJ1c2JoOFBaeWdnVUpFaGZTQ1IyVURuNFRxS2RGZGFN?oc=5": {
+   "first": "2026-11-28",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KWC1OWndVZzhXZjZwZEQ0UFdjUFpPU1BQMV92UTR2SGJNQjZDS2s5THU3ZnpfOF9ubVZ3eDdYV0hfQ0g3WUt6bWtzeW5xSVBvSjh1ZzB3Sm1jVXd2aFF1TWpiTDBxQXVnWnfSAW5BVV95cUxPbDk4dDdQS2JOZjVSS0t0dXJXczlOX2EyS09vVzFIOC1RWEZVS2VwTXpOUnQ5SzlyTjRGNFJwN29nOU9JX1NVNEFqVzZoX1EwVTJmNjZXYzNWaldILW1peGFCRHUwQVRkbEdQQUs5dw?oc=5": {
+   "first": "2026-11-28",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tTzl2TTNfbXJYRnlJUzI5LUFKUjJKckUtSFFxRkFSV0t4eXFtMU95b1hRemtPWUNpVEVpTS0xNFFYZmYwb2dJTzA1UXRrX1lYZWYxNg?oc=5": {
+   "first": "2026-11-28",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZU04OE9pUjNGSGxxdFBYVHlUWHpic2ctQXR1VllQYXE4MWh1MUlOTy1CSUFiRi1rbnlQeXpiQk1lc2lITmZlb3FYdk9qX21vRU51NmhfM0FKOGtCUy1kZVRlREhBeWxfOFhRaFNCVXM5VFpHX3VCNjg5ZVk5REx6YUR6STRaUE80QVFlX2NiRXNVdHBvdkRNX195Q2liY1VabTFGRWZOTjhCaGxPSkhTUmNqaFRmeG4xS090ckVKYU9idnN4cnJlNzBDR3cwR0ZweTBNZ0FaeDN2S0h4bWNB?oc=5": {
+   "first": "2026-11-28",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVXJFWHdOLUdodlNPeDJrcENmdk4tQTdETVlqeTNPeVY0eUJYWXBHX1NCVVY2RkM2NkFoOTExb2V6RDBXTzhEam4xd2RLWmlrMEh3c1R4MkxBMTdheFdiSl9vUnRZZVQzWkt6RFVrQk1OZ05tNTZpblY1WWdfLUI5S1dmNW5ra0dqZ3BkYW1kVklDdkJqVFdSWnR1VGFTajcxQW9IYXdWT2YtUzhoVDN0aA?oc=5": {
+   "first": "2026-11-28",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxPdnNoUl9IUTRFcjJLSnJwWUZsY01DeEVBTC1PektmcTJBamlOd0pHUGhaQVpvM3Z4eHQ0WHU1d3JOcHIzWlc3ZEptdTNkdmxBUWVIWHp6QU9ITTl1Zk5XNVJwUWozdllMeUhRV0FmZDJWVWFxbW41X2RQM09aZTI0SkJNVmw1cnRXa3QtanpTME0tMXBscGEwRVFZdXNLZw?oc=5": {
+   "first": "2026-11-28",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGE0ZGZyMVZLYmFsRWNPdk5DWTl0b0NzT0s2U0hpeEhzZFFadDFPS19pVFNqTDNLYnBjLXZSd0I3MDczc2ZHeVAxdGpPSGw4RmNEczFlZFEzYV9fbXVaaWNCVG9ZWGsycV94UTJaZm44a3dpMF9Hdzh0VnJoM3dteXpVdDRhX0VweGZCaXNtRlU5RmhWQjhtRWp3bWQyLXZ6UDlOM2V1RdIBrgFBVV95cUxOeVI5bWR2Ri1VYmE2XzVzcmgyYjdBbWZKWGVUS0VWcmRPREhPNXlYelJsdEtqdW1IcDVTT3NScnZWZXdKdEQ1b01ZdDhlTlpWNXUwNlMteHZtY2FIXzg3ZFpPeTA3bGRMNExVUzh2LTVSNWpRd2VnbDVya3FHUTJkalVtQWZJV0Q2eUY1SG1STG1tYUhZQlhwQ0pGMDRTOUZoS3pfeUhaSFVNSWNubGc?oc=5": {
+   "first": "2026-11-28",
+   "brand": "news"
   }
  },
- "updatedAt": "2026-11-25T04:05:18+00:00",
- "seenCount": 789
+ "updatedAt": "2026-11-28T03:11:45+00:00",
+ "seenCount": 813
 }
