@@ -2,15 +2,15 @@
    사람이 관리하는 값은 data/manual.*.json 에 넣고
    `python scripts/update_contests.py` 를 다시 실행하세요. */
 window.KR_DATA = {
- "generatedAt": "2026-11-27T03:32:46+00:00",
+ "generatedAt": "2026-11-29T01:55:51+00:00",
  "_meta": {
-  "autoCount": 87,
-  "finalCount": 73,
+  "autoCount": 83,
+  "finalCount": 69,
   "manualCount": 12,
   "bySource": {
    "manual": 6,
-   "linkareer": 60,
-   "wevity": 7
+   "linkareer": 55,
+   "wevity": 8
   },
   "warnings": [
    "인공지능팩토리 카드 114개 중 접수중 0건 (또는 파싱 실패)"
@@ -235,6 +235,63 @@ window.KR_DATA = {
    ]
   },
   {
+   "id": "linkareer-362183",
+   "title": "[한국체육산업개발(주)] 공공데이터 활용 경진대회",
+   "host": "한국체육산업개발(주)",
+   "hostType": "기타",
+   "cat": "해커톤·개발",
+   "start": "2026-11-04",
+   "deadline": "2026-12-01",
+   "prizeTotal": 6000000,
+   "prizeMin": null,
+   "prizeMax": null,
+   "prizeApprox": false,
+   "prizeBucket": "600만 원",
+   "topPrize": "시상규모 600만 원",
+   "who": "대상 제한 없음",
+   "whoType": "전국민",
+   "bonus": [],
+   "note": "링커리어 자동 수집. 접수 2026-11-04 ~ 2026-12-01. 공모분야 과학/공학 이메일 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
+   "url": "https://linkareer.com/activity/362183",
+   "tags": [
+    "과학",
+    "공학",
+    "이메일"
+   ],
+   "verify": [],
+   "source": "linkareer"
+  },
+  {
+   "id": "linkareer-364817",
+   "title": "2026 국가시범도시 AI 아이디어 · 기술 공모전",
+   "host": "국토교통부",
+   "hostType": "정부·공공",
+   "cat": "아이디어·기획",
+   "start": "2026-11-16",
+   "deadline": "2026-12-14",
+   "prizeTotal": 10000000,
+   "prizeMin": null,
+   "prizeMax": 10000000,
+   "prizeApprox": false,
+   "prizeBucket": "1000만 원",
+   "topPrize": "시상규모 1000만 원",
+   "who": "대상 제한 없음",
+   "whoType": "전국민",
+   "bonus": [],
+   "note": "링커리어 자동 수집. 접수 2026-11-16 ~ 2026-12-14. 공모분야 기획/아이디어 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
+   "url": "https://linkareer.com/activity/364817",
+   "tags": [
+    "기획",
+    "아이디어",
+    "홈페이지"
+   ],
+   "verify": [],
+   "source": "linkareer",
+   "alsoFrom": [
+    "wevity"
+   ]
+  },
+  {
    "id": "linkareer-367363",
    "title": "[YBM] 수능 영어 부스터 AI영상 공모전",
    "host": "주식회사 와이비엠",
@@ -376,33 +433,6 @@ window.KR_DATA = {
    "alsoFrom": [
     "linkareer"
    ]
-  },
-  {
-   "id": "linkareer-362183",
-   "title": "[한국체육산업개발(주)] 공공데이터 활용 경진대회",
-   "host": "한국체육산업개발(주)",
-   "hostType": "기타",
-   "cat": "해커톤·개발",
-   "start": "2026-11-04",
-   "deadline": "2026-12-01",
-   "prizeTotal": 6000000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "600만 원",
-   "topPrize": "시상규모 600만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-04 ~ 2026-12-01. 공모분야 과학/공학 이메일 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://linkareer.com/activity/362183",
-   "tags": [
-    "과학",
-    "공학",
-    "이메일"
-   ],
-   "verify": [],
-   "source": "linkareer"
   },
   {
    "id": "linkareer-367086",
@@ -925,36 +955,6 @@ window.KR_DATA = {
    "source": "linkareer"
   },
   {
-   "id": "linkareer-364817",
-   "title": "2026 국가시범도시 AI 아이디어 · 기술 공모전",
-   "host": "국토교통부",
-   "hostType": "정부·공공",
-   "cat": "아이디어·기획",
-   "start": "2026-11-16",
-   "deadline": "2026-12-14",
-   "prizeTotal": 10000000,
-   "prizeMin": null,
-   "prizeMax": 10000000,
-   "prizeApprox": false,
-   "prizeBucket": "1000만 원",
-   "topPrize": "시상규모 1000만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-16 ~ 2026-12-14. 공모분야 기획/아이디어 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://linkareer.com/activity/364817",
-   "tags": [
-    "기획",
-    "아이디어",
-    "홈페이지"
-   ],
-   "verify": [],
-   "source": "linkareer",
-   "alsoFrom": [
-    "wevity"
-   ]
-  },
-  {
    "id": "linkareer-363957",
    "title": "서울 로컬브랜드 AI 기반 콘텐츠 마케팅 공모전",
    "host": "한국에스엔에스인재개발원",
@@ -1329,33 +1329,6 @@ window.KR_DATA = {
    ]
   },
   {
-   "id": "linkareer-362189",
-   "title": "2026년 AI·디지털 활용 연구·선도학교 우수사례 공모전",
-   "host": "한국교육학술정보원",
-   "hostType": "정부·공공",
-   "cat": "아이디어·기획",
-   "start": "2026-11-04",
-   "deadline": "2026-11-27",
-   "prizeTotal": 10200000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "1020만 원",
-   "topPrize": "시상규모 1020만 원",
-   "who": "직장인/일반인",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-04 ~ 2026-11-27. 공모분야 기획/아이디어 문학/시나리오 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
-   "url": "https://linkareer.com/activity/362189",
-   "tags": [
-    "기획",
-    "아이디어",
-    "문학"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
    "id": "linkareer-362093",
    "title": "[부산과학기술대학교·KNN] 2026 부산 미래 직업·평생교육 AI 영상 공모전(~12.23)",
    "host": "위더스콘텐츠",
@@ -1455,33 +1428,6 @@ window.KR_DATA = {
    "bonus": [],
    "note": "링커리어 자동 수집. 접수 2026-10-30 ~ 2026-11-30. 공모분야 사진/영상/UCC 기획/아이디어 이메일 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
    "url": "https://www.videocon.io",
-   "tags": [
-    "사진",
-    "영상",
-    "UCC"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
-   "id": "linkareer-360570",
-   "title": "제6회 숏츠멘터리공모전 [AI시대, 기후기록]",
-   "host": "사단법인 지속가능월드네트워크",
-   "hostType": "기타",
-   "cat": "AI영상·콘텐츠",
-   "start": "2026-10-12",
-   "deadline": "2026-11-28",
-   "prizeTotal": 3000000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "300만 원",
-   "topPrize": "시상규모 300만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-10-12 ~ 2026-11-28. 공모분야 사진/영상/UCC 이메일 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://www.sdgsworld.net/",
    "tags": [
     "사진",
     "영상",
@@ -1632,60 +1578,6 @@ window.KR_DATA = {
    "source": "linkareer"
   },
   {
-   "id": "linkareer-359156",
-   "title": "2026 제2회 대한민국 AI 창조공모대전",
-   "host": "사단법인 한국창조미술협회",
-   "hostType": "정부·공공",
-   "cat": "AI 이미지·아트",
-   "start": "2026-11-23",
-   "deadline": "2026-11-27",
-   "prizeTotal": 1000000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "100만 원",
-   "topPrize": "시상규모 100만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-23 ~ 2026-11-27. 공모분야 디자인/순수미술/공예 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://koreaaiart.com/",
-   "tags": [
-    "디자인",
-    "순수미술",
-    "공예"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
-   "id": "linkareer-359011",
-   "title": "제2회 잠실 미디어아트 공모전",
-   "host": "서울시설공단",
-   "hostType": "지자체",
-   "cat": "AI영상·콘텐츠",
-   "start": "2026-10-26",
-   "deadline": "2026-11-27",
-   "prizeTotal": 11600000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "1160만 원",
-   "topPrize": "시상규모 1160만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-10-26 ~ 2026-11-27. 공모분야 기획/아이디어 디자인/순수미술/공예 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
-   "url": "https://linkareer.com/activity/359011",
-   "tags": [
-    "기획",
-    "아이디어",
-    "디자인"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
    "id": "linkareer-358358",
    "title": "2026 AI 플레이 콘텐츠 제작 공모전 공모전",
    "host": "중앙대학교",
@@ -1771,7 +1663,7 @@ window.KR_DATA = {
   },
   {
    "id": "wevity-112343",
-   "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
+   "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전 SPECIAL",
    "host": "(주)아캐인 / VIVID",
    "hostType": "기타",
    "cat": "AI영상·콘텐츠",
@@ -1880,35 +1772,6 @@ window.KR_DATA = {
    "source": "linkareer"
   },
   {
-   "id": "linkareer-364831",
-   "title": "TripPups AI Game Hackathon 2026",
-   "host": "Trip-Pups",
-   "hostType": "기타",
-   "cat": "해커톤·개발",
-   "start": "2026-11-16",
-   "deadline": "2026-11-28",
-   "prizeTotal": null,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": null,
-   "topPrize": "공고 확인 필요",
-   "who": "대학생, 직장인/일반인",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-16 ~ 2026-11-28. 공모분야 캐릭터/만화/게임 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://linkareer.com/activity/364831",
-   "tags": [
-    "캐릭터",
-    "만화",
-    "게임"
-   ],
-   "verify": [
-    "prize"
-   ],
-   "source": "linkareer"
-  },
-  {
    "id": "linkareer-364763",
    "title": "듀라텍스 몽그리귀마개 AI 사진, 영상 공모전",
    "host": "비타그램",
@@ -1975,7 +1838,7 @@ window.KR_DATA = {
   },
   {
    "id": "wevity-112589",
-   "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI 신규",
+   "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI SPECIAL",
    "host": "뉴테이크 / ㈜스튜디오프리윌루전(AI-Kive)",
    "hostType": "기타",
    "cat": "해커톤·개발",
@@ -1996,6 +1859,31 @@ window.KR_DATA = {
     "광고/마케팅",
     "논문/리포트",
     "웹/모바일/IT"
+   ],
+   "verify": [],
+   "source": "wevity"
+  },
+  {
+   "id": "wevity-112607",
+   "title": "제6회 WONDERCHILD 창의발명대회",
+   "host": "매일경제MBN & GIA 미네르바 바칼로레아",
+   "hostType": "기타",
+   "cat": "아이디어·기획",
+   "start": "2026-11-16",
+   "deadline": "2027-01-14",
+   "prizeTotal": null,
+   "prizeMin": null,
+   "prizeMax": 10000000,
+   "prizeApprox": true,
+   "prizeBucket": "1천만원이하",
+   "topPrize": "1등 100만원",
+   "who": "청소년, 어린이",
+   "whoType": "청소년·어린이",
+   "bonus": [],
+   "note": "위비티 자동 수집. 접수 2026-11-16 ~ 2027-01-14. 총상금 구간 1천만원이하.",
+   "url": "https://wonderchild.co.kr/",
+   "tags": [
+    "과학/공학"
    ],
    "verify": [],
    "source": "wevity"
@@ -2026,30 +1914,28 @@ window.KR_DATA = {
    "source": "wevity"
   },
   {
-   "id": "wevity-111837",
-   "title": "제2회 2026 대한민국 AI 창조공모대전",
-   "host": "한국창조미술협회",
+   "id": "wevity-112562",
+   "title": "2026년 제2회 충청권 SW중심대학 인공지능 활용 아이디어 공모전",
+   "host": "한국과학기술정보연구원 외",
    "hostType": "정부·공공",
-   "cat": "아이디어·기획",
-   "start": "2026-11-23",
-   "deadline": "2026-11-27",
+   "cat": "해커톤·개발",
+   "start": "2026-11-12",
+   "deadline": "2026-11-29",
    "prizeTotal": null,
    "prizeMin": null,
    "prizeMax": 10000000,
    "prizeApprox": true,
    "prizeBucket": "1천만원이하",
-   "topPrize": "총상금 1천만원이하",
-   "who": "제한없음",
+   "topPrize": "1등 70만원",
+   "who": "기타",
    "whoType": "전국민",
    "bonus": [],
-   "note": "위비티 자동 수집. 접수 2026-11-23 ~ 2026-11-27. 총상금 구간 1천만원이하.",
-   "url": "https://koreaaiart.com/",
+   "note": "위비티 자동 수집. 접수 2026-11-12 ~ 2026-11-29. 총상금 구간 1천만원이하.",
+   "url": "https://sw.cju.ac.kr/bbs/1/bbsctt/41?mn=38",
    "tags": [
-    "웹/모바일/IT"
+    "기획/아이디어"
    ],
-   "verify": [
-    "prize"
-   ],
+   "verify": [],
    "source": "wevity"
   },
   {
