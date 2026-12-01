@@ -2,17 +2,18 @@
    사람이 관리하는 값은 data/manual.*.json 에 넣고
    `python scripts/update_contests.py` 를 다시 실행하세요. */
 window.KR_DATA = {
- "generatedAt": "2026-11-29T01:55:51+00:00",
+ "generatedAt": "2026-12-01T09:46:12+00:00",
  "_meta": {
-  "autoCount": 83,
-  "finalCount": 69,
+  "autoCount": 68,
+  "finalCount": 57,
   "manualCount": 12,
   "bySource": {
    "manual": 6,
-   "linkareer": 55,
-   "wevity": 8
+   "linkareer": 44,
+   "wevity": 7
   },
   "warnings": [
+   "링커리어 18페이지에 Activity 0개",
    "인공지능팩토리 카드 114개 중 접수중 0건 (또는 파싱 실패)"
   ]
  },
@@ -173,66 +174,60 @@ window.KR_DATA = {
    "source": "manual"
   },
   {
-   "id": "linkareer-367499",
-   "title": "2026 AI·데이터 기반 융복합 기업가정신 아이디어 공모전",
-   "host": "포스텍 산업경영공학과",
+   "id": "linkareer-368061",
+   "title": "2026 AI 크리에이티브 챌린지 (AI CREATOR CHALLENGE)",
+   "host": "서울사이버대학교",
    "hostType": "기타",
-   "cat": "데이터·알고리즘",
-   "start": "2026-09-30",
-   "deadline": "2026-11-30",
-   "prizeTotal": 3300000,
-   "prizeMin": null,
-   "prizeMax": 10000000,
-   "prizeApprox": false,
-   "prizeBucket": "330만 원",
-   "topPrize": "시상규모 330만 원",
-   "who": "대학생",
-   "whoType": "대학생",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-09-30 ~ 2026-11-30. 공모분야 기획/아이디어 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://linkareer.com/activity/367499",
-   "tags": [
-    "기획",
-    "아이디어",
-    "홈페이지"
-   ],
-   "verify": [],
-   "source": "linkareer",
-   "alsoFrom": [
-    "wevity"
-   ]
-  },
-  {
-   "id": "linkareer-367472",
-   "title": "[서울특별시동부교육지원청] 2026년 서울교육 AI 활용 공모전",
-   "host": "서울특별시동부교육지원청",
-   "hostType": "지자체",
-   "cat": "AI 이미지·아트",
-   "start": "2026-11-16",
-   "deadline": "2026-12-11",
-   "prizeTotal": 1250000,
+   "cat": "AI영상·콘텐츠",
+   "start": "2026-11-04",
+   "deadline": "2026-12-06",
+   "prizeTotal": 2900000,
    "prizeMin": null,
    "prizeMax": null,
    "prizeApprox": false,
-   "prizeBucket": "125만 원",
-   "topPrize": "시상규모 125만 원",
-   "who": "직장인/일반인",
+   "prizeBucket": "290만 원",
+   "topPrize": "시상규모 290만 원",
+   "who": "대상 제한 없음",
    "whoType": "전국민",
    "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-16 ~ 2026-12-11. 공모분야 기획/아이디어 캐릭터/만화/게임 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
-   "url": "https://dbedu.sen.go.kr/index.jsp",
+   "note": "링커리어 자동 수집. 접수 2026-11-04 ~ 2026-12-06. 공모분야 사진/영상/UCC 디자인/순수미술/공예 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
+   "url": "https://linkareer.com/activity/368061",
    "tags": [
-    "기획",
-    "아이디어",
-    "캐릭터"
+    "사진",
+    "영상",
+    "UCC"
    ],
-   "verify": [
-    "prize"
+   "verify": [],
+   "source": "linkareer"
+  },
+  {
+   "id": "linkareer-368058",
+   "title": "[매일경제] 매경 AladdinX AI 창업경진대회 (총 상금 1,700만원)",
+   "host": "주식회사 고투엑스코리아",
+   "hostType": "기타",
+   "cat": "AI영상·콘텐츠",
+   "start": "2026-12-01",
+   "deadline": "2026-12-20",
+   "prizeTotal": 17000000,
+   "prizeMin": null,
+   "prizeMax": null,
+   "prizeApprox": false,
+   "prizeBucket": "1700만 원",
+   "topPrize": "시상규모 1700만 원",
+   "who": "대상 제한 없음",
+   "whoType": "전국민",
+   "bonus": [
+    "투자 피칭 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명)"
    ],
-   "source": "linkareer",
-   "alsoFrom": [
-    "wevity"
-   ]
+   "note": "링커리어 자동 수집. 접수 2026-12-01 ~ 2026-12-20. 공모분야 광고/마케팅 기획/아이디어.",
+   "url": "https://challenge.vibe-x.app/int",
+   "tags": [
+    "광고",
+    "마케팅",
+    "기획"
+   ],
+   "verify": [],
+   "source": "linkareer"
   },
   {
    "id": "linkareer-362183",
@@ -292,6 +287,184 @@ window.KR_DATA = {
    ]
   },
   {
+   "id": "linkareer-363957",
+   "title": "서울 로컬브랜드 AI 기반 콘텐츠 마케팅 공모전",
+   "host": "한국에스엔에스인재개발원",
+   "hostType": "정부·공공",
+   "cat": "AI영상·콘텐츠",
+   "start": "2026-11-13",
+   "deadline": "2026-12-04",
+   "prizeTotal": 2000000,
+   "prizeMin": null,
+   "prizeMax": null,
+   "prizeApprox": false,
+   "prizeBucket": "200만 원",
+   "topPrize": "시상규모 200만 원",
+   "who": "대학생, 직장인/일반인",
+   "whoType": "전국민",
+   "bonus": [
+    "우수작 활용, 채용 기회 제공 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명)"
+   ],
+   "note": "링커리어 자동 수집. 접수 2026-11-13 ~ 2026-12-04. 공모분야 광고/마케팅 사진/영상/UCC.",
+   "url": "https://linkareer.com/activity/363957",
+   "tags": [
+    "광고",
+    "마케팅",
+    "사진"
+   ],
+   "verify": [],
+   "source": "linkareer"
+  },
+  {
+   "id": "linkareer-365775",
+   "title": "[밀양시] 밀양아리랑대축제 AI 포스터 공모전",
+   "host": "밀양시청",
+   "hostType": "지자체",
+   "cat": "AI 이미지·아트",
+   "start": "2026-11-16",
+   "deadline": "2026-12-11",
+   "prizeTotal": 900000,
+   "prizeMin": null,
+   "prizeMax": null,
+   "prizeApprox": false,
+   "prizeBucket": "90만 원",
+   "topPrize": "시상규모 90만 원",
+   "who": "대상 제한 없음",
+   "whoType": "전국민",
+   "bonus": [],
+   "note": "링커리어 자동 수집. 접수 2026-11-16 ~ 2026-12-11. 공모분야 디자인/순수미술/공예 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
+   "url": "https://www.miryang.go.kr/",
+   "tags": [
+    "디자인",
+    "순수미술",
+    "공예"
+   ],
+   "verify": [],
+   "source": "linkareer"
+  },
+  {
+   "id": "linkareer-367864",
+   "title": "상상초월 무비대작전! · 제1회 RAYPLE AI 콘텐츠 공모전",
+   "host": "주식회사 님에이아이",
+   "hostType": "기타",
+   "cat": "AI영상·콘텐츠",
+   "start": "2026-11-27",
+   "deadline": "2026-12-15",
+   "prizeTotal": 10000000,
+   "prizeMin": null,
+   "prizeMax": 10000000,
+   "prizeApprox": false,
+   "prizeBucket": "1000만 원",
+   "topPrize": "시상규모 1000만 원",
+   "who": "대상 제한 없음",
+   "whoType": "전국민",
+   "bonus": [
+    "레이플 유/무료 상영관 상영 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명)"
+   ],
+   "note": "링커리어 자동 수집. 접수 2026-11-27 ~ 2026-12-15. 공모분야 사진/영상/UCC 캐릭터/만화/게임.",
+   "url": "https://www.rayple.ai",
+   "tags": [
+    "사진",
+    "영상",
+    "UCC"
+   ],
+   "verify": [],
+   "source": "linkareer",
+   "alsoFrom": [
+    "wevity"
+   ]
+  },
+  {
+   "id": "linkareer-367844",
+   "title": "[짓다 해커톤] NEXT GEUMSAN 중부대 AI 해커톤 12/15~16",
+   "host": "팀모노리스",
+   "hostType": "기타",
+   "cat": "해커톤·개발",
+   "start": "2026-11-30",
+   "deadline": "2026-12-13",
+   "prizeTotal": 800000,
+   "prizeMin": null,
+   "prizeMax": null,
+   "prizeApprox": false,
+   "prizeBucket": "80만 원",
+   "topPrize": "시상규모 80만 원",
+   "who": "대학생, 직장인/일반인",
+   "whoType": "전국민",
+   "bonus": [
+    "숙박·식사 제공, 참가비 무료 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명)"
+   ],
+   "note": "링커리어 자동 수집. 접수 2026-11-30 ~ 2026-12-13. 공모분야 기획/아이디어 창업.",
+   "url": "https://landing.jitda.io",
+   "tags": [
+    "기획",
+    "아이디어",
+    "창업"
+   ],
+   "verify": [],
+   "source": "linkareer"
+  },
+  {
+   "id": "linkareer-367572",
+   "title": "[대상 100만원]   ⌜AI 안씀 공모전⌟ ✏️이번만큼은 '직접' 써볼게",
+   "host": "theloginlab | 로그인 연구소",
+   "hostType": "기타",
+   "cat": "아이디어·기획",
+   "start": "2026-11-17",
+   "deadline": "2026-12-12",
+   "prizeTotal": 1600000,
+   "prizeMin": null,
+   "prizeMax": null,
+   "prizeApprox": false,
+   "prizeBucket": "160만 원",
+   "topPrize": "1등 100만원",
+   "who": "대학생",
+   "whoType": "대학생",
+   "bonus": [
+    "[나만의 강점찾기 분석권] 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명)"
+   ],
+   "note": "링커리어 자동 수집. 접수 2026-11-17 ~ 2026-12-12. 공모분야 기획/아이디어 네이밍/슬로건.",
+   "url": "https://theloginlab.co.kr",
+   "tags": [
+    "기획",
+    "아이디어",
+    "네이밍"
+   ],
+   "verify": [],
+   "source": "linkareer"
+  },
+  {
+   "id": "linkareer-367472",
+   "title": "[서울특별시동부교육지원청] 2026년 서울교육 AI 활용 공모전",
+   "host": "서울특별시동부교육지원청",
+   "hostType": "지자체",
+   "cat": "AI 이미지·아트",
+   "start": "2026-11-16",
+   "deadline": "2026-12-11",
+   "prizeTotal": 1250000,
+   "prizeMin": null,
+   "prizeMax": null,
+   "prizeApprox": false,
+   "prizeBucket": "125만 원",
+   "topPrize": "시상규모 125만 원",
+   "who": "직장인/일반인",
+   "whoType": "전국민",
+   "bonus": [],
+   "note": "링커리어 자동 수집. 접수 2026-11-16 ~ 2026-12-11. 공모분야 기획/아이디어 캐릭터/만화/게임 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
+   "url": "https://dbedu.sen.go.kr/index.jsp",
+   "tags": [
+    "기획",
+    "아이디어",
+    "캐릭터"
+   ],
+   "verify": [
+    "prize"
+   ],
+   "source": "linkareer",
+   "alsoFrom": [
+    "wevity"
+   ]
+  },
+  {
    "id": "linkareer-367363",
    "title": "[YBM] 수능 영어 부스터 AI영상 공모전",
    "host": "주식회사 와이비엠",
@@ -301,7 +474,7 @@ window.KR_DATA = {
    "deadline": "2026-12-20",
    "prizeTotal": 5000000,
    "prizeMin": null,
-   "prizeMax": null,
+   "prizeMax": 10000000,
    "prizeApprox": false,
    "prizeBucket": "500만 원",
    "topPrize": "시상규모 500만 원",
@@ -316,7 +489,10 @@ window.KR_DATA = {
     "UCC"
    ],
    "verify": [],
-   "source": "linkareer"
+   "source": "linkareer",
+   "alsoFrom": [
+    "wevity"
+   ]
   },
   {
    "id": "linkareer-367359",
@@ -623,7 +799,7 @@ window.KR_DATA = {
    "deadline": "2026-12-13",
    "prizeTotal": 2600000,
    "prizeMin": null,
-   "prizeMax": 10000000,
+   "prizeMax": null,
    "prizeApprox": false,
    "prizeBucket": "260만 원",
    "topPrize": "1등 100만 원",
@@ -640,10 +816,7 @@ window.KR_DATA = {
     "UCC"
    ],
    "verify": [],
-   "source": "linkareer",
-   "alsoFrom": [
-    "wevity"
-   ]
+   "source": "linkareer"
   },
   {
    "id": "linkareer-366445",
@@ -732,90 +905,6 @@ window.KR_DATA = {
    "source": "linkareer"
   },
   {
-   "id": "linkareer-365986",
-   "title": "2026 통합데이터플랫폼(원-윈도우) 활용 아이디어 기획 공모전",
-   "host": "과학기술정보통신부",
-   "hostType": "정부·공공",
-   "cat": "데이터·알고리즘",
-   "start": "2026-11-12",
-   "deadline": "2026-11-30",
-   "prizeTotal": 3600000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "360만 원",
-   "topPrize": "시상규모 360만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-12 ~ 2026-11-30. 공모분야 기획/아이디어 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://linkareer.com/activity/365986",
-   "tags": [
-    "기획",
-    "아이디어",
-    "홈페이지"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
-   "id": "linkareer-365966",
-   "title": "일상 속 아이디어를 AI로 웹·앱 서비스로! INNO-CODER AI HACKATHON",
-   "host": "운당나눔재단",
-   "hostType": "정부·공공",
-   "cat": "해커톤·개발",
-   "start": "2026-11-19",
-   "deadline": "2026-11-29",
-   "prizeTotal": 2000000,
-   "prizeMin": null,
-   "prizeMax": 10000000,
-   "prizeApprox": false,
-   "prizeBucket": "200만 원",
-   "topPrize": "시상규모 200만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-19 ~ 2026-11-29. 공모분야 학술 기획/아이디어 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
-   "url": "https://ccei.creativekorea.or.kr/ulsan/service/program_view.do?no=10647&rnum=2&sMenuType=00040002&mainGo=Y",
-   "tags": [
-    "학술",
-    "기획",
-    "아이디어"
-   ],
-   "verify": [],
-   "source": "linkareer",
-   "alsoFrom": [
-    "wevity"
-   ]
-  },
-  {
-   "id": "linkareer-365775",
-   "title": "[밀양시] 밀양아리랑대축제 AI 포스터 공모전",
-   "host": "밀양시청",
-   "hostType": "지자체",
-   "cat": "AI 이미지·아트",
-   "start": "2026-11-16",
-   "deadline": "2026-12-11",
-   "prizeTotal": 900000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "90만 원",
-   "topPrize": "시상규모 90만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-16 ~ 2026-12-11. 공모분야 디자인/순수미술/공예 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://www.miryang.go.kr/",
-   "tags": [
-    "디자인",
-    "순수미술",
-    "공예"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
    "id": "linkareer-365707",
    "title": "[월드 AI 사운드 마스터즈 협회] 제1회 제주어 AI 음악 경진대회",
    "host": "월드 AI 사운드 마스터즈 협회",
@@ -838,35 +927,6 @@ window.KR_DATA = {
     "기타",
     "홈페이지",
     "지원"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
-   "id": "linkareer-365635",
-   "title": "[울산] 코딩 몰라도 OK, 1박 2일 AI 해커톤 INNO-CODER (총상금 200만 원·무료)",
-   "host": "팀모노리스",
-   "hostType": "기타",
-   "cat": "해커톤·개발",
-   "start": "2026-11-19",
-   "deadline": "2026-11-29",
-   "prizeTotal": 2000000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "200만 원",
-   "topPrize": "시상규모 200만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [
-    "숙박·식사 제공, 참가비 무료 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명)"
-   ],
-   "note": "링커리어 자동 수집. 접수 2026-11-19 ~ 2026-11-29. 공모분야 기획/아이디어 창업.",
-   "url": "https://landing.jitda.io",
-   "tags": [
-    "기획",
-    "아이디어",
-    "창업"
    ],
    "verify": [],
    "source": "linkareer"
@@ -955,118 +1015,6 @@ window.KR_DATA = {
    "source": "linkareer"
   },
   {
-   "id": "linkareer-363957",
-   "title": "서울 로컬브랜드 AI 기반 콘텐츠 마케팅 공모전",
-   "host": "한국에스엔에스인재개발원",
-   "hostType": "정부·공공",
-   "cat": "AI영상·콘텐츠",
-   "start": "2026-11-13",
-   "deadline": "2026-12-04",
-   "prizeTotal": 2000000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "200만 원",
-   "topPrize": "시상규모 200만 원",
-   "who": "대학생, 직장인/일반인",
-   "whoType": "전국민",
-   "bonus": [
-    "우수작 활용, 채용 기회 제공 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명)"
-   ],
-   "note": "링커리어 자동 수집. 접수 2026-11-13 ~ 2026-12-04. 공모분야 광고/마케팅 사진/영상/UCC.",
-   "url": "https://linkareer.com/activity/363957",
-   "tags": [
-    "광고",
-    "마케팅",
-    "사진"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
-   "id": "linkareer-363787",
-   "title": "[공모전 TALK] AI 숏폼으로 상금 도전! 귀뚜라미 챌린지",
-   "host": "귀뚜라미",
-   "hostType": "기타",
-   "cat": "AI영상·콘텐츠",
-   "start": "2026-11-11",
-   "deadline": "2026-11-30",
-   "prizeTotal": 3500000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "350만 원",
-   "topPrize": "시상규모 350만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [
-    "없음 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명)"
-   ],
-   "note": "링커리어 자동 수집. 접수 2026-11-11 ~ 2026-11-30. 공모분야 사진/영상/UCC 기획/아이디어.",
-   "url": "https://krb.co.kr/",
-   "tags": [
-    "사진",
-    "영상",
-    "UCC"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
-   "id": "linkareer-363773",
-   "title": "제18회 3·15 청소년 영상제 UCC공모전",
-   "host": "(사)3·15의거기념사업회",
-   "hostType": "기타",
-   "cat": "AI영상·콘텐츠",
-   "start": "2026-11-11",
-   "deadline": "2026-11-30",
-   "prizeTotal": 4400000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "440만 원",
-   "topPrize": "시상규모 440만 원",
-   "who": "청소년",
-   "whoType": "청소년·어린이",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-11 ~ 2026-11-30. 공모분야 사진/영상/UCC 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://linkareer.com/activity/363773",
-   "tags": [
-    "사진",
-    "영상",
-    "UCC"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
-   "id": "linkareer-363760",
-   "title": "2026 귀뚜라미 AI 숏폼 영상 챌린지",
-   "host": "귀뚜라미 보일러",
-   "hostType": "기타",
-   "cat": "AI영상·콘텐츠",
-   "start": "2026-11-11",
-   "deadline": "2026-11-30",
-   "prizeTotal": 2500000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "250만 원",
-   "topPrize": "시상규모 250만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-11 ~ 2026-11-30. 공모분야 사진/영상/UCC 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://linkareer.com/activity/363760",
-   "tags": [
-    "사진",
-    "영상",
-    "UCC"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
    "id": "linkareer-363649",
    "title": "제2회 저상버스 인식개선 사진·AI 이미지 공모전",
    "host": "부산뇌병변복지관",
@@ -1076,7 +1024,7 @@ window.KR_DATA = {
    "deadline": "2026-12-04",
    "prizeTotal": 2500000,
    "prizeMin": null,
-   "prizeMax": null,
+   "prizeMax": 10000000,
    "prizeApprox": false,
    "prizeBucket": "250만 원",
    "topPrize": "시상규모 250만 원",
@@ -1091,7 +1039,10 @@ window.KR_DATA = {
     "홈페이지"
    ],
    "verify": [],
-   "source": "linkareer"
+   "source": "linkareer",
+   "alsoFrom": [
+    "wevity"
+   ]
   },
   {
    "id": "linkareer-363354",
@@ -1151,118 +1102,6 @@ window.KR_DATA = {
    ]
   },
   {
-   "id": "linkareer-363236",
-   "title": "『2026 SVC Seoul AI 해커톤』 | 현대건설과 함께하는 주거생활 AI 아이디어 도전",
-   "host": "앤에이솔루션(주)",
-   "hostType": "기타",
-   "cat": "해커톤·개발",
-   "start": "2026-11-10",
-   "deadline": "2026-11-29",
-   "prizeTotal": 2000000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "200만 원",
-   "topPrize": "시상규모 200만 원",
-   "who": "대학생",
-   "whoType": "대학생",
-   "bonus": [
-    "우수팀 후속 지원 및 멘토링 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명)"
-   ],
-   "note": "링커리어 자동 수집. 접수 2026-11-10 ~ 2026-11-29. 공모분야 기획/아이디어 건축/건설/인테리어.",
-   "url": "https://nasolution.co.kr/",
-   "tags": [
-    "기획",
-    "아이디어",
-    "건축"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
-   "id": "linkareer-363213",
-   "title": "2026 김천 삼색이수 AI 영상·웹툰 공모전",
-   "host": "삼색이수상권상인 협동조합",
-   "hostType": "기타",
-   "cat": "AI영상·콘텐츠",
-   "start": "2026-11-06",
-   "deadline": "2026-11-30",
-   "prizeTotal": 9800000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "980만 원",
-   "topPrize": "1등 300만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [
-    "온누리상품권 지급 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명)"
-   ],
-   "note": "링커리어 자동 수집. 접수 2026-11-06 ~ 2026-11-30. 공모분야 사진/영상/UCC 캐릭터/만화/게임.",
-   "url": "https://naver.me/Gi05BKEb",
-   "tags": [
-    "사진",
-    "영상",
-    "UCC"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
-   "id": "linkareer-363177",
-   "title": "2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전",
-   "host": "(사)한국화훼자조금협의회",
-   "hostType": "기타",
-   "cat": "AI영상·콘텐츠",
-   "start": "2026-11-09",
-   "deadline": "2026-11-30",
-   "prizeTotal": 2500000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "250만 원",
-   "topPrize": "시상규모 250만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-09 ~ 2026-11-30. 공모분야 사진/영상/UCC 광고/마케팅 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
-   "url": "https://linkareer.com/activity/363177",
-   "tags": [
-    "사진",
-    "영상",
-    "UCC"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
-   "id": "linkareer-363048",
-   "title": "제12회 수원시 건강한 내-일, 행복한 내일 (AI동영상) 공모전",
-   "host": "수원시비정규직노동자복지센터",
-   "hostType": "정부·공공",
-   "cat": "AI영상·콘텐츠",
-   "start": "2026-10-29",
-   "deadline": "2026-11-30",
-   "prizeTotal": 3800000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "380만 원",
-   "topPrize": "1등 100\n만원",
-   "who": "대학생, 직장인/일반인",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-10-29 ~ 2026-11-30. 공모분야 사진/영상/UCC 이메일 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://www.swbjk.kr/community/board_view.asp?idx=3575&page=1&category=",
-   "tags": [
-    "사진",
-    "영상",
-    "UCC"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
    "id": "linkareer-362992",
    "title": "2026년 제3회 AMT AI 작곡대회 – KILLING DANCE 챌린지",
    "host": "프롬프트뱅크",
@@ -1294,38 +1133,6 @@ window.KR_DATA = {
    "source": "linkareer",
    "alsoFrom": [
     "linkareer"
-   ]
-  },
-  {
-   "id": "linkareer-362988",
-   "title": "2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회 공모전",
-   "host": "대구광역시",
-   "hostType": "지자체",
-   "cat": "데이터·알고리즘",
-   "start": "2026-11-06",
-   "deadline": "2026-11-30",
-   "prizeTotal": 10000000,
-   "prizeMin": null,
-   "prizeMax": 10000000,
-   "prizeApprox": false,
-   "prizeBucket": "1000만 원",
-   "topPrize": "시상규모 1000만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-06 ~ 2026-11-30. 공모분야 과학/공학 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://www.dgucenter.or.kr/bbs/board.php?bo_table=notice&wr_id=744",
-   "tags": [
-    "과학",
-    "공학",
-    "홈페이지"
-   ],
-   "verify": [
-    "prize"
-   ],
-   "source": "linkareer",
-   "alsoFrom": [
-    "wevity"
    ]
   },
   {
@@ -1410,33 +1217,6 @@ window.KR_DATA = {
    "source": "linkareer"
   },
   {
-   "id": "linkareer-360717",
-   "title": "2026 문경시 관광 AI 영상 공모전",
-   "host": "(주)슬레이트미디어",
-   "hostType": "기타",
-   "cat": "AI영상·콘텐츠",
-   "start": "2026-10-30",
-   "deadline": "2026-11-30",
-   "prizeTotal": 5000000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "500만 원",
-   "topPrize": "시상규모 500만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-10-30 ~ 2026-11-30. 공모분야 사진/영상/UCC 기획/아이디어 이메일 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
-   "url": "https://www.videocon.io",
-   "tags": [
-    "사진",
-    "영상",
-    "UCC"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
    "id": "linkareer-360286",
    "title": "춘천MBC AI영상 공모전",
    "host": "춘천MBC",
@@ -1489,66 +1269,6 @@ window.KR_DATA = {
    ],
    "verify": [],
    "source": "linkareer"
-  },
-  {
-   "id": "linkareer-359841",
-   "title": "[한국프로세스혁신협회] 2026 AI 서비스 기획 공모전",
-   "host": "한국프로세스혁신협회",
-   "hostType": "정부·공공",
-   "cat": "아이디어·기획",
-   "start": "2026-10-26",
-   "deadline": "2026-11-30",
-   "prizeTotal": 10000000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "1000만 원",
-   "topPrize": "시상규모 1000만 원",
-   "who": "대학생, 직장인/일반인",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-10-26 ~ 2026-11-30. 공모분야 기획/아이디어 과학/공학 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
-   "url": "https://idea2026.kpii.or.kr",
-   "tags": [
-    "기획",
-    "아이디어",
-    "과학"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
-   "id": "linkareer-359793",
-   "title": "[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상",
-   "host": "매경미디어",
-   "hostType": "기타",
-   "cat": "AI영상·콘텐츠",
-   "start": "2026-11-09",
-   "deadline": "2026-11-30",
-   "prizeTotal": 53000000,
-   "prizeMin": 50000000,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "5300만 원",
-   "topPrize": "1등 500만 원",
-   "who": "청소년",
-   "whoType": "청소년·어린이",
-   "bonus": [
-    "일부,대형 옥외 전광판에 상영 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명)"
-   ],
-   "note": "링커리어 자동 수집. 접수 2026-11-09 ~ 2026-11-30. 공모분야 광고/마케팅 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://linkareer.com/activity/359793",
-   "tags": [
-    "광고",
-    "마케팅",
-    "홈페이지"
-   ],
-   "verify": [],
-   "source": "linkareer",
-   "alsoFrom": [
-    "linkareer",
-    "wevity"
-   ]
   },
   {
    "id": "linkareer-359442",
@@ -1689,31 +1409,6 @@ window.KR_DATA = {
    "source": "wevity"
   },
   {
-   "id": "wevity-112294",
-   "title": "2026 서울관광 프롬프톤",
-   "host": "서울관광재단",
-   "hostType": "정부·공공",
-   "cat": "아이디어·기획",
-   "start": "2026-11-10",
-   "deadline": "2026-11-29",
-   "prizeTotal": 10000000,
-   "prizeMin": 10000000,
-   "prizeMax": 30000000,
-   "prizeApprox": true,
-   "prizeBucket": "3천만원~1천만원",
-   "topPrize": "1등 500만원",
-   "who": "일반인, 대학생",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "위비티 자동 수집. 접수 2026-11-10 ~ 2026-11-29. 총상금 구간 3천만원~1천만원.",
-   "url": "https://sto.or.kr/unitrcrit/AI%ED%98%81%EC%8B%A0%ED%8C%80-2026-%EC%84%9C%EC%9A%B8%EA%B4%80%EA%B4%91-%ED%94%84%EB%A1%AC%ED%94%84%ED%86%A4-%EC%B0%B8%EA%B0%80%EC%9E%90-%EB%AA%A8%EC%A7%91-%EA%B3%B5%EA%B3%A0-119~1129_/16809#qopen",
-   "tags": [
-    "웹/모바일/IT"
-   ],
-   "verify": [],
-   "source": "wevity"
-  },
-  {
    "id": "wevity-110179",
    "title": "7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전) SPECIAL",
    "host": "Da-Ho Construction Co., Ltd.",
@@ -1765,37 +1460,6 @@ window.KR_DATA = {
     "예체능",
     "패션",
     "홈페이지"
-   ],
-   "verify": [
-    "prize"
-   ],
-   "source": "linkareer"
-  },
-  {
-   "id": "linkareer-364763",
-   "title": "듀라텍스 몽그리귀마개 AI 사진, 영상 공모전",
-   "host": "비타그램",
-   "hostType": "기타",
-   "cat": "AI영상·콘텐츠",
-   "start": "2026-11-16",
-   "deadline": "2026-11-29",
-   "prizeTotal": null,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": null,
-   "topPrize": "공고 확인 필요",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [
-    "사은품 증정 이메일 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명)"
-   ],
-   "note": "링커리어 자동 수집. 접수 2026-11-16 ~ 2026-11-29. 공모분야 광고/마케팅 사진/영상/UCC.",
-   "url": "https://www.instagram.com/vitagram_official__/",
-   "tags": [
-    "광고",
-    "마케팅",
-    "사진"
    ],
    "verify": [
     "prize"
@@ -1864,6 +1528,31 @@ window.KR_DATA = {
    "source": "wevity"
   },
   {
+   "id": "wevity-112601",
+   "title": "2026년 생성형 AI를 활용한 사학연금 ESG경영 콘텐츠 공모전",
+   "host": "사립학교교직원연금공단",
+   "hostType": "정부·공공",
+   "cat": "AI영상·콘텐츠",
+   "start": "2026-12-01",
+   "deadline": "2026-12-09",
+   "prizeTotal": null,
+   "prizeMin": null,
+   "prizeMax": 10000000,
+   "prizeApprox": true,
+   "prizeBucket": "1천만원이하",
+   "topPrize": "1등 100만원",
+   "who": "기타",
+   "whoType": "전국민",
+   "bonus": [],
+   "note": "위비티 자동 수집. 접수 2026-12-01 ~ 2026-12-09. 총상금 구간 1천만원이하.",
+   "url": "https://www.tp.or.kr/tp-kr/bbs/i-151/detail.do?ntt_sn=3882",
+   "tags": [
+    "웹/모바일/IT"
+   ],
+   "verify": [],
+   "source": "wevity"
+  },
+  {
    "id": "wevity-112607",
    "title": "제6회 WONDERCHILD 창의발명대회",
    "host": "매일경제MBN & GIA 미네르바 바칼로레아",
@@ -1889,51 +1578,26 @@ window.KR_DATA = {
    "source": "wevity"
   },
   {
-   "id": "wevity-112430",
-   "title": "2026 강원 차세대 과학전문가상 공모전",
-   "host": "(재)강원연구개발지원단 강원과학문화거점센터",
-   "hostType": "지자체",
-   "cat": "아이디어·기획",
-   "start": "2026-11-17",
-   "deadline": "2026-11-30",
+   "id": "wevity-112616",
+   "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전",
+   "host": "경상북도",
+   "hostType": "기타",
+   "cat": "AI영상·콘텐츠",
+   "start": "2026-11-27",
+   "deadline": "2026-12-13",
    "prizeTotal": null,
    "prizeMin": null,
    "prizeMax": 10000000,
    "prizeApprox": true,
    "prizeBucket": "1천만원이하",
-   "topPrize": "1등 200만원",
-   "who": "일반인, 대학생, 기타",
+   "topPrize": "1등 150만원",
+   "who": "제한없음",
    "whoType": "전국민",
    "bonus": [],
-   "note": "위비티 자동 수집. 접수 2026-11-17 ~ 2026-11-30. 총상금 구간 1천만원이하.",
-   "url": "https://gwfs.kr/announcement_view.php?idx=31",
+   "note": "위비티 자동 수집. 접수 2026-11-27 ~ 2026-12-13. 총상금 구간 1천만원이하.",
+   "url": "http://www.gbse.or.kr/HOME/gbse/",
    "tags": [
-    "과학/공학"
-   ],
-   "verify": [],
-   "source": "wevity"
-  },
-  {
-   "id": "wevity-112562",
-   "title": "2026년 제2회 충청권 SW중심대학 인공지능 활용 아이디어 공모전",
-   "host": "한국과학기술정보연구원 외",
-   "hostType": "정부·공공",
-   "cat": "해커톤·개발",
-   "start": "2026-11-12",
-   "deadline": "2026-11-29",
-   "prizeTotal": null,
-   "prizeMin": null,
-   "prizeMax": 10000000,
-   "prizeApprox": true,
-   "prizeBucket": "1천만원이하",
-   "topPrize": "1등 70만원",
-   "who": "기타",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "위비티 자동 수집. 접수 2026-11-12 ~ 2026-11-29. 총상금 구간 1천만원이하.",
-   "url": "https://sw.cju.ac.kr/bbs/1/bbsctt/41?mn=38",
-   "tags": [
-    "기획/아이디어"
+    "영상/UCC/사진"
    ],
    "verify": [],
    "source": "wevity"
