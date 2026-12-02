@@ -268,6 +268,16 @@
    "reason": "ended",
    "why": "페이지의 마지막 날짜가 2026-10-25 (이미 과거)",
    "cross": []
+  },
+  {
+   "id": "afc-heygen-video-contest-2026",
+   "title": "HeyGen Video Contest",
+   "url": "https://www.heygen.com/blog/video-contest",
+   "source": "aifilmcontests",
+   "retiredAt": "2026-12-02",
+   "reason": "ended",
+   "why": "페이지의 마지막 날짜가 2026-12-01 (이미 과거) · 종료 문구 'Winners announced'",
+   "cross": []
   }
  ]
 }
