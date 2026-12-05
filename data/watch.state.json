@@ -3533,8 +3533,108 @@
   "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41Tm00cDdOT1lWZGhzcE1BaGhtSFJJNHI2MGdtcHRNWnMwUGpTWlFIb2xoWXZ5Z1VEWjJ5cE1aTmZTQTY1elNxdTFSMA?oc=5": {
    "first": "2026-12-02",
    "brand": "news"
+  },
+  "https://www.artbreeder.com/contests/275ed6e6c0060211b0cdc7e4ca48": {
+   "first": "2026-12-05",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://www.artbreeder.com/contests/3185b3e9ee322fca457e846da11a": {
+   "first": "2026-12-05",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://www.artbreeder.com/contests/e7f9d9defddfe16975b912020604": {
+   "first": "2026-12-05",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://civitai.com/articles/40541/now-live-the-last-light-image-and-story-contest-20000-buzz-in-prizes": {
+   "first": "2026-12-05",
+   "brand": "Civitai",
+   "skipped": "noisy"
+  },
+  "https://higgsfield.ai/contests/wcc-before-they-meet": {
+   "first": "2026-12-05",
+   "brand": "Higgsfield"
+  },
+  "https://higgsfield.ai/contests/wcc-impossible-camera": {
+   "first": "2026-12-05",
+   "brand": "Higgsfield"
+  },
+  "https://higgsfield.ai/contests/wcc-the-escape": {
+   "first": "2026-12-05",
+   "brand": "Higgsfield"
+  },
+  "https://higgsfield.ai/contests/wcc-the-fixed-frame": {
+   "first": "2026-12-05",
+   "brand": "Higgsfield"
+  },
+  "https://higgsfield.ai/contests/wcc-the-place-you-know": {
+   "first": "2026-12-05",
+   "brand": "Higgsfield"
+  },
+  "https://higgsfield.ai/contests/wcc-the-whole-scene": {
+   "first": "2026-12-05",
+   "brand": "Higgsfield"
+  },
+  "https://higgsfield.ai/contests/wcc-without-a-word": {
+   "first": "2026-12-05",
+   "brand": "Higgsfield"
+  },
+  "https://pixai.art/contest/user-a-heart-fluttering-reunion-with-gilberta": {
+   "first": "2026-12-05",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-cleopatra-the-queen": {
+   "first": "2026-12-05",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-combat-maid": {
+   "first": "2026-12-05",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-comfort-me": {
+   "first": "2026-12-05",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-cool-battle-scene": {
+   "first": "2026-12-05",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-dance-under-the-moonlight": {
+   "first": "2026-12-05",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-defeat-cg": {
+   "first": "2026-12-05",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-hold-the-line": {
+   "first": "2026-12-05",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-maid-paradise": {
+   "first": "2026-12-05",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-starry-duet": {
+   "first": "2026-12-05",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-year-end-festival": {
+   "first": "2026-12-05",
+   "brand": "PixAI"
+  },
+  "https://news.google.com/rss/articles/CBMikwJBVV95cUxNNjhUbU15a3M1aF9kTjlXbnBXRlVJTVBPbW5waUlNc2lzZVVPTXdaMHRCV3dNSVJ1WEM0NTVtMktFb1c0UW1IYXZ5MkNBYTZyRnpRX0tVSnZGbllCXy1hcXgyY0VSbV9weTBQNEFDU1lBYTNJOC1ZT2RPNTZEUF9UWXM1YnJLVmFxQmVlTG1fdlZzRFZwMDRBUGVjYlZvMVJQeDFYNXY2WkdiMG5CazRMY1RZM2hRNThtS3NJQ2FJT09zRURCclEzbEpLMjJfTFNZbmhOWnE1dW00LTZscnQ5TnRnMDRiY2NmcXhHVVNUdEpVRGFXcnA3TDN6U1dIbUpFZDROWk1YSU1FQnM1ZHdWZG0yRQ?oc=5": {
+   "first": "2026-12-05",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUlFFS3JaemZ3WUJtTlJpdVh4QXZHVHFHa18tNTBiVzY3SlBOWHQ4cjA3SktCTVBMNC1IR3d4UWhMb2MzZTdUZlJHTGxhd3MyaUt0WWM2Sm9Sei11VFhBcVFBUmJlanYxRDdPQnk2UGZaSkxaWnpCVWdWeGwwTmh0LUFxX2R3SXF5WWFBQ0hBZjJlYWF3bng3Q2J4OEdBbWVWQzFiX1FUVFBFTGtacVZncGRMTlJzcXFaNEt3WF9rSnFFUGNCS19pcF9HWkhxMi1EbjkwR3lMTjE?oc=5": {
+   "first": "2026-12-05",
+   "brand": "news"
   }
  },
- "updatedAt": "2026-12-02T16:42:52+00:00",
- "seenCount": 843
+ "updatedAt": "2026-12-05T02:54:36+00:00",
+ "seenCount": 867
 }
