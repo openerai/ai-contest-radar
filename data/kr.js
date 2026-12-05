@@ -2,19 +2,19 @@
    사람이 관리하는 값은 data/manual.*.json 에 넣고
    `python scripts/update_contests.py` 를 다시 실행하세요. */
 window.KR_DATA = {
- "generatedAt": "2026-12-02T16:38:34+00:00",
+ "generatedAt": "2026-12-05T02:49:42+00:00",
  "_meta": {
-  "autoCount": 72,
-  "finalCount": 60,
+  "autoCount": 80,
+  "finalCount": 63,
   "manualCount": 12,
   "bySource": {
    "manual": 6,
-   "linkareer": 47,
-   "wevity": 7
+   "linkareer": 52,
+   "wevity": 5
   },
   "warnings": [
-   "링커리어 18페이지에 Activity 0개",
-   "인공지능팩토리 카드 114개 중 접수중 0건 (또는 파싱 실패)"
+   "링커리어 19페이지에 Activity 0개",
+   "인공지능팩토리 카드 115개 중 접수중 0건 (또는 파싱 실패)"
   ]
  },
  "contests": [
@@ -174,88 +174,58 @@ window.KR_DATA = {
    "source": "manual"
   },
   {
-   "id": "linkareer-368649",
-   "title": "더마드라이 AI디어 영상 광고 공모전",
-   "host": "(주)트루석세스헬스앤메디컬",
+   "id": "linkareer-369260",
+   "title": "ZENprep Global AI Marketing Challenge",
+   "host": "Zentryx",
+   "hostType": "기타",
+   "cat": "AI영상·콘텐츠",
+   "start": "2026-12-04",
+   "deadline": "2027-01-02",
+   "prizeTotal": 2000000,
+   "prizeMin": null,
+   "prizeMax": 10000000,
+   "prizeApprox": false,
+   "prizeBucket": "200만 원",
+   "topPrize": "시상규모 200만 원",
+   "who": "청소년, 대학생",
+   "whoType": "청소년·어린이",
+   "bonus": [],
+   "note": "링커리어 자동 수집. 접수 2026-12-04 ~ 2027-01-02. 공모분야 광고/마케팅 기획/아이디어 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
+   "url": "https://linkareer.com/activity/369260",
+   "tags": [
+    "광고",
+    "마케팅",
+    "기획"
+   ],
+   "verify": [],
+   "source": "linkareer",
+   "alsoFrom": [
+    "wevity"
+   ]
+  },
+  {
+   "id": "linkareer-369200",
+   "title": "통합 진에어 항공기 디자인 & 음원 공모전",
+   "host": "진에어",
    "hostType": "기타",
    "cat": "AI영상·콘텐츠",
    "start": "2026-12-02",
-   "deadline": "2026-12-20",
-   "prizeTotal": 5000000,
-   "prizeMin": null,
-   "prizeMax": 10000000,
-   "prizeApprox": false,
-   "prizeBucket": "500만 원",
-   "topPrize": "시상규모 500만 원",
-   "who": "대학생",
-   "whoType": "대학생",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-12-02 ~ 2026-12-20. 공모분야 사진/영상/UCC 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://linkareer.com/activity/368649",
-   "tags": [
-    "사진",
-    "영상",
-    "UCC"
-   ],
-   "verify": [],
-   "source": "linkareer",
-   "alsoFrom": [
-    "wevity"
-   ]
-  },
-  {
-   "id": "linkareer-368502",
-   "title": "한국벤처투자 '스타트업에 날개를!' 대국민 AI 영상 공모전",
-   "host": "한국벤처투자",
-   "hostType": "정부·공공",
-   "cat": "AI영상·콘텐츠",
-   "start": "2026-12-02",
-   "deadline": "2026-12-29",
-   "prizeTotal": 5000000,
-   "prizeMin": null,
-   "prizeMax": 10000000,
-   "prizeApprox": false,
-   "prizeBucket": "500만 원",
-   "topPrize": "시상규모 500만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-12-02 ~ 2026-12-29. 공모분야 사진/영상/UCC 과학/공학 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
-   "url": "https://linkareer.com/activity/368502",
-   "tags": [
-    "사진",
-    "영상",
-    "UCC"
-   ],
-   "verify": [],
-   "source": "linkareer",
-   "alsoFrom": [
-    "wevity"
-   ]
-  },
-  {
-   "id": "linkareer-368498",
-   "title": "AI게임·아트페스타 대학생디지털아트 공모전 with NACI",
-   "host": "AI게임·아트페스타 조직위원회",
-   "hostType": "정부·공공",
-   "cat": "AI 이미지·아트",
-   "start": "2026-12-01",
-   "deadline": "2026-12-13",
-   "prizeTotal": 1700000,
+   "deadline": "2026-12-31",
+   "prizeTotal": 8000000,
    "prizeMin": null,
    "prizeMax": null,
    "prizeApprox": false,
-   "prizeBucket": "170만 원",
-   "topPrize": "시상규모 170만 원",
+   "prizeBucket": "800만 원",
+   "topPrize": "시상규모 800만 원",
    "who": "대상 제한 없음",
    "whoType": "전국민",
    "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-12-01 ~ 2026-12-13. 공모분야 캐릭터/만화/게임 디자인/순수미술/공예 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
-   "url": "https://linkareer.com/activity/368498",
+   "note": "링커리어 자동 수집. 접수 2026-12-02 ~ 2026-12-31. 공모분야 디자인/순수미술/공예 사진/영상/UCC 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
+   "url": "https://linkareer.com/activity/369200",
    "tags": [
-    "캐릭터",
-    "만화",
-    "게임"
+    "디자인",
+    "순수미술",
+    "공예"
    ],
    "verify": [],
    "source": "linkareer"
@@ -318,35 +288,6 @@ window.KR_DATA = {
    "source": "linkareer"
   },
   {
-   "id": "linkareer-363957",
-   "title": "서울 로컬브랜드 AI 기반 콘텐츠 마케팅 공모전",
-   "host": "한국에스엔에스인재개발원",
-   "hostType": "정부·공공",
-   "cat": "AI영상·콘텐츠",
-   "start": "2026-11-13",
-   "deadline": "2026-12-04",
-   "prizeTotal": 2000000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "200만 원",
-   "topPrize": "시상규모 200만 원",
-   "who": "대학생, 직장인/일반인",
-   "whoType": "전국민",
-   "bonus": [
-    "우수작 활용, 채용 기회 제공 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명)"
-   ],
-   "note": "링커리어 자동 수집. 접수 2026-11-13 ~ 2026-12-04. 공모분야 광고/마케팅 사진/영상/UCC.",
-   "url": "https://linkareer.com/activity/363957",
-   "tags": [
-    "광고",
-    "마케팅",
-    "사진"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
    "id": "linkareer-365130",
    "title": "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
    "host": "비디에이아이(BDAI)",
@@ -374,6 +315,181 @@ window.KR_DATA = {
    ],
    "verify": [],
    "source": "linkareer"
+  },
+  {
+   "id": "linkareer-369046",
+   "title": "생성형 AI를 활용한 사학연금 ESG경영 콘텐츠 공모전",
+   "host": "사립학교교직원연금공단",
+   "hostType": "정부·공공",
+   "cat": "AI영상·콘텐츠",
+   "start": "2026-12-01",
+   "deadline": "2026-12-09",
+   "prizeTotal": 2600000,
+   "prizeMin": null,
+   "prizeMax": 10000000,
+   "prizeApprox": false,
+   "prizeBucket": "260만 원",
+   "topPrize": "시상규모 260만 원",
+   "who": "대상 제한 없음",
+   "whoType": "전국민",
+   "bonus": [],
+   "note": "링커리어 자동 수집. 접수 2026-12-01 ~ 2026-12-09. 공모분야 기획/아이디어 이메일 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
+   "url": "https://linkareer.com/activity/369046",
+   "tags": [
+    "기획",
+    "아이디어",
+    "이메일"
+   ],
+   "verify": [],
+   "source": "linkareer",
+   "alsoFrom": [
+    "wevity"
+   ]
+  },
+  {
+   "id": "linkareer-368880",
+   "title": "2026 AMT 크리스마스 AI 음악 챌린지 – 신나는 크리스마스",
+   "host": "프롬프트뱅크",
+   "hostType": "기타",
+   "cat": "AI영상·콘텐츠",
+   "start": "2026-12-14",
+   "deadline": "2026-12-31",
+   "prizeTotal": 300000,
+   "prizeMin": null,
+   "prizeMax": null,
+   "prizeApprox": false,
+   "prizeBucket": "30만 원",
+   "topPrize": "시상규모 30만 원",
+   "who": "대상 제한 없음",
+   "whoType": "전국민",
+   "bonus": [],
+   "note": "링커리어 자동 수집. 접수 2026-12-14 ~ 2026-12-31. 공모분야 예체능/패션 사진/영상/UCC 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
+   "url": "https://www.aimusictown.com/",
+   "tags": [
+    "예체능",
+    "패션",
+    "사진"
+   ],
+   "verify": [],
+   "source": "linkareer"
+  },
+  {
+   "id": "linkareer-368792",
+   "title": "AI게임·아트페스타 대학생디지털아트 공모전 with NACI",
+   "host": "AI게임·아트페스타 조직위원회",
+   "hostType": "정부·공공",
+   "cat": "AI 이미지·아트",
+   "start": "2026-12-01",
+   "deadline": "2026-12-13",
+   "prizeTotal": 1700000,
+   "prizeMin": null,
+   "prizeMax": null,
+   "prizeApprox": false,
+   "prizeBucket": "170만 원",
+   "topPrize": "시상규모 170만 원",
+   "who": "대상 제한 없음",
+   "whoType": "전국민",
+   "bonus": [],
+   "note": "링커리어 자동 수집. 접수 2026-12-01 ~ 2026-12-13. 공모분야 디자인/순수미술/공예 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
+   "url": "https://linkareer.com/activity/368792",
+   "tags": [
+    "디자인",
+    "순수미술",
+    "공예"
+   ],
+   "verify": [],
+   "source": "linkareer",
+   "alsoFrom": [
+    "linkareer"
+   ]
+  },
+  {
+   "id": "linkareer-368742",
+   "title": "경남관광 AI콘텐츠 사진·영상 공모전",
+   "host": "디지틀조선",
+   "hostType": "기타",
+   "cat": "AI영상·콘텐츠",
+   "start": "2026-12-02",
+   "deadline": "2026-12-14",
+   "prizeTotal": 1000000,
+   "prizeMin": null,
+   "prizeMax": null,
+   "prizeApprox": false,
+   "prizeBucket": "100만 원",
+   "topPrize": "시상규모 100만 원",
+   "who": "대상 제한 없음",
+   "whoType": "전국민",
+   "bonus": [],
+   "note": "링커리어 자동 수집. 접수 2026-12-02 ~ 2026-12-14. 공모분야 사진/영상/UCC 기획/아이디어 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
+   "url": "https://linkareer.com/activity/368742",
+   "tags": [
+    "사진",
+    "영상",
+    "UCC"
+   ],
+   "verify": [],
+   "source": "linkareer"
+  },
+  {
+   "id": "linkareer-368649",
+   "title": "더마드라이 AI디어 영상 광고 공모전",
+   "host": "(주)트루석세스헬스앤메디컬",
+   "hostType": "기타",
+   "cat": "AI영상·콘텐츠",
+   "start": "2026-12-02",
+   "deadline": "2026-12-20",
+   "prizeTotal": 5000000,
+   "prizeMin": null,
+   "prizeMax": 10000000,
+   "prizeApprox": false,
+   "prizeBucket": "500만 원",
+   "topPrize": "시상규모 500만 원",
+   "who": "대학생",
+   "whoType": "대학생",
+   "bonus": [],
+   "note": "링커리어 자동 수집. 접수 2026-12-02 ~ 2026-12-20. 공모분야 사진/영상/UCC 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
+   "url": "https://linkareer.com/activity/368649",
+   "tags": [
+    "사진",
+    "영상",
+    "UCC"
+   ],
+   "verify": [],
+   "source": "linkareer",
+   "alsoFrom": [
+    "linkareer",
+    "wevity"
+   ]
+  },
+  {
+   "id": "linkareer-368502",
+   "title": "한국벤처투자 '스타트업에 날개를!' 대국민 AI 영상 공모전",
+   "host": "한국벤처투자",
+   "hostType": "정부·공공",
+   "cat": "AI영상·콘텐츠",
+   "start": "2026-12-02",
+   "deadline": "2026-12-29",
+   "prizeTotal": 5000000,
+   "prizeMin": null,
+   "prizeMax": 10000000,
+   "prizeApprox": false,
+   "prizeBucket": "500만 원",
+   "topPrize": "시상규모 500만 원",
+   "who": "대상 제한 없음",
+   "whoType": "전국민",
+   "bonus": [],
+   "note": "링커리어 자동 수집. 접수 2026-12-02 ~ 2026-12-29. 공모분야 사진/영상/UCC 과학/공학 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
+   "url": "https://linkareer.com/activity/368502",
+   "tags": [
+    "사진",
+    "영상",
+    "UCC"
+   ],
+   "verify": [],
+   "source": "linkareer",
+   "alsoFrom": [
+    "wevity"
+   ]
   },
   {
    "id": "linkareer-368357",
@@ -547,6 +663,35 @@ window.KR_DATA = {
    "source": "linkareer"
   },
   {
+   "id": "linkareer-367572",
+   "title": "[대상 100만원]   ⌜AI 안씀 공모전⌟ ✏️이번만큼은 '직접' 써볼게",
+   "host": "theloginlab | 로그인 연구소",
+   "hostType": "기타",
+   "cat": "아이디어·기획",
+   "start": "2026-11-17",
+   "deadline": "2026-12-12",
+   "prizeTotal": 1600000,
+   "prizeMin": null,
+   "prizeMax": null,
+   "prizeApprox": false,
+   "prizeBucket": "160만 원",
+   "topPrize": "1등 100만원",
+   "who": "대학생",
+   "whoType": "대학생",
+   "bonus": [
+    "[나만의 강점찾기 분석권] 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명)"
+   ],
+   "note": "링커리어 자동 수집. 접수 2026-11-17 ~ 2026-12-12. 공모분야 기획/아이디어 네이밍/슬로건.",
+   "url": "https://theloginlab.co.kr",
+   "tags": [
+    "기획",
+    "아이디어",
+    "네이밍"
+   ],
+   "verify": [],
+   "source": "linkareer"
+  },
+  {
    "id": "linkareer-367472",
    "title": "[서울특별시동부교육지원청] 2026년 서울교육 AI 활용 공모전",
    "host": "서울특별시동부교육지원청",
@@ -607,33 +752,6 @@ window.KR_DATA = {
    "alsoFrom": [
     "wevity"
    ]
-  },
-  {
-   "id": "linkareer-367359",
-   "title": "사운드 오브 어스 - 2026 장애인식개선 AI 음원 공모전",
-   "host": "스터닝",
-   "hostType": "기타",
-   "cat": "아이디어·기획",
-   "start": "2026-11-26",
-   "deadline": "2026-12-04",
-   "prizeTotal": 2600000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "260만 원",
-   "topPrize": "시상규모 260만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-26 ~ 2026-12-04. 공모분야 예체능/패션 이메일 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://linkareer.com/activity/367359",
-   "tags": [
-    "예체능",
-    "패션",
-    "이메일"
-   ],
-   "verify": [],
-   "source": "linkareer"
   },
   {
    "id": "linkareer-367347",
@@ -1097,36 +1215,6 @@ window.KR_DATA = {
    "source": "linkareer"
   },
   {
-   "id": "linkareer-363649",
-   "title": "제2회 저상버스 인식개선 사진·AI 이미지 공모전",
-   "host": "부산뇌병변복지관",
-   "hostType": "지자체",
-   "cat": "AI 이미지·아트",
-   "start": "2026-11-04",
-   "deadline": "2026-12-04",
-   "prizeTotal": 2500000,
-   "prizeMin": null,
-   "prizeMax": 10000000,
-   "prizeApprox": false,
-   "prizeBucket": "250만 원",
-   "topPrize": "시상규모 250만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-04 ~ 2026-12-04. 공모분야 기획/아이디어 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "http://busancp.or.kr/%EB%B3%B5%EC%A7%80%EA%B4%80-%EC%86%8C%EC%8B%9D/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?no=6276",
-   "tags": [
-    "기획",
-    "아이디어",
-    "홈페이지"
-   ],
-   "verify": [],
-   "source": "linkareer",
-   "alsoFrom": [
-    "wevity"
-   ]
-  },
-  {
    "id": "linkareer-363354",
    "title": "[SCENE] 2026 SCENE AI·실사 웹드라마 공모전",
    "host": "SCENE",
@@ -1520,6 +1608,72 @@ window.KR_DATA = {
    "source": "wevity"
   },
   {
+   "id": "linkareer-369259",
+   "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전",
+   "host": "경상북도",
+   "hostType": "기타",
+   "cat": "AI영상·콘텐츠",
+   "start": "2026-12-04",
+   "deadline": "2026-12-13",
+   "prizeTotal": null,
+   "prizeMin": null,
+   "prizeMax": 10000000,
+   "prizeApprox": false,
+   "prizeBucket": "1천만원이하",
+   "topPrize": "공고 확인 필요",
+   "who": "대상 제한 없음",
+   "whoType": "전국민",
+   "bonus": [
+    "온누리상품권 지급 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명)"
+   ],
+   "note": "링커리어 자동 수집. 접수 2026-12-04 ~ 2026-12-13. 공모분야 사진/영상/UCC.",
+   "url": "https://linkareer.com/activity/369259",
+   "tags": [
+    "사진",
+    "영상",
+    "UCC"
+   ],
+   "verify": [
+    "prize"
+   ],
+   "source": "linkareer",
+   "alsoFrom": [
+    "wevity",
+    "wevity"
+   ]
+  },
+  {
+   "id": "linkareer-368794",
+   "title": "[HACK:ON] AI 게임 해커톤 2026, 로블록스·마인크래프트로 우리 동네 축제 만들기",
+   "host": "해커온",
+   "hostType": "기타",
+   "cat": "해커톤·개발",
+   "start": "2026-12-03",
+   "deadline": "2026-12-12",
+   "prizeTotal": null,
+   "prizeMin": null,
+   "prizeMax": null,
+   "prizeApprox": false,
+   "prizeBucket": null,
+   "topPrize": "공고 확인 필요",
+   "who": "대상 제한 없음",
+   "whoType": "전국민",
+   "bonus": [
+    "이용권 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명)"
+   ],
+   "note": "링커리어 자동 수집. 접수 2026-12-03 ~ 2026-12-12. 공모분야 과학/공학 사진/영상/UCC.",
+   "url": "https://linkareer.com/activity/368794",
+   "tags": [
+    "과학",
+    "공학",
+    "사진"
+   ],
+   "verify": [
+    "prize"
+   ],
+   "source": "linkareer"
+  },
+  {
    "id": "linkareer-367107",
    "title": "SOURCE MUSIC DAILY AUDITION",
    "host": "쏘스뮤직",
@@ -1610,31 +1764,6 @@ window.KR_DATA = {
    "source": "wevity"
   },
   {
-   "id": "wevity-112601",
-   "title": "2026년 생성형 AI를 활용한 사학연금 ESG경영 콘텐츠 공모전",
-   "host": "사립학교교직원연금공단",
-   "hostType": "정부·공공",
-   "cat": "AI영상·콘텐츠",
-   "start": "2026-12-01",
-   "deadline": "2026-12-09",
-   "prizeTotal": null,
-   "prizeMin": null,
-   "prizeMax": 10000000,
-   "prizeApprox": true,
-   "prizeBucket": "1천만원이하",
-   "topPrize": "1등 100만원",
-   "who": "기타",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "위비티 자동 수집. 접수 2026-12-01 ~ 2026-12-09. 총상금 구간 1천만원이하.",
-   "url": "https://www.tp.or.kr/tp-kr/bbs/i-151/detail.do?ntt_sn=3882",
-   "tags": [
-    "웹/모바일/IT"
-   ],
-   "verify": [],
-   "source": "wevity"
-  },
-  {
    "id": "wevity-112607",
    "title": "제6회 WONDERCHILD 창의발명대회",
    "host": "매일경제MBN & GIA 미네르바 바칼로레아",
@@ -1655,31 +1784,6 @@ window.KR_DATA = {
    "url": "https://wonderchild.co.kr/",
    "tags": [
     "과학/공학"
-   ],
-   "verify": [],
-   "source": "wevity"
-  },
-  {
-   "id": "wevity-112616",
-   "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전",
-   "host": "경상북도",
-   "hostType": "기타",
-   "cat": "AI영상·콘텐츠",
-   "start": "2026-11-27",
-   "deadline": "2026-12-13",
-   "prizeTotal": null,
-   "prizeMin": null,
-   "prizeMax": 10000000,
-   "prizeApprox": true,
-   "prizeBucket": "1천만원이하",
-   "topPrize": "1등 150만원",
-   "who": "제한없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "위비티 자동 수집. 접수 2026-11-27 ~ 2026-12-13. 총상금 구간 1천만원이하.",
-   "url": "http://www.gbse.or.kr/HOME/gbse/",
-   "tags": [
-    "영상/UCC/사진"
    ],
    "verify": [],
    "source": "wevity"
