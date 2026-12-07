@@ -2,18 +2,18 @@
    사람이 관리하는 값은 data/manual.*.json 에 넣고
    `python scripts/update_contests.py` 를 다시 실행하세요. */
 window.KR_DATA = {
- "generatedAt": "2026-12-05T02:49:42+00:00",
+ "generatedAt": "2026-12-07T02:19:00+00:00",
  "_meta": {
-  "autoCount": 80,
-  "finalCount": 63,
+  "autoCount": 73,
+  "finalCount": 58,
   "manualCount": 12,
   "bySource": {
    "manual": 6,
-   "linkareer": 52,
+   "linkareer": 47,
    "wevity": 5
   },
   "warnings": [
-   "링커리어 19페이지에 Activity 0개",
+   "링커리어 17페이지에 Activity 0개",
    "인공지능팩토리 카드 115개 중 접수중 0건 (또는 파싱 실패)"
   ]
  },
@@ -519,60 +519,6 @@ window.KR_DATA = {
    "source": "linkareer"
   },
   {
-   "id": "linkareer-368354",
-   "title": "2026년 제2회 충청권 SW중심대학 인공지능 활용 아이디어 공모전",
-   "host": "KISTI 한국과학기술정보연구원",
-   "hostType": "정부·공공",
-   "cat": "해커톤·개발",
-   "start": "2026-11-12",
-   "deadline": "2026-12-06",
-   "prizeTotal": 7600000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "760만 원",
-   "topPrize": "시상규모 760만 원",
-   "who": "대학생",
-   "whoType": "대학생",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-12 ~ 2026-12-06. 공모분야 기획/아이디어 과학/공학 이메일 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
-   "url": "https://linkareer.com/activity/368354",
-   "tags": [
-    "기획",
-    "아이디어",
-    "과학"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
-   "id": "linkareer-368061",
-   "title": "2026 AI 크리에이티브 챌린지 (AI CREATOR CHALLENGE)",
-   "host": "서울사이버대학교",
-   "hostType": "기타",
-   "cat": "AI영상·콘텐츠",
-   "start": "2026-11-04",
-   "deadline": "2026-12-06",
-   "prizeTotal": 2900000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "290만 원",
-   "topPrize": "시상규모 290만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-04 ~ 2026-12-06. 공모분야 사진/영상/UCC 디자인/순수미술/공예 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0.",
-   "url": "https://linkareer.com/activity/368061",
-   "tags": [
-    "사진",
-    "영상",
-    "UCC"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
    "id": "linkareer-368058",
    "title": "[매일경제] 매경 AladdinX AI 창업경진대회 (총 상금 1,700만원)",
    "host": "주식회사 고투엑스코리아",
@@ -843,36 +789,6 @@ window.KR_DATA = {
    ]
   },
   {
-   "id": "linkareer-367086",
-   "title": "2026 제5회 대국민 K-water AI 경진대회",
-   "host": "한국수자원공사",
-   "hostType": "정부·공공",
-   "cat": "데이터·알고리즘",
-   "start": "2026-11-25",
-   "deadline": "2026-12-06",
-   "prizeTotal": 5000000,
-   "prizeMin": null,
-   "prizeMax": 10000000,
-   "prizeApprox": false,
-   "prizeBucket": "500만 원",
-   "topPrize": "시상규모 500만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-25 ~ 2026-12-06. 공모분야 과학/공학 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://linkareer.com/activity/367086",
-   "tags": [
-    "과학",
-    "공학",
-    "홈페이지"
-   ],
-   "verify": [],
-   "source": "linkareer",
-   "alsoFrom": [
-    "wevity"
-   ]
-  },
-  {
    "id": "linkareer-367085",
    "title": "AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전",
    "host": "국토안전관리원",
@@ -960,36 +876,6 @@ window.KR_DATA = {
    ],
    "verify": [],
    "source": "linkareer"
-  },
-  {
-   "id": "linkareer-366888",
-   "title": "[한전KPS] AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전",
-   "host": "한전KPS",
-   "hostType": "기타",
-   "cat": "아이디어·기획",
-   "start": "2026-11-23",
-   "deadline": "2026-12-06",
-   "prizeTotal": 3000000,
-   "prizeMin": null,
-   "prizeMax": 10000000,
-   "prizeApprox": false,
-   "prizeBucket": "300만 원",
-   "topPrize": "1등 100만원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-23 ~ 2026-12-06. 공모분야 기획/아이디어 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://www.mokpo.ac.kr/www/308/subview.do;jsessionid=342DF5ADF1F396C62313CC1CBDFB50EC.worker1?enc=Zm5jdDF8QEB8JTJGYmJzJTJGd3d3JTJGMTQ4JTJGMTc1ODY2JTJGYXJ0Y2xWaWV3LmRvJTNG",
-   "tags": [
-    "기획",
-    "아이디어",
-    "홈페이지"
-   ],
-   "verify": [],
-   "source": "linkareer",
-   "alsoFrom": [
-    "wevity"
-   ]
   },
   {
    "id": "linkareer-366665",
@@ -1328,33 +1214,6 @@ window.KR_DATA = {
     "사진",
     "영상",
     "UCC"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
-   "id": "linkareer-362057",
-   "title": "제1회 CLIIP AI 웹툰 영상화 공모전",
-   "host": "시원아트",
-   "hostType": "정부·공공",
-   "cat": "AI영상·콘텐츠",
-   "start": "2026-11-03",
-   "deadline": "2026-12-05",
-   "prizeTotal": 3500000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "350만 원",
-   "topPrize": "시상규모 350만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-11-03 ~ 2026-12-05. 공모분야 캐릭터/만화/게임 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://cliip.co.kr/",
-   "tags": [
-    "캐릭터",
-    "만화",
-    "게임"
    ],
    "verify": [],
    "source": "linkareer"

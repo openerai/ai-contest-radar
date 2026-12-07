@@ -278,6 +278,16 @@
    "reason": "ended",
    "why": "페이지의 마지막 날짜가 2026-12-01 (이미 과거) · 종료 문구 'Winners announced'",
    "cross": []
+  },
+  {
+   "id": "afc-curious-refuge-holiday-2026",
+   "title": "2026 AI Holiday Film Competition — Curious Refuge x Epidemic Sound",
+   "url": "https://curiousrefuge.com/ai-filmmaking-competitions",
+   "source": "aifilmcontests",
+   "retiredAt": "2026-12-07",
+   "reason": "ended",
+   "why": "페이지의 마지막 날짜가 2024-06-06 (이미 과거)",
+   "cross": []
   }
  ]
 }
