@@ -7,7 +7,7 @@
   },
   "chroma-s2": {
    "firstSeen": "2026-08-18",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "artlist-seedance-25": {
@@ -17,7 +17,7 @@
   },
   "pixverse-cpp": {
    "firstSeen": "2026-08-18",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "unknown"
   },
   "kling-4k": {
@@ -32,7 +32,7 @@
   },
   "runway-fund": {
    "firstSeen": "2026-08-18",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "unknown"
   },
   "hf-adathon": {
@@ -42,7 +42,7 @@
   },
   "kling-kreate": {
    "firstSeen": "2026-08-18",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "unknown"
   },
   "pixverse-un": {
@@ -52,12 +52,12 @@
   },
   "seaart-daily": {
    "firstSeen": "2026-08-18",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "unknown"
   },
   "civitai-daily": {
    "firstSeen": "2026-08-18",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "unknown"
   },
   "hf-apps": {
@@ -102,12 +102,12 @@
   },
   "afc-berlin-ai-film-festival-2026": {
    "firstSeen": "2026-08-18",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-cannes-film-awards-ai-2027": {
    "firstSeen": "2026-08-18",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "dp-29613": {
@@ -257,7 +257,7 @@
   },
   "afc-neocinema-ai-film-festival-2026": {
    "firstSeen": "2026-08-18",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-ai-film-fest-monaco-2026": {
@@ -267,17 +267,17 @@
   },
   "afc-expo-ai-film-festival-dubai-2027": {
    "firstSeen": "2026-08-18",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "unknown"
   },
   "afc-lundinstudio-ai-film-festival-2027": {
    "firstSeen": "2026-08-18",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "afc-world-film-festival-cannes-rtf-2027": {
    "firstSeen": "2026-08-18",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "pixverse-pixlight": {
@@ -287,7 +287,7 @@
   },
   "pixai-official": {
    "firstSeen": "2026-08-18",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "unknown"
   },
   "dp-31059": {
@@ -397,7 +397,7 @@
   },
   "nightcafe-daily": {
    "firstSeen": "2026-08-21",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "unknown"
   },
   "capcut-tiff": {
@@ -407,7 +407,7 @@
   },
   "aifilmfest-monthly": {
    "firstSeen": "2026-08-24",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "mel-turkey-international-ai-film-festival-t-": {
@@ -467,7 +467,7 @@
   },
   "afc-metamorph-ai-film-award-2027": {
    "firstSeen": "2026-09-20",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "afc-atlanta-ai-ad-fest-2026": {
@@ -507,7 +507,7 @@
   },
   "afc-csfcca-intl-ai-film-festival-2026": {
    "firstSeen": "2026-09-20",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-ai-film-festival-japan-november-2026": {
@@ -602,7 +602,7 @@
   },
   "afc-ai-slop-2027": {
    "firstSeen": "2026-09-20",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-laaimpa-la-2026": {
@@ -622,27 +622,27 @@
   },
   "afc-ai-film-awards-las-vegas-2026": {
    "firstSeen": "2026-09-20",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-ai-film-ads-awards-india-2026": {
    "firstSeen": "2026-09-20",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-global-ai-music-video-awards-2027": {
    "firstSeen": "2026-09-20",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "drift"
   },
   "afc-hollywood-ai-short-film-awards-2027": {
    "firstSeen": "2026-09-20",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-waiff-la-2026": {
    "firstSeen": "2026-09-20",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "afc-ai-film-festival-imdb-2027": {
@@ -657,37 +657,37 @@
   },
   "afc-ai-cinema-festival-montreal-2027": {
    "firstSeen": "2026-09-20",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "afc-prompt-festival-toronto-2027": {
    "firstSeen": "2026-09-20",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "afc-seoul-ai-film-festival-2027": {
    "firstSeen": "2026-09-20",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-ai-cinema-festival-nyc-2027": {
    "firstSeen": "2026-09-20",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-ai-cinema-festival-cannes-2027": {
    "firstSeen": "2026-09-20",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-bengaluru-short-film-festival-ai-2027": {
    "firstSeen": "2026-09-20",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-ai-for-good-film-festival-2027": {
    "firstSeen": "2026-09-20",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "drift"
   },
   "mel-ai-cinema-festival-nyc-2027": {
@@ -767,7 +767,7 @@
   },
   "afc-gossip-goblin-showrunner-competition-2026": {
    "firstSeen": "2026-09-27",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "mel-ai-film-ads-awards-bali-2026": {
@@ -827,12 +827,12 @@
   },
   "afc-sin-camara-festival-cortos-ia-2027": {
    "firstSeen": "2026-10-04",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "unknown"
   },
   "afc-kerala-international-ai-film-festival-2027": {
    "firstSeen": "2026-10-04",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "afc-cine-prague-ai-film-festival-2026": {
@@ -842,12 +842,12 @@
   },
   "afc-ia-play-international-film-festival-madrid-2027": {
    "firstSeen": "2026-10-15",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "drift"
   },
   "afc-kcaif-2027": {
    "firstSeen": "2026-10-15",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-neuland-cinema-berlin-2026": {
@@ -882,7 +882,7 @@
   },
   "afc-florence-ai-festival-2026": {
    "firstSeen": "2026-10-15",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-iasff-2026": {
@@ -902,7 +902,7 @@
   },
   "afc-waiff-africa-abidjan-2027": {
    "firstSeen": "2026-10-15",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "drift"
   },
   "afc-ai-cinema-funamis-montreal-2027": {
@@ -912,17 +912,17 @@
   },
   "afc-waiff-cannes-2027": {
    "firstSeen": "2026-10-15",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "afc-uk-film-ai-awards-2027": {
    "firstSeen": "2026-10-15",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-horizons-ia-punta-del-este-2027": {
    "firstSeen": "2026-10-15",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "afc-artefact-ai-film-festival-2026": {
@@ -952,17 +952,17 @@
   },
   "afc-nyc-indie-cinema-and-ai-2027": {
    "firstSeen": "2026-10-17",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-london-ai-independent-2027": {
    "firstSeen": "2026-10-17",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-metamorph-tapnow-winter-2027": {
    "firstSeen": "2026-10-17",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-wandura-drama-challenge-2026": {
@@ -977,17 +977,17 @@
   },
   "afc-akool-ai-film-challenge-2026": {
    "firstSeen": "2026-10-20",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "afc-ai-cinema-quebec-city-2027": {
    "firstSeen": "2026-10-20",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-metamorph-tapnow-spring-2027": {
    "firstSeen": "2026-10-20",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-1-billion-ai-film-award-2027": {
@@ -997,17 +997,17 @@
   },
   "afc-turquoise-ai-film-festival-ankara-2027": {
    "firstSeen": "2026-10-21",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-ia-play-panama-2027": {
    "firstSeen": "2026-10-21",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-metamorph-tapnow-summer-2027": {
    "firstSeen": "2026-10-25",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-svaiiff-korea-2026": {
@@ -1017,17 +1017,17 @@
   },
   "afc-nexmuse-ai-music-video-contest-2027": {
    "firstSeen": "2026-10-30",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "afc-milan-ai-festival-2027": {
    "firstSeen": "2026-10-30",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-nextale-award-2026": {
    "firstSeen": "2026-10-31",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "afc-new-frames-eugfa-2026": {
@@ -1042,12 +1042,12 @@
   },
   "afc-twin-rivers-ai-film-festival-2027": {
    "firstSeen": "2026-10-31",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-ai-toronto-genre-awards-2027": {
    "firstSeen": "2026-10-31",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-ai-in-anime-prometheus-2026": {
@@ -1072,22 +1072,22 @@
   },
   "afc-montreal-ai-indie-festival-2027": {
    "firstSeen": "2026-11-07",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-ai-independent-montreal-festival-2027": {
    "firstSeen": "2026-11-07",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-kursaal-ai-film-festival-san-sebastian-2027": {
    "firstSeen": "2026-11-09",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "drift"
   },
   "afc-hong-kong-ai-international-film-festival-2027": {
    "firstSeen": "2026-11-09",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "afc-m-ai-international-ai-short-film-festival-2026": {
@@ -1097,12 +1097,12 @@
   },
   "afc-reel-sessions-black-ai-film-festival-2026": {
    "firstSeen": "2026-11-09",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-short-way-ai-narrative-short-2027": {
    "firstSeen": "2026-11-17",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-hainan-ai-film-gala-2026": {
@@ -1117,17 +1117,17 @@
   },
   "afc-indian-pixels-ai-film-festival-2027": {
    "firstSeen": "2026-11-17",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "drift"
   },
   "afc-chicago-ai-film-festival-2027": {
    "firstSeen": "2026-11-17",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-hkust-ai-film-festival-2027": {
    "firstSeen": "2026-11-17",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "afc-upstream-ai-short-film-festival-2027": {
@@ -1142,7 +1142,7 @@
   },
   "afc-altera-festival-2027": {
    "firstSeen": "2026-11-19",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-heygen-video-contest-2026": {
@@ -1167,17 +1167,17 @@
   },
   "afc-reelflix-ai-series-competition-2026": {
    "firstSeen": "2026-11-27",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "drift"
   },
   "afc-napoli-ai-film-festival-2027": {
    "firstSeen": "2026-11-27",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "afc-quince-international-15-second-film-festival-2027": {
    "firstSeen": "2026-11-27",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "unknown"
   },
   "afc-dubai-ai-film-award-2nd-edition-2026": {
@@ -1192,42 +1192,42 @@
   },
   "afc-muscat-ai-film-festival-2026": {
    "firstSeen": "2026-12-01",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "afc-aiukiff-ai-in-film-2027": {
    "firstSeen": "2026-12-01",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "afc-flick-ai-film-festival-2027": {
    "firstSeen": "2026-12-01",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "unknown"
   },
   "afc-kffss-ai-san-sebastian-2027": {
    "firstSeen": "2026-12-01",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "drift"
   },
   "afc-one-show-creative-use-of-ai-2027": {
    "firstSeen": "2026-12-01",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "afc-aaron-awards-2027": {
    "firstSeen": "2026-12-02",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "unknown"
   },
   "afc-cut-prize-2027": {
    "firstSeen": "2026-12-02",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "mel-ai-zone-international-ai-film-festival-2": {
    "firstSeen": "2026-12-02",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "blocked"
   },
   "afc-jade-lens-awards-2026": {
@@ -1237,29 +1237,74 @@
   },
   "afc-greenlight-competition-2026": {
    "firstSeen": "2026-12-05",
-   "checkedAt": "2026-12-09",
-   "status": "live"
+   "checkedAt": "2026-12-11",
+   "status": "drift"
   },
   "afc-omni-errata-2027": {
    "firstSeen": "2026-12-07",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "live"
   },
   "afc-cascadestudio-greenlight-competition-2026": {
    "firstSeen": "2026-12-09",
-   "checkedAt": "2026-12-09",
-   "status": "drift"
+   "checkedAt": "2026-12-11",
+   "status": "live"
   },
   "afc-omni-tokyo-2027": {
    "firstSeen": "2026-12-09",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
    "status": "drift"
   },
   "afc-story-league-ai-video-trailer-2027": {
    "firstSeen": "2026-12-09",
-   "checkedAt": "2026-12-09",
+   "checkedAt": "2026-12-11",
+   "status": "live"
+  },
+  "mel-ai-film-award-2027-at-the-1-billion-foll": {
+   "firstSeen": "2026-12-11",
+   "checkedAt": "2026-12-11",
+   "status": "live"
+  },
+  "mel-turquoise-ai-film-festival-2027": {
+   "firstSeen": "2026-12-11",
+   "checkedAt": "2026-12-11",
+   "status": "live"
+  },
+  "mel-ai-cinema-festival-berlin-2027": {
+   "firstSeen": "2026-12-11",
+   "checkedAt": "2026-12-11",
+   "status": "blocked"
+  },
+  "mel-ai-movie-awards-aima-magaluf-2027": {
+   "firstSeen": "2026-12-11",
+   "checkedAt": "2026-12-11",
+   "status": "unknown"
+  },
+  "mel-world-ai-film-festival-waiff-cannes-2027": {
+   "firstSeen": "2026-12-11",
+   "checkedAt": "2026-12-11",
+   "status": "live"
+  },
+  "mel-ai-filmfest-2027": {
+   "firstSeen": "2026-12-11",
+   "checkedAt": "2026-12-11",
+   "status": "unknown"
+  },
+  "mel-dasein-ai-film-festival-2027": {
+   "firstSeen": "2026-12-11",
+   "checkedAt": "2026-12-11",
+   "status": "unknown"
+  },
+  "mel-rain-film-festival-2027": {
+   "firstSeen": "2026-12-11",
+   "checkedAt": "2026-12-11",
+   "status": "live"
+  },
+  "mel-runway-ai-festival-2027": {
+   "firstSeen": "2026-12-11",
+   "checkedAt": "2026-12-11",
    "status": "live"
   }
  },
- "updatedAt": "2026-12-09T05:18:21+00:00"
+ "updatedAt": "2026-12-11T10:46:53+00:00"
 }
