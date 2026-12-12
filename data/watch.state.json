@@ -3747,8 +3747,101 @@
   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQclg3cFJlR0hRRTVzajFkODBzODlPUmktcTFERmRDakhWamktcHhJYnJqVEhBV3NwSzdCUUZvRm1Ydm1Sc3JlX3ItU1ZTLU45VldTa2o0ZFlOLVY3V2FTemhHdzBWNjNTeXI2ajBTT1AzUTdQNFIwTURvcGJ6WmJKR1h2UmtwOUV4di1VemNuTzUxd2lNQ1VYT3BYTl8zUUJ4WUVzQmlDNTQ5aklVUlpXZjNjcFFkNjBtRHdFNXRibWlyTXlLSEJsMzV0STlQUFlhUnNod1JpUnVocmJuekNkbTdXa3k5YzZ3U3VibzFXdzNWODk1dGQzLXZUVkg?oc=5": {
    "first": "2026-12-09",
    "brand": "news"
+  },
+  "https://www.artbreeder.com/contests/21690572f8dfc8437842e2229f5c": {
+   "first": "2026-12-12",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://www.artbreeder.com/contests/7da9cc32139cbe2378f0e92e8047": {
+   "first": "2026-12-12",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://www.artbreeder.com/contests/8f9dd6c81df0252eab883884a6ae": {
+   "first": "2026-12-12",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://civitai.com/articles/40958/crucibles-popularity-contest-please-do-not-cheat-and-ruin-a-great-thing": {
+   "first": "2026-12-12",
+   "brand": "Civitai",
+   "skipped": "noisy"
+  },
+  "https://civitai.com/articles/41054/psa-jingle-deez-riffs-xmas-metal-contest": {
+   "first": "2026-12-12",
+   "brand": "Civitai",
+   "skipped": "noisy"
+  },
+  "https://pixai.art/contest/user-anime-multiverse-collide": {
+   "first": "2026-12-12",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-flowerpot-contest": {
+   "first": "2026-12-12",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-for-honkai-star-rail-version-50": {
+   "first": "2026-12-12",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-jun-maeda-memorial": {
+   "first": "2026-12-12",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-kyle-s-partner": {
+   "first": "2026-12-12",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-memory-with-animals": {
+   "first": "2026-12-12",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-midnight-sun": {
+   "first": "2026-12-12",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-pokemon-30th": {
+   "first": "2026-12-12",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-stay-gold": {
+   "first": "2026-12-12",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-suisui-reunion": {
+   "first": "2026-12-12",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-the-gentle-healer": {
+   "first": "2026-12-12",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-the-little-planet": {
+   "first": "2026-12-12",
+   "brand": "PixAI"
+  },
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVERQTDc4RXdCcDJMNFNlRUdScjM5U0dIZVB5dzJZN3N5ZlhkYXJTVE9VY0RpYkczQmxqRXBjRmx3dDNTNERETFVBVlhfVjFPYWI2R1RtSlZ2WnJZUHYwanZ0VGZDWEJpLVNxLWw5WWVEd3VIWlJTQ2c2SHdwSTR1b2wwWGFoVGZIUHExYngyR18zbTJDdnBoOVdmeXpsVlg5T3p4NVlBLW40SzNIYWN1SlhWemFkWG1CMlRMazY2bw?oc=5": {
+   "first": "2026-12-12",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wWG4yV3diV3AzZmtLaTk5S2tleWZDTzF0M0lrRDZMNGdsVUdud2U5bHVVeTFTQWNOYUN0aTVyekpjMkxPeFg0U3ZjUFpHRERvWm44cmNHdWxqa29CSWl0M3c0c3k?oc=5": {
+   "first": "2026-12-12",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdEhWNERTNjJ5VFZ2UnloNVdBV0NKXzF5U2YyblZmRVBsQThOTDlvQ0JsS0ViSjF1QmRud2pNYWZYMThkV2w3M1FNMXVnUS1LaDFjZEd1c0N3WE41Y29mU3VqVThPN2F2dTVNcGNHZFhfbUdIaXJZby1FOERXeWdPRjN0Mm82LXZBRjhfUWg2WHJSc2I0NTRPeEVUTlNFTXVLVkJxbXc1azhKVTlkc3EwbWQxUE9mWWZ3Qno2VlEzVDRiM2x3bFlyZ1AzTUhNZWs?oc=5": {
+   "first": "2026-12-12",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOb2U0ejQwMGt5ZjRHWFVmUF92d3MzWjNaVXlCelV0dU1qWjhfZXZZNzNvM1ptbU8wcEk4V2p2d3JnRlNiYVBZeHhFS2pZbDB0MExIRjlYZUFKYzF5QUNYNHM2ZU1kdTVwMC1yczI2YzBONVgtaUJ0RzFBeXlHRzBVdFliV0xkUGY4VUVtVVIwcFpBMTNmNkVYa1F0dkloOWtfY2dTU0Zuemw4b3o4YW5xUTRwenZSaEtFTjhueEliUGFHY2syY09kbEtIM3FwOURoMEZnRkkxeTEzNXp2U1pHaE5WV1BudjFpY2JGSDNGdHNDZ3FpcUE?oc=5": {
+   "first": "2026-12-12",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0NNU1Rxb0RzZjNBUVZNS3hDWk54UnV4RVV6TVN4M0ZpYjhyMkJiVFlvd2NwNWd2WmhrMnlwRGxQT1k1OHhMUWk4SC1yVTRtMmRHVjRma3hicHZ2aTFib01DdEhtTC1DdXEzYzRMakJ1RTItVi1QSkdvMjlvak9RODJXOThSWVRnemtqLUtJbTFMTVg3Y0HSAZsBQVVfeXFMUF8zWklGS2FTZHFURXZqZ2pqTEV1YXlfNndieml2c1ZhOWtRU1E2UkQtZ2VfS0JaOHlJbFpLcjFtYkp6RUlaTXNvejI5R2RkMlJLN2l0RjhmeHV1a2pUTzhXanV4ajRGWlA0ck1uSnFfMXNHekMyMkxuVWZaM2tHSGlGbmtGVGExSWlrbTRLZnNFR3FIaXFraHVObzg?oc=5": {
+   "first": "2026-12-12",
+   "brand": "news"
   }
  },
- "updatedAt": "2026-12-09T05:26:00+00:00",
- "seenCount": 894
+ "updatedAt": "2026-12-12T10:56:57+00:00",
+ "seenCount": 916
 }
