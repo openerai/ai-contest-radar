@@ -3840,8 +3840,117 @@
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0NNU1Rxb0RzZjNBUVZNS3hDWk54UnV4RVV6TVN4M0ZpYjhyMkJiVFlvd2NwNWd2WmhrMnlwRGxQT1k1OHhMUWk4SC1yVTRtMmRHVjRma3hicHZ2aTFib01DdEhtTC1DdXEzYzRMakJ1RTItVi1QSkdvMjlvak9RODJXOThSWVRnemtqLUtJbTFMTVg3Y0HSAZsBQVVfeXFMUF8zWklGS2FTZHFURXZqZ2pqTEV1YXlfNndieml2c1ZhOWtRU1E2UkQtZ2VfS0JaOHlJbFpLcjFtYkp6RUlaTXNvejI5R2RkMlJLN2l0RjhmeHV1a2pUTzhXanV4ajRGWlA0ck1uSnFfMXNHekMyMkxuVWZaM2tHSGlGbmtGVGExSWlrbTRLZnNFR3FIaXFraHVObzg?oc=5": {
    "first": "2026-12-12",
    "brand": "news"
+  },
+  "https://www.artbreeder.com/contests/1353d94def2034ed7e727d7d0533": {
+   "first": "2026-12-16",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://www.artbreeder.com/contests/813e0e97d29a8197f08cb304f70e": {
+   "first": "2026-12-16",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://www.artbreeder.com/contests/e8ab6bcb6550e8e2d24745a21363": {
+   "first": "2026-12-16",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://www.artbreeder.com/contests/f7c37c516e98b84f0c609a8ab4e1": {
+   "first": "2026-12-16",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://higgsfield.ai/contests/wcc-close-enough": {
+   "first": "2026-12-16",
+   "brand": "Higgsfield"
+  },
+  "https://pixai.art/contest/user-1st-recipe-promotion-contest": {
+   "first": "2026-12-16",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-ai-illustration-tribute-showcase": {
+   "first": "2026-12-16",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-alcremie-s-sweet-magic": {
+   "first": "2026-12-16",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-drunk-goddess": {
+   "first": "2026-12-16",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-endfield-winter": {
+   "first": "2026-12-16",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-jason-lucia-partners-in-vice-city": {
+   "first": "2026-12-16",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-playing-in-the-snow": {
+   "first": "2026-12-16",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-pokemon-villain-admin-contest": {
+   "first": "2026-12-16",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-rossis-christmas": {
+   "first": "2026-12-16",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-silent-companion": {
+   "first": "2026-12-16",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-yangyang-returns": {
+   "first": "2026-12-16",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-zoro-and-sanji-fighting-back-to-back": {
+   "first": "2026-12-16",
+   "brand": "PixAI"
+  },
+  "https://app.klingai.com/global/activity-zone#kling45previewactionfilmchallengebattlehardbringtheheat": {
+   "first": "2026-12-16",
+   "brand": "Kling AI",
+   "via": "render"
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZEV3UGZGbFR3QUtEemZoUEJ6b24xNV9ncDNjdzlNY2NndE91VW5sV0h0MEVPZnR2dW9IM3FaeDJEc3ZjWUw1XzVVeFh1VEVBcHBjRTdPUEc0czloQ21LODlUQlN4QklkalZFSWRFRVlNR1hacUhlSUt2bklNM1JSTG1KMnVzbzk1WG9KeTBuRXZBTTdSRFo3ZA?oc=5": {
+   "first": "2026-12-16",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iSkZWMEZQWDBENXlBelZMMVFQWVdVNjk3QWRJRFJEaUFSMWw4dldka0R6anFnTE4tUUdRNTJ6aW94cVI0V25BLWR5dTFSbE04RGNScTViZWpHX0RHV2VBbldEc3RJaHdYVVllcg?oc=5": {
+   "first": "2026-12-16",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ0hGdDR6RmRvUXR6RG9FcG5SS1doVXpzdnQ5VVNnN0JyUUYzaTR1STZCOWFMSTZnaGRCczAybERFVWpQa0VPOGFxWWtqb3JNSDY4Sm5sOF81TVd3bEUxU3Z0VjFOT3I4dkNfQ2FoWVdHOXlpR0VUX0ZuS1o3WmRJS2padm9KRlN0WFl2VkpPM0ZLQWZYSTJtR0V1X3NucTVxR0RSaFpwN0ZFRzJxUmoxSFFTWQ?oc=5": {
+   "first": "2026-12-16",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPekNIOXdKTmEteHZtU2szdG5rS0FhallDZ1Ffckk1OUtHcGN5TzRTTDl4R2RTSnB1WTJFX055V2dXbVFOUUpRQnpITlhhWUlKdzVqcVdlZTU1Ymg1eEtYRllDZnVwZzB5elRiaUZFSmZlX3YtRWo3SDltRE00TzNCQ2l0UzFiMGxlZXFfWTJLTUlxWWp4cERuczdTMmV5czExV0w4LTVwRTBYVTFLR0Y5YVY5ME1SZw?oc=5": {
+   "first": "2026-12-16",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOd2l6OU53Qll5T0psODhPNEYxbWloUmtnOThwYXFyUGpXVWIyd2tJenV4WmlaY09rSVI4VzlzY1ZJMTRxaEVwb19pLTFnX09tV2FDb3FFUmRKdXp5Yl8yMUZWeUc3a2F2dnM3bDFQNDZiY2x1ekFxclVIMHI5dEJkWGExMFd2UW14QTNod1VnaFJIejNNcFpDb2hCcHJyQWl4Mm1GSnM4dXh6YVdsazRjNXpodmktbENGSHdYekNmQ05lUUZnNFVuX2VDTndFNGRIbXYyY29XRzFwNV94YXVOYmd0NmEyRUltSUdsSURaSmxha3pGT3c?oc=5": {
+   "first": "2026-12-16",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTXlCWHU5bmVXVjdJWEtGWWFaUVRVWF8zNU5kcG93dFRiTVhGSElTQ0tFeFpWaUFLNGN2U21PWjZVcUI2VlBzTmlpSUpVdV9BbnROS0pCTlJxa2UtV0tQX0NWV0loUzF5NEtuOExaYjVQakY5TDJiSUNkU1RWM2QzS0g5YV9YVHRvMEFqNDI1VktSc1VkWUxmX0NHWEJKYm1Uemd2bTA0OTF4WmNfcExIS1R0TUxOWEE2?oc=5": {
+   "first": "2026-12-16",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZHJKMlNGa1l6SGJPdHJrRGQyTi1KNFFjeWFxV2NtUG9jQ1daX2xTNlZFRWlqZWNJYzN3WGpWelBreHNfS1ZtUFlCZnU4OF8xa0VJdE15ZzBqLTljMExDWDgteU9DQzBOQ1RMLW4tUnZyZmlXallBMEFnQ3pYQlVwcG81M20xOUhrSEZ2THFQUERIMExi?oc=5": {
+   "first": "2026-12-16",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQllVazNkclE0ZVU1N2pUZGNKRFluck1UUHRoN1p4V2NfSGViWmF6d056TXJUcEFHNTNEbjFfQzhnLTlPOG16Q092SlRuRTYzSHp3ZTdTUVlaUUo1eV91Yy00RWR3MkZ4UjZ4RExaNVl5SnppMFdoMGpRZUFqeHVmLUhGLTNTNjFzZjVTMlg5Nlo2MVptbWFmVlZkbmFWM0dZS3k3OE5fMA?oc=5": {
+   "first": "2026-12-16",
+   "brand": "news"
   }
  },
- "updatedAt": "2026-12-12T10:56:57+00:00",
- "seenCount": 916
+ "updatedAt": "2026-12-16T09:29:56+00:00",
+ "seenCount": 942
 }

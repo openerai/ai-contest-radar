@@ -6,49 +6,8 @@
   "\"status\": \"done\" 으로 표시하면 다음 실행 때 빠집니다.",
   "마감일이 지난 항목, 마감일을 못 뽑은 채 30일이 지난 항목은 자동으로 빠집니다."
  ],
- "updatedAt": "2026-12-12T10:56:57+00:00",
+ "updatedAt": "2026-12-16T09:29:56+00:00",
  "items": [
-  {
-   "discovered": "2026-10-14",
-   "brand": "PixAI",
-   "url": "https://pixai.art/en/contest/user-puffo-style",
-   "title": "Puffo style Competition | Contest | PixAI",
-   "deadline": "2026-12-12",
-   "deadlineGuess": null,
-   "deadlineEvidence": "JSON-LD Event.endDate",
-   "confidence": "high",
-   "cashUsd": 0,
-   "status": "new",
-   "draft": {
-    "id": "pixai-user-puffo-style",
-    "title": "Puffo style Competition | Contest | PixAI",
-    "org": "PixAI",
-    "orgType": "플랫폼",
-    "orgTier": "mid",
-    "cat": "AI 필름",
-    "deadline": "2026-12-12",
-    "tz": "현지",
-    "recur": "once",
-    "cash": 0,
-    "credit": 0,
-    "prizeText": "상금 정보는 공고 확인",
-    "who": "공고 확인 필요",
-    "whoType": "전세계 누구나",
-    "fee": "free",
-    "feeText": "무료(확인 필요)",
-    "entry": "플랫폼 제출",
-    "career": "platform",
-    "bonus": [],
-    "note": "The goal? Very simple! Create the best artwork using my \"Puffo Style\" LoRA. If you want to see what it looks like, visit my profile—I’ve posted a few examples.…",
-    "url": "https://pixai.art/en/contest/user-puffo-style",
-    "tags": [
-     "플랫폼"
-    ],
-    "verify": [
-     "prize"
-    ]
-   }
-  },
   {
    "discovered": "2026-10-16",
    "brand": "PixAI",
@@ -500,47 +459,6 @@
   },
   {
    "discovered": "2026-11-14",
-   "brand": "Higgsfield",
-   "url": "https://higgsfield.ai/talent-contest",
-   "title": "Higgsfield Talent Contest",
-   "deadline": null,
-   "deadlineGuess": "2027-03-20",
-   "deadlineEvidence": "lowing 457 Views 71 Likes Dash Digital Studio Ras Al Khaimah, United Arab Emirates Joined March 2025 Congratulations! Your project",
-   "confidence": "low",
-   "cashUsd": 1000000,
-   "status": "new",
-   "draft": {
-    "id": "higgsfield-talent-contest",
-    "title": "Higgsfield Talent Contest",
-    "org": "Higgsfield",
-    "orgType": "플랫폼",
-    "orgTier": "top",
-    "cat": "AI 필름",
-    "deadline": null,
-    "tz": "현지",
-    "recur": "once",
-    "cash": 1000000,
-    "credit": 0,
-    "prizeText": "현금 약 $1,000,000",
-    "who": "공고 확인 필요",
-    "whoType": "전세계 누구나",
-    "fee": "sub",
-    "feeText": "Higgsfield 구독 필요",
-    "entry": "플랫폼 제출",
-    "career": "platform",
-    "bonus": [],
-    "note": "Create with Higgsfield AI, share your work with the community, and take part in the Higgsfield Talent Contest.",
-    "url": "https://higgsfield.ai/talent-contest",
-    "tags": [
-     "플랫폼"
-    ],
-    "verify": [
-     "deadline"
-    ]
-   }
-  },
-  {
-   "discovered": "2026-11-14",
    "brand": "PixAI",
    "url": "https://pixai.art/contest/user-anastasya",
    "title": "Coronation Beneath a Frozen Moon ❄️ Anastasya Art Contest | PixAI",
@@ -572,47 +490,6 @@
     "bonus": [],
     "note": "Beneath a cold moon, bring Anastasya’s extraordinary presence to life. ❄️ Create an artwork starring Anastasya from Genshin Impact! Capture an aloof and…",
     "url": "https://pixai.art/contest/user-anastasya",
-    "tags": [
-     "플랫폼"
-    ],
-    "verify": [
-     "prize"
-    ]
-   }
-  },
-  {
-   "discovered": "2026-11-14",
-   "brand": "PixAI",
-   "url": "https://pixai.art/contest/user-calligraphy-contest",
-   "title": "Calligraphy Contest | PixAI",
-   "deadline": "2026-12-12",
-   "deadlineGuess": null,
-   "deadlineEvidence": "JSON-LD Event.endDate",
-   "confidence": "high",
-   "cashUsd": 0,
-   "status": "new",
-   "draft": {
-    "id": "pixai-user-calligraphy-contest",
-    "title": "Calligraphy Contest | PixAI",
-    "org": "PixAI",
-    "orgType": "플랫폼",
-    "orgTier": "mid",
-    "cat": "앱·개발",
-    "deadline": "2026-12-12",
-    "tz": "현지",
-    "recur": "once",
-    "cash": 0,
-    "credit": 0,
-    "prizeText": "상금 정보는 공고 확인",
-    "who": "공고 확인 필요",
-    "whoType": "전세계 누구나",
-    "fee": "free",
-    "feeText": "무료(확인 필요)",
-    "entry": "플랫폼 제출",
-    "career": "platform",
-    "bonus": [],
-    "note": "There’s only a little over a month left in the year. Something that happened this year, your aspirations for next year, or even a doodle. Anything goes! Have…",
-    "url": "https://pixai.art/contest/user-calligraphy-contest",
     "tags": [
      "플랫폼"
     ],
@@ -830,47 +707,6 @@
   {
    "discovered": "2026-11-25",
    "brand": "PixAI",
-   "url": "https://pixai.art/contest/user-dark-gothic",
-   "title": "Dark Gothic Art Contest | PixAI",
-   "deadline": "2026-12-12",
-   "deadlineGuess": null,
-   "deadlineEvidence": "JSON-LD Event.endDate",
-   "confidence": "high",
-   "cashUsd": 0,
-   "status": "new",
-   "draft": {
-    "id": "pixai-user-dark-gothic",
-    "title": "Dark Gothic Art Contest | PixAI",
-    "org": "PixAI",
-    "orgType": "플랫폼",
-    "orgTier": "mid",
-    "cat": "AI 필름",
-    "deadline": "2026-12-12",
-    "tz": "현지",
-    "recur": "once",
-    "cash": 0,
-    "credit": 0,
-    "prizeText": "상금 정보는 공고 확인",
-    "who": "공고 확인 필요",
-    "whoType": "전세계 누구나",
-    "fee": "free",
-    "feeText": "무료(확인 필요)",
-    "entry": "플랫폼 제출",
-    "career": "platform",
-    "bonus": [],
-    "note": "Explore the dark atmosphere of Gothic art! Create an illustration inspired by Gothic aesthetics, featuring deep shadows, dramatic lighting, and painterly…",
-    "url": "https://pixai.art/contest/user-dark-gothic",
-    "tags": [
-     "플랫폼"
-    ],
-    "verify": [
-     "prize"
-    ]
-   }
-  },
-  {
-   "discovered": "2026-11-25",
-   "brand": "PixAI",
    "url": "https://pixai.art/contest/user-headwear-cutouts",
    "title": "🧢 Ears Out, Hats On! 🦊 – AI Art Contest | PixAI",
    "deadline": "2026-12-25",
@@ -901,47 +737,6 @@
     "bonus": [],
     "note": "🧢 No more squished ears! With the Headwear Cutouts LoRA, you can give your Kemonomimi characters stylish headwear that fits like a glove. Show us how…",
     "url": "https://pixai.art/contest/user-headwear-cutouts",
-    "tags": [
-     "플랫폼"
-    ],
-    "verify": [
-     "prize"
-    ]
-   }
-  },
-  {
-   "discovered": "2026-11-25",
-   "brand": "PixAI",
-   "url": "https://pixai.art/contest/user-lets-go-skiing",
-   "title": "Let's go skiing！🏂 – AI Art Contest | PixAI",
-   "deadline": "2026-12-14",
-   "deadlineGuess": null,
-   "deadlineEvidence": "JSON-LD Event.endDate",
-   "confidence": "high",
-   "cashUsd": 0,
-   "status": "new",
-   "draft": {
-    "id": "pixai-user-lets-go-skiing",
-    "title": "Let's go skiing！🏂 – AI Art Contest | PixAI",
-    "org": "PixAI",
-    "orgType": "플랫폼",
-    "orgTier": "mid",
-    "cat": "AI 필름",
-    "deadline": "2026-12-14",
-    "tz": "현지",
-    "recur": "once",
-    "cash": 0,
-    "credit": 0,
-    "prizeText": "상금 정보는 공고 확인",
-    "who": "공고 확인 필요",
-    "whoType": "전세계 누구나",
-    "fee": "free",
-    "feeText": "무료(확인 필요)",
-    "entry": "플랫폼 제출",
-    "career": "platform",
-    "bonus": [],
-    "note": "Welcome to draw wonderful winter skiing moments. You may create works featuring companions in snow, ski resort scenery, skiing gears and clear winter skies.…",
-    "url": "https://pixai.art/contest/user-lets-go-skiing",
     "tags": [
      "플랫폼"
     ],
@@ -1024,47 +819,6 @@
     "bonus": [],
     "note": "Let's have a Christmas party together🎵 The entry condition is \"Christmas-related images.\" As long as it evokes Christmas, it's OK! Let's have a fun and lively…",
     "url": "https://pixai.art/contest/user-xmas-party",
-    "tags": [
-     "플랫폼"
-    ],
-    "verify": [
-     "prize"
-    ]
-   }
-  },
-  {
-   "discovered": "2026-11-25",
-   "brand": "PixAI",
-   "url": "https://pixai.art/contest/user-yu-gi-oh-female-monster-card-theme",
-   "title": "Yu-Gi-Oh! Female Monster Card Theme – AI Art Contest | PixAI",
-   "deadline": "2026-12-12",
-   "deadlineGuess": null,
-   "deadlineEvidence": "JSON-LD Event.endDate",
-   "confidence": "high",
-   "cashUsd": 0,
-   "status": "new",
-   "draft": {
-    "id": "pixai-user-yu-gi-oh-female-monster-card-theme",
-    "title": "Yu-Gi-Oh! Female Monster Card Theme – AI Art Contest | PixAI",
-    "org": "PixAI",
-    "orgType": "플랫폼",
-    "orgTier": "mid",
-    "cat": "AI 필름",
-    "deadline": "2026-12-12",
-    "tz": "현지",
-    "recur": "once",
-    "cash": 0,
-    "credit": 0,
-    "prizeText": "상금 정보는 공고 확인",
-    "who": "공고 확인 필요",
-    "whoType": "전세계 누구나",
-    "fee": "free",
-    "feeText": "무료(확인 필요)",
-    "entry": "플랫폼 제출",
-    "career": "platform",
-    "bonus": [],
-    "note": "Welcome PixAI players to this contest! Today's accepted theme is \"Yu-Gi-Oh!\", focusing on the \"female\" monster card closest to your heart. Please respect the…",
-    "url": "https://pixai.art/contest/user-yu-gi-oh-female-monster-card-theme",
     "tags": [
      "플랫폼"
     ],
@@ -1282,47 +1036,6 @@
   {
    "discovered": "2026-12-02",
    "brand": "PixAI",
-   "url": "https://pixai.art/contest/user-ice-element-event",
-   "title": "Ice Element Event – AI Art Contest | PixAI",
-   "deadline": "2026-12-15",
-   "deadlineGuess": null,
-   "deadlineEvidence": "JSON-LD Event.endDate",
-   "confidence": "high",
-   "cashUsd": 0,
-   "status": "new",
-   "draft": {
-    "id": "pixai-user-ice-element-event",
-    "title": "Ice Element Event – AI Art Contest | PixAI",
-    "org": "PixAI",
-    "orgType": "플랫폼",
-    "orgTier": "mid",
-    "cat": "AI 필름",
-    "deadline": "2026-12-15",
-    "tz": "현지",
-    "recur": "once",
-    "cash": 0,
-    "credit": 0,
-    "prizeText": "상금 정보는 공고 확인",
-    "who": "공고 확인 필요",
-    "whoType": "전세계 누구나",
-    "fee": "free",
-    "feeText": "무료(확인 필요)",
-    "entry": "플랫폼 제출",
-    "career": "platform",
-    "bonus": [],
-    "note": "Welcome to the Ice Element Event! Winter is just around the corner, and it's time to unleash the ultimate power of 100% Ice Element! For this event, I'm…",
-    "url": "https://pixai.art/contest/user-ice-element-event",
-    "tags": [
-     "플랫폼"
-    ],
-    "verify": [
-     "prize"
-    ]
-   }
-  },
-  {
-   "discovered": "2026-12-02",
-   "brand": "PixAI",
    "url": "https://pixai.art/contest/user-illustrations-themed-around-winter",
    "title": "[4th Prize Pool Giveaway!] Illustrations Themed around Winter – AI Art Contest | PixAI",
    "deadline": "2026-12-31",
@@ -1353,47 +1066,6 @@
     "bonus": [],
     "note": "4th Prize-Sharing Campaign! This time, we are calling for illustrations themed around winter. Any style or setting is welcome! ※Please refrain from submitting…",
     "url": "https://pixai.art/contest/user-illustrations-themed-around-winter",
-    "tags": [
-     "플랫폼"
-    ],
-    "verify": [
-     "prize"
-    ]
-   }
-  },
-  {
-   "discovered": "2026-12-02",
-   "brand": "PixAI",
-   "url": "https://pixai.art/contest/user-inuit-girl",
-   "title": "7th LoRA Promotion Contest! | PixAI",
-   "deadline": "2026-12-14",
-   "deadlineGuess": null,
-   "deadlineEvidence": "JSON-LD Event.endDate",
-   "confidence": "high",
-   "cashUsd": 0,
-   "status": "new",
-   "draft": {
-    "id": "pixai-user-inuit-girl",
-    "title": "7th LoRA Promotion Contest! | PixAI",
-    "org": "PixAI",
-    "orgType": "플랫폼",
-    "orgTier": "mid",
-    "cat": "AI 필름",
-    "deadline": "2026-12-14",
-    "tz": "현지",
-    "recur": "once",
-    "cash": 0,
-    "credit": 0,
-    "prizeText": "상금 정보는 공고 확인",
-    "who": "공고 확인 필요",
-    "whoType": "전세계 누구나",
-    "fee": "free",
-    "feeText": "무료(확인 필요)",
-    "entry": "플랫폼 제출",
-    "career": "platform",
-    "bonus": [],
-    "note": "To commemorate our 7th edition, we're making it extra special. With heartfelt gratitude to everyone who used the LoRA so much. This time, it will be an Inuit…",
-    "url": "https://pixai.art/contest/user-inuit-girl",
     "tags": [
      "플랫폼"
     ],
@@ -1487,47 +1159,6 @@
   {
    "discovered": "2026-12-02",
    "brand": "PixAI",
-   "url": "https://pixai.art/contest/user-robot-festival",
-   "title": "Make it shine! Your very own 'Robot'!! – AI Art Contest | PixAI",
-   "deadline": "2026-12-15",
-   "deadlineGuess": null,
-   "deadlineEvidence": "JSON-LD Event.endDate",
-   "confidence": "high",
-   "cashUsd": 0,
-   "status": "new",
-   "draft": {
-    "id": "pixai-user-robot-festival",
-    "title": "Make it shine! Your very own 'Robot'!! – AI Art Contest | PixAI",
-    "org": "PixAI",
-    "orgType": "플랫폼",
-    "orgTier": "mid",
-    "cat": "AI 필름",
-    "deadline": "2026-12-15",
-    "tz": "현지",
-    "recur": "once",
-    "cash": 0,
-    "credit": 0,
-    "prizeText": "상금 정보는 공고 확인",
-    "who": "공고 확인 필요",
-    "whoType": "전세계 누구나",
-    "fee": "free",
-    "feeText": "무료(확인 필요)",
-    "entry": "플랫폼 제출",
-    "career": "platform",
-    "bonus": [],
-    "note": "\"Robots\"... A world featuring mecha is truly full of wonder, isn't it? Generating original robots is also full of exciting possibilities! The theme for this…",
-    "url": "https://pixai.art/contest/user-robot-festival",
-    "tags": [
-     "플랫폼"
-    ],
-    "verify": [
-     "prize"
-    ]
-   }
-  },
-  {
-   "discovered": "2026-12-02",
-   "brand": "PixAI",
    "url": "https://pixai.art/contest/user-robots-join-humanity",
    "title": "Robots Joining Human Life – AI Art Contest | PixAI",
    "deadline": "2027-02-25",
@@ -1558,47 +1189,6 @@
     "bonus": [],
     "note": "Imagine a world where robots become part of our everyday lives! From helpful household assistants and futuristic coworkers to loyal companions, creative…",
     "url": "https://pixai.art/contest/user-robots-join-humanity",
-    "tags": [
-     "플랫폼"
-    ],
-    "verify": [
-     "prize"
-    ]
-   }
-  },
-  {
-   "discovered": "2026-12-02",
-   "brand": "PixAI",
-   "url": "https://pixai.art/contest/user-russian-girl",
-   "title": "6th LoRA Promotion Contest! | PixAI",
-   "deadline": "2026-12-15",
-   "deadlineGuess": null,
-   "deadlineEvidence": "JSON-LD Event.endDate",
-   "confidence": "high",
-   "cashUsd": 0,
-   "status": "new",
-   "draft": {
-    "id": "pixai-user-russian-girl",
-    "title": "6th LoRA Promotion Contest! | PixAI",
-    "org": "PixAI",
-    "orgType": "플랫폼",
-    "orgTier": "mid",
-    "cat": "AI 필름",
-    "deadline": "2026-12-15",
-    "tz": "현지",
-    "recur": "once",
-    "cash": 0,
-    "credit": 0,
-    "prizeText": "상금 정보는 공고 확인",
-    "who": "공고 확인 필요",
-    "whoType": "전세계 누구나",
-    "fee": "free",
-    "feeText": "무료(확인 필요)",
-    "entry": "플랫폼 제출",
-    "career": "platform",
-    "bonus": [],
-    "note": "The subject this time is a Russian girl. She has a different charm from the Norwegian beauty I made before. A lot of people were also rooting for Russian…",
-    "url": "https://pixai.art/contest/user-russian-girl",
     "tags": [
      "플랫폼"
     ],
@@ -2275,47 +1865,6 @@
   {
    "discovered": "2026-12-05",
    "brand": "PixAI",
-   "url": "https://pixai.art/contest/user-starry-duet",
-   "title": "A Duet Across the Stars – AI Art Contest | PixAI",
-   "deadline": "2026-12-12",
-   "deadlineGuess": null,
-   "deadlineEvidence": "JSON-LD Event.endDate",
-   "confidence": "high",
-   "cashUsd": 0,
-   "status": "new",
-   "draft": {
-    "id": "pixai-user-starry-duet",
-    "title": "A Duet Across the Stars – AI Art Contest | PixAI",
-    "org": "PixAI",
-    "orgType": "플랫폼",
-    "orgTier": "mid",
-    "cat": "AI 필름",
-    "deadline": "2026-12-12",
-    "tz": "현지",
-    "recur": "once",
-    "cash": 0,
-    "credit": 0,
-    "prizeText": "상금 정보는 공고 확인",
-    "who": "공고 확인 필요",
-    "whoType": "전세계 누구나",
-    "fee": "free",
-    "feeText": "무료(확인 필요)",
-    "entry": "플랫폼 제출",
-    "career": "platform",
-    "bonus": [],
-    "note": "With the arrival of the collaboration between Zenless Zone Zero and Honkai: Star Rail, two beloved songstresses from different worlds—Robin and Astra Yao—come…",
-    "url": "https://pixai.art/contest/user-starry-duet",
-    "tags": [
-     "플랫폼"
-    ],
-    "verify": [
-     "prize"
-    ]
-   }
-  },
-  {
-   "discovered": "2026-12-05",
-   "brand": "PixAI",
    "url": "https://pixai.art/contest/user-year-end-festival",
    "title": "Magical Year-End Festival ✨️ – AI Art Contest | PixAI",
    "deadline": "2026-12-20",
@@ -2644,47 +2193,6 @@
   {
    "discovered": "2026-12-09",
    "brand": "PixAI",
-   "url": "https://pixai.art/contest/user-needy-expression",
-   "title": "A Sweet, Needy Side Only You Get to See ♡ – AI Art Contest | PixAI",
-   "deadline": "2026-12-15",
-   "deadlineGuess": null,
-   "deadlineEvidence": "JSON-LD Event.endDate",
-   "confidence": "high",
-   "cashUsd": 0,
-   "status": "new",
-   "draft": {
-    "id": "pixai-user-needy-expression",
-    "title": "A Sweet, Needy Side Only You Get to See ♡ – AI Art Contest | PixAI",
-    "org": "PixAI",
-    "orgType": "플랫폼",
-    "orgTier": "mid",
-    "cat": "AI 필름",
-    "deadline": "2026-12-15",
-    "tz": "현지",
-    "recur": "once",
-    "cash": 0,
-    "credit": 0,
-    "prizeText": "상금 정보는 공고 확인",
-    "who": "공고 확인 필요",
-    "whoType": "전세계 누구나",
-    "fee": "free",
-    "feeText": "무료(확인 필요)",
-    "entry": "플랫폼 제출",
-    "career": "platform",
-    "bonus": [],
-    "note": "Just as the title says, please generate illustrations of sweet, needy expressions and affectionate poses shown only to you (someone close to them)! Any gender…",
-    "url": "https://pixai.art/contest/user-needy-expression",
-    "tags": [
-     "플랫폼"
-    ],
-    "verify": [
-     "prize"
-    ]
-   }
-  },
-  {
-   "discovered": "2026-12-09",
-   "brand": "PixAI",
    "url": "https://pixai.art/contest/user-nilous-birthday",
    "title": "Nilou's Sweet Birthday Tea Party – AI Art Contest | PixAI",
    "deadline": "2026-12-18",
@@ -2756,88 +2264,6 @@
     "bonus": [],
     "note": "In this contest, you'll have to show a talent at writing prompts and make a awesome art in the style of the good old retro 3d game graphics using our…",
     "url": "https://pixai.art/contest/user-prerendered-3d-graphics",
-    "tags": [
-     "플랫폼"
-    ],
-    "verify": [
-     "prize"
-    ]
-   }
-  },
-  {
-   "discovered": "2026-12-09",
-   "brand": "PixAI",
-   "url": "https://pixai.art/contest/user-uraras-secret-act",
-   "title": "A Secret Act with You – AI Art Contest | PixAI",
-   "deadline": "2026-12-15",
-   "deadlineGuess": null,
-   "deadlineEvidence": "JSON-LD Event.endDate",
-   "confidence": "high",
-   "cashUsd": 0,
-   "status": "new",
-   "draft": {
-    "id": "pixai-user-uraras-secret-act",
-    "title": "A Secret Act with You – AI Art Contest | PixAI",
-    "org": "PixAI",
-    "orgType": "플랫폼",
-    "orgTier": "mid",
-    "cat": "AI 필름",
-    "deadline": "2026-12-15",
-    "tz": "현지",
-    "recur": "once",
-    "cash": 0,
-    "credit": 0,
-    "prizeText": "상금 정보는 공고 확인",
-    "who": "공고 확인 필요",
-    "whoType": "전세계 누구나",
-    "fee": "free",
-    "feeText": "무료(확인 필요)",
-    "entry": "플랫폼 제출",
-    "career": "platform",
-    "bonus": [],
-    "note": "With the playable debut of Urara, Vice President of the Arts Council at Wildhunt Academy of Arts, a tale woven from dreams and secrets quietly unfolds. Her…",
-    "url": "https://pixai.art/contest/user-uraras-secret-act",
-    "tags": [
-     "플랫폼"
-    ],
-    "verify": [
-     "prize"
-    ]
-   }
-  },
-  {
-   "discovered": "2026-12-09",
-   "brand": "PixAI",
-   "url": "https://pixai.art/contest/user-year-end-gift-2026",
-   "title": "Year-End Gift ～Share Your Gratitude Through an Illustration!～ – AI Art Contest | PixAI",
-   "deadline": "2026-12-15",
-   "deadlineGuess": null,
-   "deadlineEvidence": "JSON-LD Event.endDate",
-   "confidence": "high",
-   "cashUsd": 0,
-   "status": "new",
-   "draft": {
-    "id": "pixai-user-year-end-gift-2026",
-    "title": "Year-End Gift ～Share Your Gratitude Through an Illustration!～ – AI Art Contest | PixAI",
-    "org": "PixAI",
-    "orgType": "플랫폼",
-    "orgTier": "mid",
-    "cat": "AI 필름",
-    "deadline": "2026-12-15",
-    "tz": "현지",
-    "recur": "once",
-    "cash": 0,
-    "credit": 0,
-    "prizeText": "상금 정보는 공고 확인",
-    "who": "공고 확인 필요",
-    "whoType": "전세계 누구나",
-    "fee": "free",
-    "feeText": "무료(확인 필요)",
-    "entry": "플랫폼 제출",
-    "career": "platform",
-    "bonus": [],
-    "note": "【WHAT IS お歳暮 (Oseibo)? (Japan's Year-End Gift-Giving Culture)】 Oseibo (お歳暮) is a traditional Japanese year-end gift-giving culture passed down through…",
-    "url": "https://pixai.art/contest/user-year-end-gift-2026",
     "tags": [
      "플랫폼"
     ],
@@ -3337,9 +2763,640 @@
      "prize"
     ]
    }
+  },
+  {
+   "discovered": "2026-12-16",
+   "brand": "Higgsfield",
+   "url": "https://higgsfield.ai/contests/wcc-close-enough",
+   "title": "WCC#8: Close Enough | Higgsfield Contests",
+   "deadline": "2026-12-16",
+   "deadlineGuess": null,
+   "deadlineEvidence": "JSON-LD Event.endDate",
+   "confidence": "high",
+   "cashUsd": 0,
+   "status": "new",
+   "draft": {
+    "id": "higgsfield-wcc-close-enough",
+    "title": "WCC#8: Close Enough | Higgsfield Contests",
+    "org": "Higgsfield",
+    "orgType": "플랫폼",
+    "orgTier": "top",
+    "cat": "이미지·아트",
+    "deadline": "2026-12-16",
+    "tz": "현지",
+    "recur": "once",
+    "cash": 0,
+    "credit": 0,
+    "prizeText": "상금 정보는 공고 확인",
+    "who": "공고 확인 필요",
+    "whoType": "전세계 누구나",
+    "fee": "sub",
+    "feeText": "Higgsfield 구독 필요",
+    "entry": "플랫폼 제출",
+    "career": "platform",
+    "bonus": [],
+    "note": "Create a 120-second photoreal film that never goes wider than a waist-up shot.",
+    "url": "https://higgsfield.ai/contests/wcc-close-enough",
+    "tags": [
+     "플랫폼"
+    ],
+    "verify": [
+     "prize"
+    ]
+   }
+  },
+  {
+   "discovered": "2026-12-16",
+   "brand": "PixAI",
+   "url": "https://pixai.art/contest/user-1st-recipe-promotion-contest",
+   "title": "1st Recipe Promotion Contest | PixAI",
+   "deadline": "2026-12-28",
+   "deadlineGuess": null,
+   "deadlineEvidence": "JSON-LD Event.endDate",
+   "confidence": "high",
+   "cashUsd": 0,
+   "status": "new",
+   "draft": {
+    "id": "pixai-user-1st-recipe-promotion-contest",
+    "title": "1st Recipe Promotion Contest | PixAI",
+    "org": "PixAI",
+    "orgType": "플랫폼",
+    "orgTier": "mid",
+    "cat": "이미지·아트",
+    "deadline": "2026-12-28",
+    "tz": "현지",
+    "recur": "once",
+    "cash": 0,
+    "credit": 0,
+    "prizeText": "상금 정보는 공고 확인",
+    "who": "공고 확인 필요",
+    "whoType": "전세계 누구나",
+    "fee": "free",
+    "feeText": "무료(확인 필요)",
+    "entry": "플랫폼 제출",
+    "career": "platform",
+    "bonus": [],
+    "note": "PLEASE READ THE ENTIRE DESCRIPTION! I put the rules first this time. The important rule is: ONLY 1 image per PixAI user. (Give others a chance too!) Gender…",
+    "url": "https://pixai.art/contest/user-1st-recipe-promotion-contest",
+    "tags": [
+     "플랫폼"
+    ],
+    "verify": [
+     "prize"
+    ]
+   }
+  },
+  {
+   "discovered": "2026-12-16",
+   "brand": "PixAI",
+   "url": "https://pixai.art/contest/user-ai-illustration-tribute-showcase",
+   "title": "AI Illustration Tribute Showcase – AI Art Contest | PixAI",
+   "deadline": "2027-01-31",
+   "deadlineGuess": null,
+   "deadlineEvidence": "JSON-LD Event.endDate",
+   "confidence": "high",
+   "cashUsd": 0,
+   "status": "new",
+   "draft": {
+    "id": "pixai-user-ai-illustration-tribute-showcase",
+    "title": "AI Illustration Tribute Showcase – AI Art Contest | PixAI",
+    "org": "PixAI",
+    "orgType": "플랫폼",
+    "orgTier": "mid",
+    "cat": "AI 필름",
+    "deadline": "2027-01-31",
+    "tz": "현지",
+    "recur": "once",
+    "cash": 0,
+    "credit": 0,
+    "prizeText": "상금 정보는 공고 확인",
+    "who": "공고 확인 필요",
+    "whoType": "전세계 누구나",
+    "fee": "free",
+    "feeText": "무료(확인 필요)",
+    "entry": "플랫폼 제출",
+    "career": "platform",
+    "bonus": [],
+    "note": "Illustrations you generated that didn't turn out the way you wanted. Failed creations that you somehow can't quite bring yourself to delete. Do you have a pile…",
+    "url": "https://pixai.art/contest/user-ai-illustration-tribute-showcase",
+    "tags": [
+     "플랫폼"
+    ],
+    "verify": [
+     "prize"
+    ]
+   }
+  },
+  {
+   "discovered": "2026-12-16",
+   "brand": "PixAI",
+   "url": "https://pixai.art/contest/user-alcremie-s-sweet-magic",
+   "title": "Alcremie’s Sweet Magic – AI Art Contest | PixAI",
+   "deadline": "2026-12-25",
+   "deadlineGuess": null,
+   "deadlineEvidence": "JSON-LD Event.endDate",
+   "confidence": "high",
+   "cashUsd": 0,
+   "status": "new",
+   "draft": {
+    "id": "pixai-user-alcremie-s-sweet-magic",
+    "title": "Alcremie’s Sweet Magic – AI Art Contest | PixAI",
+    "org": "PixAI",
+    "orgType": "플랫폼",
+    "orgTier": "mid",
+    "cat": "AI 필름",
+    "deadline": "2026-12-25",
+    "tz": "현지",
+    "recur": "once",
+    "cash": 0,
+    "credit": 0,
+    "prizeText": "상금 정보는 공고 확인",
+    "who": "공고 확인 필요",
+    "whoType": "전세계 누구나",
+    "fee": "free",
+    "feeText": "무료(확인 필요)",
+    "entry": "플랫폼 제출",
+    "career": "platform",
+    "bonus": [],
+    "note": "With the reveal of the new DLC for Pokémon Pokopia, Alcremie is making its debut in a dazzling new look! Layers of fluffy cream, colorful sweets, and a playful…",
+    "url": "https://pixai.art/contest/user-alcremie-s-sweet-magic",
+    "tags": [
+     "플랫폼"
+    ],
+    "verify": [
+     "prize"
+    ]
+   }
+  },
+  {
+   "discovered": "2026-12-16",
+   "brand": "PixAI",
+   "url": "https://pixai.art/contest/user-drunk-goddess",
+   "title": "Femme Soule Unofficial celebration! – AI Art Contest | PixAI",
+   "deadline": "2027-03-14",
+   "deadlineGuess": null,
+   "deadlineEvidence": "JSON-LD Event.endDate",
+   "confidence": "high",
+   "cashUsd": 0,
+   "status": "new",
+   "draft": {
+    "id": "pixai-user-drunk-goddess",
+    "title": "Femme Soule Unofficial celebration! – AI Art Contest | PixAI",
+    "org": "PixAI",
+    "orgType": "플랫폼",
+    "orgTier": "mid",
+    "cat": "AI 필름",
+    "deadline": "2027-03-14",
+    "tz": "현지",
+    "recur": "once",
+    "cash": 0,
+    "credit": 0,
+    "prizeText": "상금 정보는 공고 확인",
+    "who": "공고 확인 필요",
+    "whoType": "전세계 누구나",
+    "fee": "free",
+    "feeText": "무료(확인 필요)",
+    "entry": "플랫폼 제출",
+    "career": "platform",
+    "bonus": [],
+    "note": "Let's celebrate and wish the drunken goddess luck and fortune! From pictures on different styles, shapes any theme as long as it features our beloved Femme…",
+    "url": "https://pixai.art/contest/user-drunk-goddess",
+    "tags": [
+     "플랫폼"
+    ],
+    "verify": [
+     "prize"
+    ]
+   }
+  },
+  {
+   "discovered": "2026-12-16",
+   "brand": "PixAI",
+   "url": "https://pixai.art/contest/user-endfield-winter",
+   "title": "Winter Days in Endfield – AI Art Contest | PixAI",
+   "deadline": "2026-12-26",
+   "deadlineGuess": null,
+   "deadlineEvidence": "JSON-LD Event.endDate",
+   "confidence": "high",
+   "cashUsd": 0,
+   "status": "new",
+   "draft": {
+    "id": "pixai-user-endfield-winter",
+    "title": "Winter Days in Endfield – AI Art Contest | PixAI",
+    "org": "PixAI",
+    "orgType": "플랫폼",
+    "orgTier": "mid",
+    "cat": "AI 필름",
+    "deadline": "2026-12-26",
+    "tz": "현지",
+    "recur": "once",
+    "cash": 0,
+    "credit": 0,
+    "prizeText": "상금 정보는 공고 확인",
+    "who": "공고 확인 필요",
+    "whoType": "전세계 누구나",
+    "fee": "free",
+    "feeText": "무료(확인 필요)",
+    "entry": "플랫폼 제출",
+    "career": "platform",
+    "bonus": [],
+    "note": "Winter has quietly arrived, blanketing Talos-II in a shimmering layer of snow. Taking a well-deserved break from their busy missions, how will Endfield's…",
+    "url": "https://pixai.art/contest/user-endfield-winter",
+    "tags": [
+     "플랫폼"
+    ],
+    "verify": [
+     "prize"
+    ]
+   }
+  },
+  {
+   "discovered": "2026-12-16",
+   "brand": "PixAI",
+   "url": "https://pixai.art/contest/user-jason-lucia-partners-in-vice-city",
+   "title": "Jason & Lucia: Partners in Vice City – AI Art Contest | PixAI",
+   "deadline": "2026-12-30",
+   "deadlineGuess": null,
+   "deadlineEvidence": "JSON-LD Event.endDate",
+   "confidence": "high",
+   "cashUsd": 0,
+   "status": "new",
+   "draft": {
+    "id": "pixai-user-jason-lucia-partners-in-vice-city",
+    "title": "Jason & Lucia: Partners in Vice City – AI Art Contest | PixAI",
+    "org": "PixAI",
+    "orgType": "플랫폼",
+    "orgTier": "mid",
+    "cat": "AI 필름",
+    "deadline": "2026-12-30",
+    "tz": "현지",
+    "recur": "once",
+    "cash": 0,
+    "credit": 0,
+    "prizeText": "상금 정보는 공고 확인",
+    "who": "공고 확인 필요",
+    "whoType": "전세계 누구나",
+    "fee": "free",
+    "feeText": "무료(확인 필요)",
+    "entry": "플랫폼 제출",
+    "career": "platform",
+    "bonus": [],
+    "note": "This poster contest stars Jason and Lucia in a city filled with temptation, danger, and freedom. Bring Vice City to life through tropical coastlines, palm…",
+    "url": "https://pixai.art/contest/user-jason-lucia-partners-in-vice-city",
+    "tags": [
+     "플랫폼"
+    ],
+    "verify": [
+     "prize"
+    ]
+   }
+  },
+  {
+   "discovered": "2026-12-16",
+   "brand": "PixAI",
+   "url": "https://pixai.art/contest/user-playing-in-the-snow",
+   "title": "Winter Fun – AI Art Contest | PixAI",
+   "deadline": "2026-12-29",
+   "deadlineGuess": null,
+   "deadlineEvidence": "JSON-LD Event.endDate",
+   "confidence": "high",
+   "cashUsd": 0,
+   "status": "new",
+   "draft": {
+    "id": "pixai-user-playing-in-the-snow",
+    "title": "Winter Fun – AI Art Contest | PixAI",
+    "org": "PixAI",
+    "orgType": "플랫폼",
+    "orgTier": "mid",
+    "cat": "AI 필름",
+    "deadline": "2026-12-29",
+    "tz": "현지",
+    "recur": "once",
+    "cash": 0,
+    "credit": 0,
+    "prizeText": "상금 정보는 공고 확인",
+    "who": "공고 확인 필요",
+    "whoType": "전세계 누구나",
+    "fee": "free",
+    "feeText": "무료(확인 필요)",
+    "entry": "플랫폼 제출",
+    "career": "platform",
+    "bonus": [],
+    "note": "Hello again. That chilly time of year is among us once more. With the snow falling and the biting cold rolling through I would like to see what your OCs do in…",
+    "url": "https://pixai.art/contest/user-playing-in-the-snow",
+    "tags": [
+     "플랫폼"
+    ],
+    "verify": [
+     "prize"
+    ]
+   }
+  },
+  {
+   "discovered": "2026-12-16",
+   "brand": "PixAI",
+   "url": "https://pixai.art/contest/user-pokemon-villain-admin-contest",
+   "title": "Pokémon Villain Admin Contest! | PixAI",
+   "deadline": "2026-12-31",
+   "deadlineGuess": null,
+   "deadlineEvidence": "JSON-LD Event.endDate",
+   "confidence": "high",
+   "cashUsd": 0,
+   "status": "new",
+   "draft": {
+    "id": "pixai-user-pokemon-villain-admin-contest",
+    "title": "Pokémon Villain Admin Contest! | PixAI",
+    "org": "PixAI",
+    "orgType": "플랫폼",
+    "orgTier": "mid",
+    "cat": "AI 필름",
+    "deadline": "2026-12-31",
+    "tz": "현지",
+    "recur": "once",
+    "cash": 0,
+    "credit": 0,
+    "prizeText": "상금 정보는 공고 확인",
+    "who": "공고 확인 필요",
+    "whoType": "전세계 누구나",
+    "fee": "free",
+    "feeText": "무료(확인 필요)",
+    "entry": "플랫폼 제출",
+    "career": "platform",
+    "bonus": [],
+    "note": "Hey everyone! This is the contest to show off your creativity in creating villains! Make your own Pokémon Villain Admin with your monsters and show us just how…",
+    "url": "https://pixai.art/contest/user-pokemon-villain-admin-contest",
+    "tags": [
+     "플랫폼"
+    ],
+    "verify": [
+     "prize"
+    ]
+   }
+  },
+  {
+   "discovered": "2026-12-16",
+   "brand": "PixAI",
+   "url": "https://pixai.art/contest/user-rossis-christmas",
+   "title": "Christmas Wolf Pup: A Surprise Return – AI Art Contest | PixAI",
+   "deadline": "2026-12-26",
+   "deadlineGuess": null,
+   "deadlineEvidence": "JSON-LD Event.endDate",
+   "confidence": "high",
+   "cashUsd": 0,
+   "status": "new",
+   "draft": {
+    "id": "pixai-user-rossis-christmas",
+    "title": "Christmas Wolf Pup: A Surprise Return – AI Art Contest | PixAI",
+    "org": "PixAI",
+    "orgType": "플랫폼",
+    "orgTier": "mid",
+    "cat": "AI 필름",
+    "deadline": "2026-12-26",
+    "tz": "현지",
+    "recur": "once",
+    "cash": 0,
+    "credit": 0,
+    "prizeText": "상금 정보는 공고 확인",
+    "who": "공고 확인 필요",
+    "whoType": "전세계 누구나",
+    "fee": "free",
+    "feeText": "무료(확인 필요)",
+    "entry": "플랫폼 제출",
+    "career": "platform",
+    "bonus": [],
+    "note": "Christmas bells are about to ring, and the long-awaited return of Rossi in Arknights: Endfield is just around the corner! This playful, energetic little wolf…",
+    "url": "https://pixai.art/contest/user-rossis-christmas",
+    "tags": [
+     "플랫폼"
+    ],
+    "verify": [
+     "prize"
+    ]
+   }
+  },
+  {
+   "discovered": "2026-12-16",
+   "brand": "PixAI",
+   "url": "https://pixai.art/contest/user-silent-companion",
+   "title": "Try Anthropomorphizing Your Smartphone! – AI Art Contest | PixAI",
+   "deadline": "2026-12-26",
+   "deadlineGuess": null,
+   "deadlineEvidence": "JSON-LD Event.endDate",
+   "confidence": "high",
+   "cashUsd": 0,
+   "status": "new",
+   "draft": {
+    "id": "pixai-user-silent-companion",
+    "title": "Try Anthropomorphizing Your Smartphone! – AI Art Contest | PixAI",
+    "org": "PixAI",
+    "orgType": "플랫폼",
+    "orgTier": "mid",
+    "cat": "AI 광고",
+    "deadline": "2026-12-26",
+    "tz": "현지",
+    "recur": "once",
+    "cash": 0,
+    "credit": 0,
+    "prizeText": "상금 정보는 공고 확인",
+    "who": "공고 확인 필요",
+    "whoType": "전세계 누구나",
+    "fee": "free",
+    "feeText": "무료(확인 필요)",
+    "entry": "플랫폼 제출",
+    "career": "platform",
+    "bonus": [],
+    "note": "Wouldn't it be fun to create an anthropomorphic character inspired by the brand or model of the phone you use every day? Today, phones have become an…",
+    "url": "https://pixai.art/contest/user-silent-companion",
+    "tags": [
+     "플랫폼"
+    ],
+    "verify": [
+     "prize"
+    ]
+   }
+  },
+  {
+   "discovered": "2026-12-16",
+   "brand": "PixAI",
+   "url": "https://pixai.art/contest/user-yangyang-returns",
+   "title": "A Breeze of Longing, a Swordswoman’s Return – AI Art Contest | PixAI",
+   "deadline": "2026-12-22",
+   "deadlineGuess": null,
+   "deadlineEvidence": "JSON-LD Event.endDate",
+   "confidence": "high",
+   "cashUsd": 0,
+   "status": "new",
+   "draft": {
+    "id": "pixai-user-yangyang-returns",
+    "title": "A Breeze of Longing, a Swordswoman’s Return – AI Art Contest | PixAI",
+    "org": "PixAI",
+    "orgType": "플랫폼",
+    "orgTier": "mid",
+    "cat": "AI 필름",
+    "deadline": "2026-12-22",
+    "tz": "현지",
+    "recur": "once",
+    "cash": 0,
+    "credit": 0,
+    "prizeText": "상금 정보는 공고 확인",
+    "who": "공고 확인 필요",
+    "whoType": "전세계 누구나",
+    "fee": "free",
+    "feeText": "무료(확인 필요)",
+    "entry": "플랫폼 제출",
+    "career": "platform",
+    "bonus": [],
+    "note": "With the return of Yangyang: Xuanling’s limited-time Featured Resonator Convene in Wuthering Waves, the familiar figure who rides the wind and wields her sword…",
+    "url": "https://pixai.art/contest/user-yangyang-returns",
+    "tags": [
+     "플랫폼"
+    ],
+    "verify": [
+     "prize"
+    ]
+   }
+  },
+  {
+   "discovered": "2026-12-16",
+   "brand": "PixAI",
+   "url": "https://pixai.art/contest/user-zoro-and-sanji-fighting-back-to-back",
+   "title": "Zoro and Sanji: Fighting Back to Back – AI Art Contest | PixAI",
+   "deadline": "2026-12-29",
+   "deadlineGuess": null,
+   "deadlineEvidence": "JSON-LD Event.endDate",
+   "confidence": "high",
+   "cashUsd": 0,
+   "status": "new",
+   "draft": {
+    "id": "pixai-user-zoro-and-sanji-fighting-back-to-back",
+    "title": "Zoro and Sanji: Fighting Back to Back – AI Art Contest | PixAI",
+    "org": "PixAI",
+    "orgType": "플랫폼",
+    "orgTier": "mid",
+    "cat": "AI 필름",
+    "deadline": "2026-12-29",
+    "tz": "현지",
+    "recur": "once",
+    "cash": 0,
+    "credit": 0,
+    "prizeText": "상금 정보는 공고 확인",
+    "who": "공고 확인 필요",
+    "whoType": "전세계 누구나",
+    "fee": "free",
+    "feeText": "무료(확인 필요)",
+    "entry": "플랫폼 제출",
+    "career": "platform",
+    "bonus": [],
+    "note": "They may never stop arguing, but when danger strikes, Zoro and Sanji can trust each other without hesitation. This poster contest celebrates their rivalry,…",
+    "url": "https://pixai.art/contest/user-zoro-and-sanji-fighting-back-to-back",
+    "tags": [
+     "플랫폼"
+    ],
+    "verify": [
+     "prize"
+    ]
+   }
+  },
+  {
+   "discovered": "2026-12-16",
+   "brand": "Kling AI",
+   "url": "https://app.klingai.com/global/activity-zone",
+   "title": "Kling 4.5 Preview Action Film Challenge Battle hard. Bring the heat!",
+   "deadline": null,
+   "deadlineGuess": "2026-12-28",
+   "deadlineEvidence": "Kling 4.5 Preview Action Film Challenge Battle hard. Bring the heat! 12 days and 6 hours before deadline $25,000 USD Cash Prize Pool 5116",
+   "confidence": "medium",
+   "cashUsd": 25000,
+   "status": "new",
+   "via": "render",
+   "draft": {
+    "id": "kling-ai-activity-zone",
+    "title": "Kling 4.5 Preview Action Film Challenge Battle hard. Bring the heat!",
+    "org": "Kling AI (快手)",
+    "orgType": "플랫폼",
+    "orgTier": "top",
+    "cat": "AI 필름",
+    "deadline": null,
+    "tz": "현지",
+    "recur": "once",
+    "cash": 25000,
+    "credit": 0,
+    "prizeText": "현금 약 $25,000",
+    "who": "공고 확인 필요",
+    "whoType": "전세계 누구나",
+    "fee": "free",
+    "feeText": "무료(확인 필요)",
+    "entry": "플랫폼 제출",
+    "career": "platform",
+    "bonus": [],
+    "note": "Kling 4.5 Preview Action Film Challenge Battle hard. Bring the heat! 12 days and 6 hours before deadline $25,000 USD Cash Prize Pool 5116",
+    "url": "https://app.klingai.com/global/activity-zone",
+    "tags": [
+     "플랫폼"
+    ],
+    "verify": [
+     "deadline"
+    ]
+   }
   }
  ],
  "news": [
+  {
+   "title": "AI Music Video Challenge: Win Up to US$2,500 With YouCam Muse - www.perfectcorp.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZEV3UGZGbFR3QUtEemZoUEJ6b24xNV9ncDNjdzlNY2NndE91VW5sV0h0MEVPZnR2dW9IM3FaeDJEc3ZjWUw1XzVVeFh1VEVBcHBjRTdPUEc0czloQ21LODlUQlN4QklkalZFSWRFRVlNR1hacUhlSUt2bklNM1JSTG1KMnVzbzk1WG9KeTBuRXZBTTdSRFo3ZA?oc=5",
+   "pub": "Sat, 28 Nov 2026",
+   "query": "\"AI video\" (challenge OR contest) prize",
+   "discovered": "2026-12-16"
+  },
+  {
+   "title": "[Communication Outlook] LGU Wins Two Awards in '6G Service Scenario Contest' - Solving Small Business Technology Challenges through 'Plus Week' Operation, the Korea Communications Commission's 'International Information Integrity Enhancement Co - 뉴스웍스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iSkZWMEZQWDBENXlBelZMMVFQWVdVNjk3QWRJRFJEaUFSMWw4dldka0R6anFnTE4tUUdRNTJ6aW94cVI0V25BLWR5dTFSbE04RGNScTViZWpHX0RHV2VBbldEc3RJaHdYVVllcg?oc=5",
+   "pub": "Fri, 11 Dec 2026",
+   "query": "\"AI video\" (challenge OR contest) prize",
+   "discovered": "2026-12-16"
+  },
+  {
+   "title": "AI Filmmakers Have Just Days Left To Enter Competition With A $50,000 Grand Prize - SoaplandTV",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ0hGdDR6RmRvUXR6RG9FcG5SS1doVXpzdnQ5VVNnN0JyUUYzaTR1STZCOWFMSTZnaGRCczAybERFVWpQa0VPOGFxWWtqb3JNSDY4Sm5sOF81TVd3bEUxU3Z0VjFOT3I4dkNfQ2FoWVdHOXlpR0VUX0ZuS1o3WmRJS2padm9KRlN0WFl2VkpPM0ZLQWZYSTJtR0V1X3NucTVxR0RSaFpwN0ZFRzJxUmoxSFFTWQ?oc=5",
+   "pub": "Mon, 14 Dec 2026",
+   "query": "\"AI film\" (contest OR competition) submissions prize",
+   "discovered": "2026-12-16"
+  },
+  {
+   "title": "Miss Universe Swimsuit Show Ridiculed as Contestants in Heels Stumble Down Sandy Beach Runway - Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPekNIOXdKTmEteHZtU2szdG5rS0FhallDZ1Ffckk1OUtHcGN5TzRTTDl4R2RTSnB1WTJFX055V2dXbVFOUUpRQnpITlhhWUlKdzVqcVdlZTU1Ymg1eEtYRllDZnVwZzB5elRiaUZFSmZlX3YtRWo3SDltRE00TzNCQ2l0UzFiMGxlZXFfWTJLTUlxWWp4cERuczdTMmV5czExV0w4LTVwRTBYVTFLR0Y5YVY5ME1SZw?oc=5",
+   "pub": "Wed, 18 Nov 2026",
+   "query": "(\"Vidu\" OR \"Luma AI\" OR \"Pika Labs\" OR \"Runway\" OR \"OpenArt\" OR \"NightCafe\") (challenge OR contest OR competition) prize",
+   "discovered": "2026-12-16"
+  },
+  {
+   "title": "60 Optics and Photonics Startups Applied, 7 Finalists Remain in the 2027 SPIE Startup Challenge - STT Info",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOd2l6OU53Qll5T0psODhPNEYxbWloUmtnOThwYXFyUGpXVWIyd2tJenV4WmlaY09rSVI4VzlzY1ZJMTRxaEVwb19pLTFnX09tV2FDb3FFUmRKdXp5Yl8yMUZWeUc3a2F2dnM3bDFQNDZiY2x1ekFxclVIMHI5dEJkWGExMFd2UW14QTNod1VnaFJIejNNcFpDb2hCcHJyQWl4Mm1GSnM4dXh6YVdsazRjNXpodmktbENGSHdYekNmQ05lUUZnNFVuX2VDTndFNGRIbXYyY29XRzFwNV94YXVOYmd0NmEyRUltSUdsSURaSmxha3pGT3c?oc=5",
+   "pub": "Tue, 08 Dec 2026",
+   "query": "(\"Tensor.Art\" OR \"Ideogram\" OR \"Recraft\" OR \"Adobe Firefly\" OR \"Canva\" OR \"Grok Imagine\") (challenge OR contest OR competition) prize",
+   "discovered": "2026-12-16"
+  },
+  {
+   "title": "Want a laugh? Check out these 2026 Comedy Wildlife Photo Awards winners: - 5MU",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTXlCWHU5bmVXVjdJWEtGWWFaUVRVWF8zNU5kcG93dFRiTVhGSElTQ0tFeFpWaUFLNGN2U21PWjZVcUI2VlBzTmlpSUpVdV9BbnROS0pCTlJxa2UtV0tQX0NWV0loUzF5NEtuOExaYjVQakY5TDJiSUNkU1RWM2QzS0g5YV9YVHRvMEFqNDI1VktSc1VkWUxmX0NHWEJKYm1Uemd2bTA0OTF4WmNfcExIS1R0TUxOWEE2?oc=5",
+   "pub": "Sat, 12 Dec 2026",
+   "query": "(\"Tensor.Art\" OR \"Ideogram\" OR \"Recraft\" OR \"Adobe Firefly\" OR \"Canva\" OR \"Grok Imagine\") (challenge OR contest OR competition) prize",
+   "discovered": "2026-12-16"
+  },
+  {
+   "title": "ADC 106th Annual Awards Announces New CapCut AI Filmmaking Category - Roastbrief US",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZHJKMlNGa1l6SGJPdHJrRGQyTi1KNFFjeWFxV2NtUG9jQ1daX2xTNlZFRWlqZWNJYzN3WGpWelBreHNfS1ZtUFlCZnU4OF8xa0VJdE15ZzBqLTljMExDWDgteU9DQzBOQ1RMLW4tUnZyZmlXallBMEFnQ3pYQlVwcG81M20xOUhrSEZ2THFQUERIMExi?oc=5",
+   "pub": "Mon, 14 Dec 2026",
+   "query": "(\"Sora\" OR \"Google Veo\" OR \"CapCut\" OR \"Dreamina\" OR \"Krea\" OR \"Seedream\") (challenge OR contest OR competition) prize",
+   "discovered": "2026-12-16"
+  },
+  {
+   "title": "Square Enix Will Allow AI-Assisted Submissions In New Indie Gaming Contest - Kotaku",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQllVazNkclE0ZVU1N2pUZGNKRFluck1UUHRoN1p4V2NfSGViWmF6d056TXJUcEFHNTNEbjFfQzhnLTlPOG16Q092SlRuRTYzSHp3ZTdTUVlaUUo1eV91Yy00RWR3MkZ4UjZ4RExaNVl5SnppMFdoMGpRZUFqeHVmLUhGLTNTNjFzZjVTMlg5Nlo2MVptbWFmVlZkbmFWM0dZS3k3OE5fMA?oc=5",
+   "pub": "Tue, 15 Dec 2026",
+   "query": "(\"Sora\" OR \"Google Veo\" OR \"CapCut\" OR \"Dreamina\" OR \"Krea\" OR \"Seedream\") (challenge OR contest OR competition) prize",
+   "discovered": "2026-12-16"
+  },
   {
    "title": "Five million join nationwide AI contest; ministry to expand program next year - 디지털투데이",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVERQTDc4RXdCcDJMNFNlRUdScjM5U0dIZVB5dzJZN3N5ZlhkYXJTVE9VY0RpYkczQmxqRXBjRmx3dDNTNERETFVBVlhfVjFPYWI2R1RtSlZ2WnJZUHYwanZ0VGZDWEJpLVNxLWw5WWVEd3VIWlJTQ2c2SHdwSTR1b2wwWGFoVGZIUHExYngyR18zbTJDdnBoOVdmeXpsVlg5T3p4NVlBLW40SzNIYWN1SlhWemFkWG1CMlRMazY2bw?oc=5",
@@ -3815,48 +3872,6 @@
    "pub": "Mon, 16 Nov 2026",
    "query": "(\"Tensor.Art\" OR \"Ideogram\" OR \"Recraft\" OR \"Adobe Firefly\" OR \"Canva\" OR \"Grok Imagine\") (challenge OR contest OR competition) prize",
    "discovered": "2026-11-18"
-  },
-  {
-   "title": "Winners Announced: 4th Quarter Volume 43 Writers and Illustrators of the Future Contests - The Des Moines Register",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOLU9Pc1NjLXpqeFBVczBhUTFfU2laQ2Vta2hQeE1IN1FCX0l3cURxTV8wQ2YtX0NfSVByckU4Rjg5OGNjWEVKTDBIQVBWS250eWVROTZneEtXWG1NaTFOcmRjbWJZYmg2cDgtZm4zVUZsRmstN0dnU3dFNUVCeWJRdTlMOTJQZEpRTHdQc256dDZCdXZQTjJWc0tReDZDSGI5MEZ6NEpzYU1yVHhlRXdta3ZIb2NwMTNCYUlUWVJ5U1k3MEFmUjJRT2JBWm1mc2JUaXJvZ2xOWjFLM1p5RmowYzF0cw?oc=5",
-   "pub": "Thu, 12 Nov 2026",
-   "query": "\"AI video\" (challenge OR contest) prize",
-   "discovered": "2026-11-14"
-  },
-  {
-   "title": "Nitaipukhuri Youth Shines at International AI Film Competition, Palashjyoti Dutta’s ‘Lachit’ Secures Place Among Top 15 - NKTV",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcjhQZFpOTnVycl9PcUJvVEpTVHB3YnJpUHRVSU1QVUVnNUxZcDFfQUtkellpZUVLU294b3VFSUtoRFkzUGpiMkxoRnVOcnE4aTYzT1JHcVU3YTZCZDA1ZDIzclpOd0JmWjRaX1BSNHM3VFdIcXI3Z0UzbVpsZDg5aGpVMHFfRERvNlNReGc5V0otUENLbW1nZlNXdUxQU1NuS3ZDRFE3VFQ0R1FqYkt3TkJCWG43emdJNmtpc1E2azlaZ196XzN6NmE5LThDQXZEY0E?oc=5",
-   "pub": "Sun, 08 Nov 2026",
-   "query": "\"AI film\" (contest OR competition) submissions prize",
-   "discovered": "2026-11-14"
-  },
-  {
-   "title": "British AI Filmmakers Win Four Awards as Chicken Takes Double Victory at International Festival - SoaplandTV",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbmVwelRuOVg3Y2VaclZaSmRiaTFnOUQwWXNKQ1FvNldkTE5meGdWM0xmclVUa3l2dkwzWmt1OEFOTzVFUl9OMGZJR0Jvc3hYT0NJSHlEQ1NIeU8yU3Q2T08zSzZpUVJvSy1vM296anFwbDdzQkVPRXluNUVfbS1XWEMybVQ1bmJuYXc3eThCVVJfUEM4R0VfbDFOWVZoaERFY0Z2Z2JMOWRtS29qc0ZmUjUtajMybklVMmlWVkVhWElmSHF1cXp3?oc=5",
-   "pub": "Tue, 03 Nov 2026",
-   "query": "\"AI film\" (contest OR competition) submissions prize",
-   "discovered": "2026-11-14"
-  },
-  {
-   "title": "성평등가족부, ‘2026 성평등 AI 벤치마크 챌린지’ 개최…AI 안전성 강화 아이디어 공모 - 데브타임즈",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlNTJVRllxVW9VaVdXb3pZYlh0emdnUUFtTDNKVmRHVGNOcXJKWnVrZ1FOOFVzQmFNdmlmb3lMNWk1ckdJVU1zZnA1ODBTYVk?oc=5",
-   "pub": "Thu, 12 Nov 2026",
-   "query": "AI 영상 챌린지 상금 공모",
-   "discovered": "2026-11-14"
-  },
-  {
-   "title": "부여군 ‘부여 어때? 쇼트폼 공모전’ 개최 - 금강일보",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oNkxYWnFIOTd2ay1nRG1qQmVUcHFqNXIzY3NrenZtR3RldXczWXpMV3VVbG1QSllYNG56NDlFQ1dkQU9ydXIwei1MZ1dETEtEWUgwZnVhdlkyYWtWUWZHaFVXQkl6dzZxdUE?oc=5",
-   "pub": "Mon, 02 Nov 2026",
-   "query": "AI 영상 챌린지 상금 공모",
-   "discovered": "2026-11-14"
-  },
-  {
-   "title": "9 S'pore singing competition prize winners allegedly have not received S$22,000 prize money after 4 months - Mothership",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVFQyNmNwWjljTHBGTGNEOFpGOTkwTENOTzBBTGZmUE5tTWZmYXVJSGs2TEJlTjBrSjQwMzhzMDg1d25XN09SZHVoTHJPQ19KTGp5SHk2SlFvWGFkcEhVMm5va2IwekJNclFLVVVQRG1CLTFMamI2akF6VklPa292TG1ndzYzeFdVMHdMWVRmYkQtMUI0SkYyTlFQQjB0QjhYTTdnU3V6RnRJUjVuQ21NcTJ5Yw?oc=5",
-   "pub": "Mon, 09 Nov 2026",
-   "query": "(\"Tensor.Art\" OR \"Ideogram\" OR \"Recraft\" OR \"Adobe Firefly\" OR \"Canva\" OR \"Grok Imagine\") (challenge OR contest OR competition) prize",
-   "discovered": "2026-11-14"
   },
   {
    "title": "Hoban Group's Hoban Cultural Foundation will hold an international AI art contest \"Next Art AI\" in S.. - 매일경제",
