@@ -3949,8 +3949,126 @@
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQllVazNkclE0ZVU1N2pUZGNKRFluck1UUHRoN1p4V2NfSGViWmF6d056TXJUcEFHNTNEbjFfQzhnLTlPOG16Q092SlRuRTYzSHp3ZTdTUVlaUUo1eV91Yy00RWR3MkZ4UjZ4RExaNVl5SnppMFdoMGpRZUFqeHVmLUhGLTNTNjFzZjVTMlg5Nlo2MVptbWFmVlZkbmFWM0dZS3k3OE5fMA?oc=5": {
    "first": "2026-12-16",
    "brand": "news"
+  },
+  "https://higgsfield.ai/contests/higgsfield-seedance-2-contest": {
+   "first": "2026-12-19",
+   "brand": "Higgsfield",
+   "skipped": "마감 문구: Winners announced"
+  },
+  "https://www.artbreeder.com/contests/29206745abe910851c51ccf078a0": {
+   "first": "2026-12-19",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://www.artbreeder.com/contests/ca9423ee224580dc26eae5e158e1": {
+   "first": "2026-12-19",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://www.artbreeder.com/contests/e3230b1ff51e18d00c93de4a5039": {
+   "first": "2026-12-19",
+   "brand": "Artbreeder",
+   "skipped": "제목 없음/수상 소식"
+  },
+  "https://civitai.com/articles/41706/velvet-rebellion-iii-bounty-awards": {
+   "first": "2026-12-19",
+   "brand": "Civitai",
+   "skipped": "noisy"
+  },
+  "https://higgsfield.ai/contests/wcc-special-zephyr": {
+   "first": "2026-12-19",
+   "brand": "Higgsfield"
+  },
+  "https://pixai.art/contest/pixai-christmas-2026": {
+   "first": "2026-12-19",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/pixai-christmas-mv": {
+   "first": "2026-12-19",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-black-santa-cosplay": {
+   "first": "2026-12-19",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-build-hifumis-dream-peroro-land-together": {
+   "first": "2026-12-19",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-christmas-with-hina": {
+   "first": "2026-12-19",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-flat-color-event": {
+   "first": "2026-12-19",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-jinshis-beauty-doesnt-work-on-maomao": {
+   "first": "2026-12-19",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-pixai-jegal-geumja-official-collab-contest": {
+   "first": "2026-12-19",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-power-and-precision": {
+   "first": "2026-12-19",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-temperature-fluctuation-outfit-contest": {
+   "first": "2026-12-19",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-tokai-teios-miraculous-comeback": {
+   "first": "2026-12-19",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-tsubaki35-japanese-style-christmas": {
+   "first": "2026-12-19",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-unravel-the-midnight-hollow-mystery-with-wise": {
+   "first": "2026-12-19",
+   "brand": "PixAI"
+  },
+  "https://pixai.art/contest/user-year-end-zero-workplace-accident-campaign": {
+   "first": "2026-12-19",
+   "brand": "PixAI"
+  },
+  "https://app.klingai.com/global/activity-zone#kling45previewanimationchallengebringyourownanimatedcreationstolife": {
+   "first": "2026-12-19",
+   "brand": "Kling AI",
+   "via": "render"
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSzY0ejJtTDlFTUtTbS0xVzFZbTVLd1lhRDFkdVBwREd4RFpvaWRjcXRwX3R6Z1ZLNWVaRFRuaWNoRFM4NkM0UU84cW1KbjMyaWNFTW9iNnp1OHp2czV5bUxQTHVwNmdIVDRQR0Vka1FKY1M2OW8ta1dQWWRNUFktdVdvb1FzN1FCN1VWaGduXzlacm5oT0Rr?oc=5": {
+   "first": "2026-12-19",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYU03NUtsczZGZTMwNXluSEFYTUMwcThNSTdYMUVOUWl2Ukh0SFVMQUs4SXNBRzQwamZ1WWpROUtfUEQ1dG1vZUcxczhnUU0wY0VuYlpMcDRCc2Vvb1lJT05VS1AxRmZoeVFyc1JTOEZZU0RJRHlEUTVLU1JONnBfdGliTnZsa0x3QTQ5dEdOMzd1cFc3S01taFhUb04xcml6VWt6d2xSRTZCNGc4TmhHczlhYjNIM2Z6U0ZjNXdn0gHOAUFVX3lxTE12OHkxVUhVTExtcmdQQ19SWDdoU0Q4N0d6QTNiTnkyNWxrdnVfTzRZLUlvSUs2STh3aS1zRmhra3J0T1Fxd0NNek5XdXJQSEpoeXB3aHlFQ1ZpSXo5NmZ0ZWdwYV9xUWRVRmIzRnZsa2FrNmdPTHN3dkFyRnNHZkQ1b3VnZmpfMFJGWm1pNXdzbUxQMU1lQnhUTG9FeWpzalB3R0dVdFN4bFZ1UVdodzd1VjlqQkY2MndsdHpqOE5vU1BNUVhTbkFIamJaNGRB?oc=5": {
+   "first": "2026-12-19",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOGdVcTF1azVYckFXZXdEaVNvbzR4enNVYXNiNVlTc3d0VDlpSklXV0FrV3VWTFFRNTdsaThFUHd4WHVNaEFESjM3ZEV6cVN5RXhsNXIwNmxQazA2S0luRXB6QUxhWE9uUHZuelIxUm9UVU1SN2JpbENlWXR1LXZIaE5ZaV9HU0dtTnltOU10Z0k4MmRvLUhZUTdvWjN6dnFYSjBnZWRHV0lMSGE2TTY0SlNLLU1STHJmbTg0WTJQQ29WUWswamVVWU5tWTB2dHZKU1I2STJEdERLamIt0gHsAUFVX3lxTE5rMW8wcEhVaFh6TnBPVnI1QmprZTNMZzBjMmdZME5faEpRZnktc0pRQ0xfRjZKNFBTN1VFZlZKUTRaRWV4LXktdnVpc3E2SFBFQmJMQzItMEVFN1FuTHhaNlpvSXVvMWMxS2l1T3gwZ09ucjZWRk9BYVBlYThEcWlnbUM5UHV0RmdvNEJrR1VVRGdCaEdMNEZZTW1kOVFlWHU1QmFsZDZyaWhvcGM2M1BJTms1SXI1SUd0N2VmNTQ3M1dKcFl3ZkQ5ajJfRThuUXBlcUpwYjNkRDFjNHotZVIzc3BhTG82TGI3bGRt?oc=5": {
+   "first": "2026-12-19",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VY2ZqbVNGdEZMQ2NrWVdkc2lXRGlqek1ya0twdDFFU3RmMkxDbk1ZOFdwRU5SZ0F4amx5WmRJc1JKUGVSRS1ZUUxlajJiaEs3YmNVNUgyX20yYzE5V1FPclN3TEVSUXdBT2duTUd1amhHam_SAXdBVV95cUxQRUtRNGpPSEpYMHk1YnNRcldrOTB6SU5Uc1BsWWJCeU9oSjlfamRhMi15UTRJOXFZQzQ5VlJzRFhoM1NLN015bk1YSU5ldG1PSTNuRWhiM1pqeVB0bVprV25LRV83aDFoQWhqTENoRHJtZmtfYnpKOA?oc=5": {
+   "first": "2026-12-19",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQzZ1SDR2aVNEcVRYRldIdUJma0VjV0tqbFIwa2dadU5mRkh5RXNWeXdLNURBa01rTnBtVkxEY3pSMUJ6aFRHXzVKYWJZNmJnZ01fOG9lM2piaThXVUs2U0JMTkFIODhXaC1sMVN3aUkwR1Q5Qms4NlliRTVETDF5ZnBJZnlkZUhJekN3VUZ6SUZoMXNYT3dYWlFEZUNLTjJSVFlvei1vUXg4T2ZMQWRqdnpnYmY1NmI0Nmc?oc=5": {
+   "first": "2026-12-19",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQ0lxUWpnRVgxVHVPRTkxb1FTWFd6Q0F6aG9RdnZoMW4wcERvQmpiaXlBck1MRUFSWmZUSXVWdTNGUjlGS0NoVV9XUEVGal9qRG9PYlAwTnQwaWQyR3B2TzJEZ2tJLXdLMC1MR3hfYjdXRk1KTEktZjIxMXoyWmthSnZIbnNpLXE1S3BaS2U1MUxqVG5FckxSRTg0R0tFUEdEd1V2dHBXcmZlbTh5U0FFY3lWVUhScS13TklUa2l0VGNKZlZ3UEk3MzcxVnJfcWtmV2hkYnBCbw?oc=5": {
+   "first": "2026-12-19",
+   "brand": "news"
+  },
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMy1Ka1lvcGJHMDVnQ2Y2enBmek53REE2RnJVdWJ2aE1kZVlZOUFVeVI2enBjTUlVQVgxc0pNUFNGOTJOZU5UdGI0QjBwTmIyY0VZcmU3VlJxNmVNSXRacXNHOVVQeUNRXzRDT0ZSWW1BOGR4OWltWlBuWkRnbU94S2NnME9JaW8tOEZ0UWRXN0IzajI5SFpib0R6R20zWkY0TnFxeFlfT0JnOVNYMEtiME1tWHc5VGJjem5PbGFacw?oc=5": {
+   "first": "2026-12-19",
+   "brand": "news"
   }
  },
- "updatedAt": "2026-12-16T09:29:56+00:00",
- "seenCount": 942
+ "updatedAt": "2026-12-19T00:16:40+00:00",
+ "seenCount": 970
 }
