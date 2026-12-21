@@ -2,18 +2,18 @@
    사람이 관리하는 값은 data/manual.*.json 에 넣고
    `python scripts/update_contests.py` 를 다시 실행하세요. */
 window.GLOBAL_DATA = {
- "generatedAt": "2026-12-19T00:12:46+00:00",
+ "generatedAt": "2026-12-21T00:13:31+00:00",
  "_meta": {
-  "autoCount": 89,
-  "finalCount": 87,
+  "autoCount": 90,
+  "finalCount": 88,
   "manualCount": 23,
   "bySource": {
    "manual": 9,
-   "aifilmcontests": 69,
+   "aifilmcontests": 70,
    "melies": 9
   },
   "warnings": [
-   "링커리어 19페이지에 Activity 0개",
+   "링커리어 18페이지에 Activity 0개",
    "Devpost 수집 0건 — API 응답 형식 변경 의심"
   ]
  },
@@ -50,7 +50,7 @@ window.GLOBAL_DATA = {
    ],
    "verify": [],
    "source": "manual",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "pixverse-cpp",
@@ -85,7 +85,7 @@ window.GLOBAL_DATA = {
    ],
    "verify": [],
    "source": "manual",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "runway-fund",
@@ -121,7 +121,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "manual",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "nightcafe-daily",
@@ -157,7 +157,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "manual",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "pixai-official",
@@ -194,7 +194,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "manual",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "kling-kreate",
@@ -228,7 +228,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "manual",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "seaart-daily",
@@ -263,7 +263,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "manual",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "civitai-daily",
@@ -298,7 +298,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "manual",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "aifilmfest-monthly",
@@ -336,7 +336,33 @@ window.GLOBAL_DATA = {
     "deadline"
    ],
    "source": "manual",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
+  },
+  {
+   "id": "afc-santa-auditions-2026",
+   "title": "Santa Auditions (Magnific x Kling)",
+   "org": "Magnific & Kling (Kuaishou)",
+   "orgType": "영화제",
+   "orgTier": "mid",
+   "cat": "AI 광고",
+   "deadline": "2026-12-25",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 50000,
+   "credit": 0,
+   "prizeText": "현금 약 $50,000",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료",
+   "entry": "영화제 폼 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "A branded $50,000 AI film contest: make a 15-60 second audition film casting your best fictional Santa candidate, generated with Kling 4.0 inside Magnific, then post it publicly to enter.",
+   "url": "https://www.magnific.com/santa-auditions",
+   "tags": [],
+   "verify": [],
+   "source": "aifilmcontests"
   },
   {
    "id": "afc-dobogo-ai-series-awards-2027",
@@ -353,8 +379,8 @@ window.GLOBAL_DATA = {
    "prizeText": "현금 약 $30,000",
    "who": "전 세계 창작자 누구나",
    "whoType": "전세계 누구나",
-   "fee": "paid",
-   "feeText": "참가비 있음 · Not stated",
+   "fee": "free",
+   "feeText": "무료",
    "entry": "영화제 폼 제출",
    "career": "festival",
    "bonus": [],
@@ -363,7 +389,7 @@ window.GLOBAL_DATA = {
    "tags": [],
    "verify": [],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-berlin-ai-film-festival-2026",
@@ -390,7 +416,33 @@ window.GLOBAL_DATA = {
    "tags": [],
    "verify": [],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
+  },
+  {
+   "id": "afc-whos-the-goat-global-aigc-creator-competition-2026",
+   "title": "Who’s the GOAT — Global AIGC Creator Competition",
+   "org": "Reverse Clock Entertainment",
+   "orgType": "영화제",
+   "orgTier": "mid",
+   "cat": "AI 필름",
+   "deadline": "2027-01-20",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 150000,
+   "credit": 0,
+   "prizeText": "현금 약 $150,000",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료",
+   "entry": "영화제 폼 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "This global competition invites filmmakers and visual artists to create works using generative AI. The prize pool is valued at $150,000, including cash awards and AI computing credits. The event will take place in Hangzhou, China, featuring team activities and challenges.",
+   "url": "https://index.businessinsurance.com/observerreporter/article/marketersmedia-2026-12-15-150000-global-aigc-creator-competition-opens-as-plug-launches-worldwide",
+   "tags": [],
+   "verify": [],
+   "source": "aifilmcontests"
   },
   {
    "id": "afc-cannes-film-awards-ai-2027",
@@ -417,7 +469,7 @@ window.GLOBAL_DATA = {
    "tags": [],
    "verify": [],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-kursaal-ai-film-festival-san-sebastian-2027",
@@ -444,7 +496,7 @@ window.GLOBAL_DATA = {
    "tags": [],
    "verify": [],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-rain-film-festival-barcelona-2027",
@@ -478,7 +530,8 @@ window.GLOBAL_DATA = {
    "source": "aifilmcontests",
    "alsoFrom": [
     "melies"
-   ]
+   ],
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-hong-kong-ai-international-film-festival-2027",
@@ -505,7 +558,7 @@ window.GLOBAL_DATA = {
    "tags": [],
    "verify": [],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-eu-china-film-festival-ai-cinema-2027",
@@ -532,7 +585,7 @@ window.GLOBAL_DATA = {
    "tags": [],
    "verify": [],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-ia-play-international-film-festival-madrid-2027",
@@ -559,7 +612,7 @@ window.GLOBAL_DATA = {
    "tags": [],
    "verify": [],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-kcaif-2027",
@@ -586,7 +639,7 @@ window.GLOBAL_DATA = {
    "tags": [],
    "verify": [],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-global-ai-music-video-awards-2027",
@@ -613,7 +666,7 @@ window.GLOBAL_DATA = {
    "tags": [],
    "verify": [],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-metamorph-ai-film-award-2027",
@@ -640,7 +693,7 @@ window.GLOBAL_DATA = {
    "tags": [],
    "verify": [],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-short-way-ai-narrative-short-2027",
@@ -667,65 +720,7 @@ window.GLOBAL_DATA = {
    "tags": [],
    "verify": [],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
-  },
-  {
-   "id": "afc-akool-ai-film-challenge-2026",
-   "title": "AKOOL AI Film Challenge",
-   "org": "AKOOL",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "앱·개발",
-   "deadline": "2026-12-20",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "AKOOL's AI Film Challenge has three categories: Coming Never (an original 30 to 90 second trailer for a film that does not exist), AI Short Film, and Impossible (ideas that could not have been made before AI). Other tools are allowed, but AKOOL must be meaningfully used in the final film. Apply via AKOOL's form, publish the film tagging @AKOOL with #AKOOLFilmChallenge, then submit and explain how ",
-   "url": "https://akool.com/aifilmchallenge",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
-  },
-  {
-   "id": "afc-nexmuse-ai-music-video-contest-2027",
-   "title": "NEXMUSE AI Music Video Contest 2027",
-   "org": "AI Art Co., Ltd. (NEXMUSE)",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "음악·MV",
-   "deadline": "2026-12-28",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "An international AI music video contest where entrants build an original AI-made song and video around one of 24 AI idol-hopeful characters NEXMUSE provides, with winning tracks getting a professional re-arrangement and an official idol-album debut.",
-   "url": "https://www.nexmuse.kr",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-metamorph-tapnow-winter-2027",
@@ -754,152 +749,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
-  },
-  {
-   "id": "afc-ai-film-ads-awards-india-2026",
-   "title": "AI Film & Ads Awards India",
-   "org": "KM Universe",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 광고",
-   "deadline": "2026-12-31",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "paid",
-   "feeText": "참가비 있음 · Discounted 50% with code AIFILMAWARDSMUMBAI",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "India's international AI film + ads awards from KM Universe — five competitive categories all eligible for the Crystal Brain Award. Currently offering a 50% discount with code AIFILMAWARDSMUMBAI. One of the few AI awards specifically welcoming both narrative shorts AND commercial ad work in the same competition.",
-   "url": "https://filmfreeway.com/aifilmawardsIndia",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
-  },
-  {
-   "id": "afc-waiff-africa-abidjan-2027",
-   "title": "WAIFF Africa — Abidjan 2027",
-   "org": "World AI Film Festival (WAIFF) / Institut EuropIA",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 필름",
-   "deadline": "2026-12-31",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "paid",
-   "feeText": "참가비 있음 · Not published",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "Pan-African regional edition of the World AI Film Festival based in Abidjan, open to creators from ten Francophone West/Central African countries; the five jury-selected films advance to the WAIFF Cannes 2027 Road to Cannes Selection.",
-   "url": "https://worldaifilmfestival.com/abidjan/",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
-  },
-  {
-   "id": "afc-ai-film-awards-las-vegas-2026",
-   "title": "AI Film Awards Las Vegas",
-   "org": "AI Film Awards",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 광고",
-   "deadline": "2026-12-31",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "paid",
-   "feeText": "참가비 있음 · See FilmFreeway",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "The AI Film Awards franchise expands to Las Vegas — designed to elevate and celebrate cinematic work created with AI in one of the world's most iconic entertainment destinations. Submissions via FilmFreeway. Positions your AI film in a Vegas-branded awards circuit that already runs in Bali and Cannes.",
-   "url": "https://filmfreeway.com/AI_Film_Awards_LasVegas",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
-  },
-  {
-   "id": "afc-reel-sessions-black-ai-film-festival-2026",
-   "title": "Reel Sessions: The Black AI Film Festival",
-   "org": "Playground Pastime & The Referral Store, LLC (Founder/Curator: Kimberly Offord)",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 필름",
-   "deadline": "2026-12-31",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "paid",
-   "feeText": "참가비 있음 · Not specified",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "A quarterly showcase built specifically for Black creators working with AI — one of the few recurring AI film programs centered on Afro-Futurism and Black storytelling. Reel Sessions welcomes AI-assisted, AI-generated, and AI-themed short films where AI serves as a primary tool, co-creative element, or significant part of production. The festival runs in online quarterly cycles — September 2026, D",
-   "url": "https://filmfreeway.com/ReelSessionsBlackAIFilmFest",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
-  },
-  {
-   "id": "afc-reelflix-ai-series-competition-2026",
-   "title": "The ReelFlix AI Series Competition",
-   "org": "ReelFlix",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 필름",
-   "deadline": "2026-12-31",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "A free competition for original, fully AI-made vertical drama series of at least 20 episodes, with cash prizes and a distribution deal on ReelFlix for the top three series.",
-   "url": "https://reelflix.app/competition",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-neocinema-ai-film-festival-2026",
@@ -928,7 +778,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-csfcca-intl-ai-film-festival-2026",
@@ -957,7 +807,152 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
+  },
+  {
+   "id": "afc-reelflix-ai-series-competition-2026",
+   "title": "The ReelFlix AI Series Competition",
+   "org": "ReelFlix",
+   "orgType": "영화제",
+   "orgTier": "mid",
+   "cat": "AI 필름",
+   "deadline": "2026-12-31",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "상금 정보는 공고 확인",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료",
+   "entry": "영화제 폼 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "A free competition for original, fully AI-made vertical drama series of at least 20 episodes, with cash prizes and a distribution deal on ReelFlix for the top three series.",
+   "url": "https://reelflix.app/competition",
+   "tags": [],
+   "verify": [
+    "prize"
+   ],
+   "source": "aifilmcontests",
+   "checkedAt": "2026-12-21"
+  },
+  {
+   "id": "afc-waiff-africa-abidjan-2027",
+   "title": "WAIFF Africa — Abidjan 2027",
+   "org": "World AI Film Festival (WAIFF) / Institut EuropIA",
+   "orgType": "영화제",
+   "orgTier": "mid",
+   "cat": "AI 필름",
+   "deadline": "2026-12-31",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "상금 정보는 공고 확인",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "paid",
+   "feeText": "참가비 있음 · Not published",
+   "entry": "영화제 폼 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "Pan-African regional edition of the World AI Film Festival based in Abidjan, open to creators from ten Francophone West/Central African countries; the five jury-selected films advance to the WAIFF Cannes 2027 Road to Cannes Selection.",
+   "url": "https://worldaifilmfestival.com/abidjan/",
+   "tags": [],
+   "verify": [
+    "prize"
+   ],
+   "source": "aifilmcontests",
+   "checkedAt": "2026-12-21"
+  },
+  {
+   "id": "afc-ai-film-awards-las-vegas-2026",
+   "title": "AI Film Awards Las Vegas",
+   "org": "AI Film Awards",
+   "orgType": "영화제",
+   "orgTier": "mid",
+   "cat": "AI 광고",
+   "deadline": "2026-12-31",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "상금 정보는 공고 확인",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "paid",
+   "feeText": "참가비 있음 · See FilmFreeway",
+   "entry": "영화제 폼 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "The AI Film Awards franchise expands to Las Vegas — designed to elevate and celebrate cinematic work created with AI in one of the world's most iconic entertainment destinations. Submissions via FilmFreeway. Positions your AI film in a Vegas-branded awards circuit that already runs in Bali and Cannes.",
+   "url": "https://filmfreeway.com/AI_Film_Awards_LasVegas",
+   "tags": [],
+   "verify": [
+    "prize"
+   ],
+   "source": "aifilmcontests",
+   "checkedAt": "2026-12-21"
+  },
+  {
+   "id": "afc-ai-film-ads-awards-india-2026",
+   "title": "AI Film & Ads Awards India",
+   "org": "KM Universe",
+   "orgType": "영화제",
+   "orgTier": "mid",
+   "cat": "AI 광고",
+   "deadline": "2026-12-31",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "상금 정보는 공고 확인",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "paid",
+   "feeText": "참가비 있음 · Discounted 50% with code AIFILMAWARDSMUMBAI",
+   "entry": "영화제 폼 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "India's international AI film + ads awards from KM Universe — five competitive categories all eligible for the Crystal Brain Award. Currently offering a 50% discount with code AIFILMAWARDSMUMBAI. One of the few AI awards specifically welcoming both narrative shorts AND commercial ad work in the same competition.",
+   "url": "https://filmfreeway.com/aifilmawardsIndia",
+   "tags": [],
+   "verify": [
+    "prize"
+   ],
+   "source": "aifilmcontests",
+   "checkedAt": "2026-12-21"
+  },
+  {
+   "id": "afc-reel-sessions-black-ai-film-festival-2026",
+   "title": "Reel Sessions: The Black AI Film Festival",
+   "org": "Playground Pastime & The Referral Store, LLC (Founder/Curator: Kimberly Offord)",
+   "orgType": "영화제",
+   "orgTier": "mid",
+   "cat": "AI 필름",
+   "deadline": "2026-12-31",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "상금 정보는 공고 확인",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "paid",
+   "feeText": "참가비 있음 · Not specified",
+   "entry": "영화제 폼 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "A quarterly showcase built specifically for Black creators working with AI — one of the few recurring AI film programs centered on Afro-Futurism and Black storytelling. Reel Sessions welcomes AI-assisted, AI-generated, and AI-themed short films where AI serves as a primary tool, co-creative element, or significant part of production. The festival runs in online quarterly cycles — September 2026, D",
+   "url": "https://filmfreeway.com/ReelSessionsBlackAIFilmFest",
+   "tags": [],
+   "verify": [
+    "prize"
+   ],
+   "source": "aifilmcontests",
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-omni-tokyo-2027",
@@ -986,7 +981,36 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
+  },
+  {
+   "id": "afc-montreal-ai-indie-festival-2027",
+   "title": "Montreal AI Indie Festival",
+   "org": "Montreal AI Indie Festival",
+   "orgType": "영화제",
+   "orgTier": "mid",
+   "cat": "AI 필름",
+   "deadline": "2027-01-04",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "상금 정보는 공고 확인",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "paid",
+   "feeText": "참가비 있음 · See FilmFreeway",
+   "entry": "영화제 폼 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "A one-night AI and traditional short-film showcase at Dragon Jam in Montreal, with categories including Best AI Film, Best AI Director and Best AI Cinematography, screening January 18, 2027.",
+   "url": "https://filmfreeway.com/montrealaifestival",
+   "tags": [],
+   "verify": [
+    "prize"
+   ],
+   "source": "aifilmcontests",
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-omni-errata-2027",
@@ -1020,36 +1044,7 @@ window.GLOBAL_DATA = {
    "alsoFrom": [
     "melies"
    ],
-   "checkedAt": "2026-12-19"
-  },
-  {
-   "id": "afc-montreal-ai-indie-festival-2027",
-   "title": "Montreal AI Indie Festival",
-   "org": "Montreal AI Indie Festival",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 필름",
-   "deadline": "2027-01-04",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "paid",
-   "feeText": "참가비 있음 · See FilmFreeway",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "A one-night AI and traditional short-film showcase at Dragon Jam in Montreal, with categories including Best AI Film, Best AI Director and Best AI Cinematography, screening January 18, 2027.",
-   "url": "https://filmfreeway.com/montrealaifestival",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-aiukiff-ai-in-film-2027",
@@ -1078,7 +1073,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-ai-anime-international-film-festival-2027",
@@ -1106,7 +1101,8 @@ window.GLOBAL_DATA = {
    "verify": [
     "prize"
    ],
-   "source": "aifilmcontests"
+   "source": "aifilmcontests",
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-napoli-ai-film-festival-2027",
@@ -1135,7 +1131,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-hollywood-ai-short-film-awards-2027",
@@ -1164,7 +1160,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-indian-pixels-ai-film-festival-2027",
@@ -1193,7 +1189,36 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
+  },
+  {
+   "id": "afc-jeju-ai-international-cinema-awards-2027",
+   "title": "The 1st Jeju AI International Cinema Awards",
+   "org": "Jeju AI International Cinema Awards Organizing Committee",
+   "orgType": "영화제",
+   "orgTier": "mid",
+   "cat": "AI 필름",
+   "deadline": "2027-01-15",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "상금 정보는 공고 확인",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료",
+   "entry": "영화제 폼 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "Judges films made with generative AI — live-action/AI-hybrid or fully AI-generated, any form or length — alongside work from Jeju's own student AI Film Creation Program. Nine awards including the Grand Prix, each a trophy and certificate; ceremony at Lotte Cinema Yeon-dong, Jeju City, Korea. A separate event from the Jeju Global AI Film Contest / Jeju International AI Film Festival held each Septe",
+   "url": "https://ingvrew-cyber.github.io/jeju-ai-cinema-awards/",
+   "tags": [],
+   "verify": [
+    "prize"
+   ],
+   "source": "aifilmcontests",
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-flick-ai-film-festival-2027",
@@ -1222,35 +1247,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
-  },
-  {
-   "id": "afc-jeju-ai-international-cinema-awards-2027",
-   "title": "The 1st Jeju AI International Cinema Awards",
-   "org": "Jeju AI International Cinema Awards Organizing Committee",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 필름",
-   "deadline": "2027-01-15",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "Judges films made with generative AI — live-action/AI-hybrid or fully AI-generated, any form or length — alongside work from Jeju's own student AI Film Creation Program. Nine awards including the Grand Prix, each a trophy and certificate; ceremony at Lotte Cinema Yeon-dong, Jeju City, Korea. A separate event from the Jeju Global AI Film Contest / Jeju International AI Film Festival held each Septe",
-   "url": "https://ingvrew-cyber.github.io/jeju-ai-cinema-awards/",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-waiff-la-2026",
@@ -1279,7 +1276,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-expo-ai-film-festival-dubai-2027",
@@ -1308,7 +1305,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-lundinstudio-ai-film-festival-2027",
@@ -1342,7 +1339,7 @@ window.GLOBAL_DATA = {
    "alsoFrom": [
     "melies"
    ],
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-ai-cinema-quebec-city-2027",
@@ -1376,7 +1373,7 @@ window.GLOBAL_DATA = {
    "alsoFrom": [
     "melies"
    ],
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-story-league-ai-video-trailer-2027",
@@ -1405,36 +1402,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
-  },
-  {
-   "id": "afc-altera-festival-2027",
-   "title": "Altera Festival 2027",
-   "org": "Altera Media",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 필름",
-   "deadline": "2027-01-31",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "paid",
-   "feeText": "참가비 있음 · See FilmFreeway",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "An AI film festival in Atlanta where AI must be central to the work (hybrid live-action/AI welcome). Two days of filmmaker talks and industry sessions culminate in the Altera Awards across 8 genre categories, with Official Selections screened for distributors and platforms.",
-   "url": "https://filmfreeway.com/alterafestival",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-hapeel-greenlight-challenge-2027",
@@ -1463,7 +1431,65 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
+  },
+  {
+   "id": "afc-altera-festival-2027",
+   "title": "Altera Festival 2027",
+   "org": "Altera Media",
+   "orgType": "영화제",
+   "orgTier": "mid",
+   "cat": "AI 필름",
+   "deadline": "2027-01-31",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "상금 정보는 공고 확인",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "paid",
+   "feeText": "참가비 있음 · See FilmFreeway",
+   "entry": "영화제 폼 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "An AI film festival in Atlanta where AI must be central to the work (hybrid live-action/AI welcome). Two days of filmmaker talks and industry sessions culminate in the Altera Awards across 8 genre categories, with Official Selections screened for distributors and platforms.",
+   "url": "https://filmfreeway.com/alterafestival",
+   "tags": [],
+   "verify": [
+    "prize"
+   ],
+   "source": "aifilmcontests",
+   "checkedAt": "2026-12-21"
+  },
+  {
+   "id": "afc-nexmuse-ai-music-video-contest-2027",
+   "title": "NEXMUSE AI Music Video Contest 2027",
+   "org": "AI Art Co., Ltd. (NEXMUSE)",
+   "orgType": "영화제",
+   "orgTier": "mid",
+   "cat": "음악·MV",
+   "deadline": "2027-01-31",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "상금 정보는 공고 확인",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료",
+   "entry": "영화제 폼 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "An international AI music video contest where entrants build an original AI-made song and video around one of 24 AI idol-hopeful characters NEXMUSE provides, with winning tracks getting a professional re-arrangement and an official idol-album debut.",
+   "url": "https://www.nexmuse.kr",
+   "tags": [],
+   "verify": [
+    "prize"
+   ],
+   "source": "aifilmcontests",
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-chicago-ai-film-festival-2027",
@@ -1492,7 +1518,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-ia-play-panama-2027",
@@ -1521,7 +1547,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-ai-cinema-festival-montreal-2027",
@@ -1550,36 +1576,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
-  },
-  {
-   "id": "afc-waiff-cannes-2027",
-   "title": "World AI Film Festival (Cannes) 2027",
-   "org": "WAIFF / Institut EuropIA",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 필름",
-   "deadline": "2027-02-15",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "paid",
-   "feeText": "참가비 있음 · €15 earlybird / €30 regular / €60 final per work",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "The Cannes grand finale of the World AI Film Festival's global circuit, bringing category winners from WAIFF's regional editions to the Palais des Festivals.",
-   "url": "https://worldaifilmfestival.com/",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-milan-ai-festival-2027",
@@ -1608,16 +1605,16 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
-   "id": "afc-jciaff-ai-film-festival-2027",
-   "title": "2nd Japan-China International Animation AI Film Festival (JCIAFF2027)",
-   "org": "Kadokawa Culture Promotion Foundation",
+   "id": "afc-waiff-cannes-2027",
+   "title": "World AI Film Festival (Cannes) 2027",
+   "org": "WAIFF / Institut EuropIA",
    "orgType": "영화제",
    "orgTier": "mid",
    "cat": "AI 필름",
-   "deadline": "2027-02-28",
+   "deadline": "2027-02-15",
    "tz": "현지",
    "recur": "once",
    "cash": 0,
@@ -1625,47 +1622,19 @@ window.GLOBAL_DATA = {
    "prizeText": "상금 정보는 공고 확인",
    "who": "전 세계 창작자 누구나",
    "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료",
+   "fee": "paid",
+   "feeText": "참가비 있음 · €15 earlybird / €30 regular / €60 final per work",
    "entry": "영화제 폼 제출",
    "career": "festival",
    "bonus": [],
-   "note": "Second edition of the Japan-China animation festival; \"AI\" was added to its name for this edition as AI becomes a core theme. Four runtime categories (Feature, Short, Short-Short, Under 1 Minute) are all explicitly open to works made with AI and other new production technologies, alongside traditional animation. Festival held in Tokorozawa/Saitama, Japan.",
-   "url": "https://www.jciaff.net/en/",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests"
-  },
-  {
-   "id": "afc-hkust-ai-film-festival-2027",
-   "title": "3rd HKUST AI Film Festival 2027",
-   "org": "Division of Arts and Machine Creativity, HKUST",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 필름",
-   "deadline": "2027-02-28",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "Hong Kong University of Science and Technology's third AI film festival, open to creators worldwide. Theme \"Pulsant\" explores the shared rhythm of human intention and machine generation, with an AI Film Main Competition (3+ minutes) and a dedicated Student Film Section (1+ minute).",
-   "url": "https://aiff.hkust.edu.hk/",
+   "note": "The Cannes grand finale of the World AI Film Festival's global circuit, bringing category winners from WAIFF's regional editions to the Palais des Festivals.",
+   "url": "https://worldaifilmfestival.com/",
    "tags": [],
    "verify": [
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-aaron-awards-2027",
@@ -1694,7 +1663,65 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
+  },
+  {
+   "id": "afc-jciaff-ai-film-festival-2027",
+   "title": "2nd Japan-China International Animation AI Film Festival (JCIAFF2027)",
+   "org": "Kadokawa Culture Promotion Foundation",
+   "orgType": "영화제",
+   "orgTier": "mid",
+   "cat": "AI 필름",
+   "deadline": "2027-02-28",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "상금 정보는 공고 확인",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료",
+   "entry": "영화제 폼 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "Second edition of the Japan-China animation festival; \"AI\" was added to its name for this edition as AI becomes a core theme. Four runtime categories (Feature, Short, Short-Short, Under 1 Minute) are all explicitly open to works made with AI and other new production technologies, alongside traditional animation. Festival held in Tokorozawa/Saitama, Japan.",
+   "url": "https://www.jciaff.net/en/",
+   "tags": [],
+   "verify": [
+    "prize"
+   ],
+   "source": "aifilmcontests",
+   "checkedAt": "2026-12-21"
+  },
+  {
+   "id": "afc-hkust-ai-film-festival-2027",
+   "title": "3rd HKUST AI Film Festival 2027",
+   "org": "Division of Arts and Machine Creativity, HKUST",
+   "orgType": "영화제",
+   "orgTier": "mid",
+   "cat": "AI 필름",
+   "deadline": "2027-02-28",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "상금 정보는 공고 확인",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료",
+   "entry": "영화제 폼 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "Hong Kong University of Science and Technology's third AI film festival, open to creators worldwide. Theme \"Pulsant\" explores the shared rhythm of human intention and machine generation, with an AI Film Main Competition (3+ minutes) and a dedicated Student Film Section (1+ minute).",
+   "url": "https://aiff.hkust.edu.hk/",
+   "tags": [],
+   "verify": [
+    "prize"
+   ],
+   "source": "aifilmcontests",
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-twin-rivers-ai-film-festival-2027",
@@ -1723,7 +1750,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-one-show-creative-use-of-ai-2027",
@@ -1752,7 +1779,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-cinema-shift-festival-toronto-2027",
@@ -1781,7 +1808,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-world-film-festival-cannes-rtf-2027",
@@ -1810,7 +1837,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-prompt-festival-toronto-2027",
@@ -1839,7 +1866,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-cut-prize-2027",
@@ -1868,7 +1895,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-uk-film-ai-awards-2027",
@@ -1897,7 +1924,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-horizons-ia-punta-del-este-2027",
@@ -1926,7 +1953,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-seoul-ai-film-festival-2027",
@@ -1955,7 +1982,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-sin-camara-festival-cortos-ia-2027",
@@ -1984,7 +2011,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-ai-toronto-genre-awards-2027",
@@ -2013,7 +2040,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-london-ai-independent-2027",
@@ -2042,7 +2069,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-nyc-indie-cinema-and-ai-2027",
@@ -2071,7 +2098,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-ai-cinema-festival-nyc-2027",
@@ -2100,7 +2127,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-ai-independent-montreal-festival-2027",
@@ -2129,7 +2156,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-ai-cinema-festival-cannes-2027",
@@ -2158,7 +2185,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-kerala-international-ai-film-festival-2027",
@@ -2187,36 +2214,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
-  },
-  {
-   "id": "afc-quince-international-15-second-film-festival-2027",
-   "title": "QUINCE – International 15-Second Film Festival",
-   "org": "QUINCE Festival",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "이미지·아트",
-   "deadline": "2027-03-15",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "An online festival for films of 15 seconds or less (plus up to 3 seconds of credits) made with AI imagery. Entries are judged blind by an AI against a public rubric, and every eligible film gets a written critique.",
-   "url": "https://sites.google.com/view/quincefestival",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-metamorph-tapnow-spring-2027",
@@ -2245,7 +2243,36 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
+  },
+  {
+   "id": "afc-quince-international-15-second-film-festival-2027",
+   "title": "QUINCE – International 15-Second Film Festival",
+   "org": "QUINCE Festival",
+   "orgType": "영화제",
+   "orgTier": "mid",
+   "cat": "이미지·아트",
+   "deadline": "2027-03-15",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "상금 정보는 공고 확인",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료",
+   "entry": "영화제 폼 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "An online festival for films of 15 seconds or less (plus up to 3 seconds of credits) made with AI imagery. Entries are judged blind by an AI against a public rubric, and every eligible film gets a written critique.",
+   "url": "https://sites.google.com/view/quincefestival",
+   "tags": [],
+   "verify": [
+    "prize"
+   ],
+   "source": "aifilmcontests",
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-bengaluru-short-film-festival-ai-2027",
@@ -2274,7 +2301,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-ai-for-good-film-festival-2027",
@@ -2308,7 +2335,7 @@ window.GLOBAL_DATA = {
    "alsoFrom": [
     "melies"
    ],
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "afc-metamorph-tapnow-summer-2027",
@@ -2337,7 +2364,7 @@ window.GLOBAL_DATA = {
     "prize"
    ],
    "source": "aifilmcontests",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "mel-ai-zone-international-ai-film-festival-2",
@@ -2369,7 +2396,7 @@ window.GLOBAL_DATA = {
     "deadline"
    ],
    "source": "melies",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "mel-ai-film-award-2027-at-the-1-billion-foll",
@@ -2401,7 +2428,7 @@ window.GLOBAL_DATA = {
     "deadline"
    ],
    "source": "melies",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "mel-turquoise-ai-film-festival-2027",
@@ -2433,7 +2460,7 @@ window.GLOBAL_DATA = {
     "deadline"
    ],
    "source": "melies",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "mel-ai-cinema-festival-berlin-2027",
@@ -2465,7 +2492,7 @@ window.GLOBAL_DATA = {
     "deadline"
    ],
    "source": "melies",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "mel-ai-movie-awards-aima-magaluf-2027",
@@ -2497,7 +2524,7 @@ window.GLOBAL_DATA = {
     "deadline"
    ],
    "source": "melies",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "mel-world-ai-film-festival-waiff-cannes-2027",
@@ -2529,7 +2556,7 @@ window.GLOBAL_DATA = {
     "deadline"
    ],
    "source": "melies",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "mel-ai-filmfest-2027",
@@ -2561,7 +2588,7 @@ window.GLOBAL_DATA = {
     "deadline"
    ],
    "source": "melies",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "mel-dasein-ai-film-festival-2027",
@@ -2593,7 +2620,7 @@ window.GLOBAL_DATA = {
     "deadline"
    ],
    "source": "melies",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   },
   {
    "id": "mel-runway-ai-festival-2027",
@@ -2625,7 +2652,7 @@ window.GLOBAL_DATA = {
     "deadline"
    ],
    "source": "melies",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-21"
   }
  ]
 };
