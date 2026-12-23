@@ -33,6 +33,8 @@
 python scripts/update_contests.py
 ```
 
+수집 없이 `data/manual.global.json` 만 해외 목록에 바로 반영하려면 `python scripts/update_contests.py --manual-only` 를 씁니다.
+
 GitHub에서 즉시 돌리려면 Actions 탭 → "공모전 데이터 격일 갱신" → Run workflow.
 
 ## 수집 소스

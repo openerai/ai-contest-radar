@@ -288,6 +288,16 @@
    "reason": "ended",
    "why": "페이지의 마지막 날짜가 2024-06-06 (이미 과거)",
    "cross": []
+  },
+  {
+   "id": "mel-ai-film-award-2027-at-the-1-billion-foll",
+   "title": "AI Film Award 2027 at the 1 Billion Followers Summit",
+   "url": "https://www.1billionsummit.com/ai-award-2027",
+   "source": "melies",
+   "retiredAt": "2026-12-23",
+   "reason": "ended",
+   "why": "공식 페이지: 2026-12-05 접수 마감",
+   "cross": []
   }
  ]
 }

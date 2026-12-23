@@ -4,6 +4,7 @@ AI 공모전 레이더 데이터 갱신기.
 
   python scripts/update_contests.py            # 수집 → data/*.js 갱신
   python scripts/update_contests.py --dry-run  # 파일 안 쓰고 결과만 출력
+  python scripts/update_contests.py --manual-only  # 수집 없이 해외 수동 데이터만 반영
 
 동작
   1. 각 소스를 긁는다 (한 소스가 죽어도 나머지는 진행)
@@ -74,6 +75,15 @@ def prev_meta(js_path: Path) -> dict:
         return json.loads(m.group(1)).get("_meta", {})
     except json.JSONDecodeError:
         return {}
+
+
+def prev_auto(js_path: Path) -> list[dict]:
+    """직전 생성 파일에서 자동 수집분만 되읽는다 (--manual-only 용)."""
+    src = js_path.read_text(encoding="utf-8")
+    m = re.search(r"=\s*(\{.*\})\s*;?\s*$", src, re.S)
+    if not m:
+        raise SystemExit(f"{js_path.name} 을 읽을 수 없습니다")
+    return [r for r in json.loads(m.group(1))["contests"] if r.get("source") != "manual"]
 
 
 def merge(auto: list[dict], manual: dict) -> list[dict]:
@@ -403,6 +413,8 @@ def build(kind: str, auto: list[dict], manual_file: str, var: str,
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="파일을 쓰지 않고 결과만 출력")
+    ap.add_argument("--manual-only", action="store_true",
+                    help="수집 없이 직전 목록에 manual.global.json 만 다시 반영 (해외만)")
     ap.add_argument("--skip-kr", action="store_true")
     ap.add_argument("--skip-global", action="store_true")
     ap.add_argument("--linkareer-pages", type=int, default=20,
@@ -421,6 +433,13 @@ def main() -> int:
 
     print(f"AI 공모전 데이터 갱신 · 기준일 {TODAY}")
     ok = True
+
+    if args.manual_only:
+        ok = build("해외", prev_auto(DATA / "global.js"), "manual.global.json",
+                   "GLOBAL_DATA", "global.js", "global.html", args.dry_run,
+                   creative_only=True)
+        print("\n완료." if ok else "\n갱신이 중단되었습니다.")
+        return 0 if ok else 1
 
     if not args.skip_kr:
         print("\n── 국내 수집 ──")
