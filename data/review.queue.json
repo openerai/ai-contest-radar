@@ -18,7 +18,7 @@
    "deadlineEvidence": "ross five divisions (Film, Music Videos, Advertising, Games, and Behind-The-Scenes) until January 1, 2027. This season, ElevenLabs",
    "confidence": "high",
    "cashUsd": 1000000,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "elevenlabs-chroma-awards-season-two-announcement",
     "title": "The Chroma Awards Season 2",
@@ -878,7 +878,7 @@
    "deadlineEvidence": "Kling Image 4.0 8K Creative Challenge Every detail stands up to magnification. Take on the challenge! 23 hours before deadline win 16000 Credits！ 10406",
    "confidence": "none",
    "cashUsd": 0,
-   "status": "new",
+   "status": "done",
    "via": "render",
    "draft": {
     "id": "kling-ai-activity-zone",
@@ -920,7 +920,7 @@
    "deadlineEvidence": "Holiday Sparks #11: Glamorous Christmas Bring Your Christmas Glam to Life! 27 days and 23 hours before deadline Credits 364",
    "confidence": "medium",
    "cashUsd": 0,
-   "status": "new",
+   "status": "done",
    "via": "render",
    "draft": {
     "id": "kling-ai-activity-zone",
@@ -2322,7 +2322,7 @@
    "deadlineEvidence": "Kling 4.5 Preview Action Film Challenge Battle hard. Bring the heat! 12 days and 6 hours before deadline $25,000 USD Cash Prize Pool 5116",
    "confidence": "medium",
    "cashUsd": 25000,
-   "status": "new",
+   "status": "done",
    "via": "render",
    "draft": {
     "id": "kling-ai-activity-zone",
@@ -2364,7 +2364,7 @@
    "deadlineEvidence": "JSON-LD Event.endDate",
    "confidence": "high",
    "cashUsd": 0,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "higgsfield-wcc-special-zephyr",
     "title": "WCC Special: Zephyr | Higgsfield Contests",
@@ -2405,7 +2405,7 @@
    "deadlineEvidence": "JSON-LD Event.endDate",
    "confidence": "high",
    "cashUsd": 0,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "pixai-pixai-christmas-2026",
     "title": "PixAI Christmas Special Contest: A Gift Instead of Words | PixAI",
@@ -2446,7 +2446,7 @@
    "deadlineEvidence": "JSON-LD Event.endDate",
    "confidence": "high",
    "cashUsd": 0,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "pixai-pixai-christmas-mv",
     "title": "PixAI Christmas MV Special Release Contest: Clouded Window | PixAI",
@@ -2979,7 +2979,7 @@
    "deadlineEvidence": "Kling 4.5 Preview Animation Challenge bring your own animated creations to life! 11 days and 15 hours before deadline $47,000 USD Cash Prize Pool 9126",
    "confidence": "medium",
    "cashUsd": 47000,
-   "status": "new",
+   "status": "done",
    "via": "render",
    "draft": {
     "id": "kling-ai-activity-zone",

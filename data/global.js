@@ -2,22 +2,180 @@
    사람이 관리하는 값은 data/manual.*.json 에 넣고
    `python scripts/update_contests.py` 를 다시 실행하세요. */
 window.GLOBAL_DATA = {
- "generatedAt": "2026-12-23T01:03:34+00:00",
+ "generatedAt": "2026-12-23T02:26:36+00:00",
  "_meta": {
-  "autoCount": 91,
-  "finalCount": 89,
-  "manualCount": 23,
+  "autoCount": 78,
+  "finalCount": 105,
+  "manualCount": 41,
   "bySource": {
-   "manual": 9,
+   "manual": 27,
    "aifilmcontests": 71,
-   "melies": 9
+   "melies": 7
   },
-  "warnings": [
-   "링커리어 18페이지에 Activity 0개",
-   "Devpost 수집 0건 — API 응답 형식 변경 의심"
-  ]
+  "warnings": []
  },
  "contests": [
+  {
+   "id": "remipop-christmas-2026",
+   "title": "Remipop Christmas Challenge",
+   "org": "Remipop",
+   "orgType": "플랫폼",
+   "orgTier": "small",
+   "cat": "숏폼·소셜",
+   "deadline": "2026-12-26",
+   "tz": "PT",
+   "recur": "once",
+   "cash": 275,
+   "credit": 0,
+   "prizeText": "기프트카드 $150 · $75 · $50 + 첫 승인 출품 100크레딧",
+   "who": "전 세계 18세 이상",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료 (구매 불필요 명시)",
+   "entry": "무료 계정으로 템플릿 영상 제작 후 제출",
+   "career": "platform",
+   "bonus": [],
+   "note": "크리스마스 템플릿에 사진을 넣어 영상을 만드는 가벼운 챌린지. 1인 10편까지, 좋아요·공유 점수로 순위 결정. 마감 12/26 23:59 PT(한국시간 12/27 16:59). 주최사 보도자료 기준.",
+   "url": "https://remipop.com/",
+   "tags": [
+    "소액",
+    "진입장벽낮음",
+    "크리스마스"
+   ],
+   "verify": [],
+   "source": "manual"
+  },
+  {
+   "id": "cascade-greenlight-2027",
+   "title": "Cascade Greenlight Competition",
+   "org": "Cascade Studio",
+   "orgType": "플랫폼",
+   "orgTier": "mid",
+   "cat": "AI 필름",
+   "deadline": "2027-01-19",
+   "tz": "UTC+4",
+   "recur": "once",
+   "cash": 65000,
+   "credit": 0,
+   "prizeText": "현금 $65,000 (1위 $30,000 · 2위 $20,000 · 3위 $10,000 · 인기상 $5,000) + 제작 크레딧",
+   "who": "전 세계 18세 이상 (중국 본토·브라질·이탈리아·러시아 등 제외)",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료 (구독 불필요 명시 · 등록 시 5,000크레딧)",
+   "entry": "SNS 게시(#CascadeGreenlight) + 콘테스트 페이지 제출",
+   "career": "platform",
+   "bonus": [
+    "크리에이티브 파트너 자격",
+    "1위 인터뷰·사례 소개"
+   ],
+   "note": "1~5분 16:9 영상을 모두 Cascade 안에서 제작. 영어 대사 또는 영어 자막 필요. 한국은 제외 국가 목록에 없습니다. 마감 1/19 23:59 UTC+4(한국시간 1/20 04:59).",
+   "url": "https://cascadestudio.ai/rules",
+   "tags": [
+    "고액",
+    "무료",
+    "AI필름"
+   ],
+   "verify": [],
+   "source": "manual"
+  },
+  {
+   "id": "bloom-ai-video-2027",
+   "title": "BLOOM 생성 AI 영상 콘테스트 (일본)",
+   "org": "C3Film · LightKing",
+   "orgType": "영화제",
+   "orgTier": "small",
+   "cat": "AI 필름",
+   "deadline": "2027-02-08",
+   "tz": "JST",
+   "recur": "once",
+   "cash": 6500,
+   "credit": 0,
+   "prizeText": "총 100만 엔 (실사·애니메이션 그랑프리 각 30만 엔 · 심사위원상 5편 각 8만 엔)",
+   "who": "국적·나이·경력 무관 (18세 미만은 보호자 동의)",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "참가비 안내 없음 (제작비 본인 부담)",
+   "entry": "공식 폼에 YouTube·Vimeo 링크 제출",
+   "career": "festival",
+   "bonus": [
+    "도구 자유",
+    "그랑프리 시상식 교통비 지원"
+   ],
+   "note": "생성 AI를 주요 요소로 쓴 1~3분 오리지널 영상. 부문당 3편까지. 다른 공모전 수상작은 응모할 수 없습니다. 달러 금액은 대략 환산한 값. 마감 2/8 23:59 JST(한국시간과 같음).",
+   "url": "https://bloom-aicontest.com/guidelines",
+   "tags": [
+    "도구자유",
+    "일본",
+    "장기접수"
+   ],
+   "verify": [],
+   "source": "manual"
+  },
+  {
+   "id": "adc-capcut-2027",
+   "title": "ADC 106th — AI Filmmaking with CapCut AI",
+   "org": "The One Club (ADC) × CapCut",
+   "orgType": "플랫폼",
+   "orgTier": "top",
+   "cat": "AI 필름",
+   "deadline": "2027-03-05",
+   "tz": "UTC-5",
+   "recur": "once",
+   "cash": 34000,
+   "credit": 0,
+   "prizeText": "현금 — 골드 $8,000 · 실버 3명 각 $4,000 · 브론즈 6명 각 $2,000 · 소셜 임팩트상 $2,000",
+   "who": "전문 창작자 18세 이상 (학생 불가)",
+   "whoType": "업계 한정",
+   "fee": "free",
+   "feeText": "무료 ($0 명시)",
+   "entry": "ADC 출품 시스템 + SNS 게시(#CapCutAI #ADCawards #SoloAgency)",
+   "career": "festival",
+   "bonus": [
+    "ADC 어워즈 수상 경력",
+    "CapCut AI 크레딧 신청 가능(2/20까지)"
+   ],
+   "note": "1분 이상 오리지널 영상, 60% 이상을 CapCut Video Studio로 제작. 출품작 3편까지. 정규 마감 1/22, 연장 2/12, 최종 3/5.",
+   "url": "https://adcawards.org/ai-filmmaking-capcut-ai/",
+   "tags": [
+    "무료",
+    "광고제",
+    "고액"
+   ],
+   "verify": [],
+   "source": "manual"
+  },
+  {
+   "id": "runway-aif-2027",
+   "title": "Runway AI Festival 2027",
+   "org": "Runway",
+   "orgType": "플랫폼",
+   "orgTier": "top",
+   "cat": "AI 필름",
+   "deadline": "2027-04-05",
+   "tz": "ET",
+   "recur": "once",
+   "cash": 100000,
+   "credit": 0,
+   "prizeText": "필름 부문 — 그랑프리 $50,000 + 100만 크레딧 · 골드 $25,000 · 실버 $10,000 · 4~5위 각 $5,000 · 6~10위 각 $1,000",
+   "who": "전 세계 18세 이상 (일부 제재 국가 제외)",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료 (구매 불필요 명시)",
+   "entry": "Runway 무료 계정 업로드 또는 YouTube·Vimeo 링크 제출",
+   "career": "festival",
+   "bonus": [
+    "AI 영화제 대표 행사"
+   ],
+   "note": "AI 생성 영상이 포함된 3~10분 작품. 제출 후 수정 불가. 수상하지 않아도 Runway에 작품을 폭넓게 쓸 수 있는 영구 사용권을 주는 조건이니 약관을 확인하세요. 마감 4/5 낮 12시 ET(한국시간 4/6 01:00).",
+   "url": "https://aif.runway.com/terms-film",
+   "tags": [
+    "초고액",
+    "무료",
+    "영화제"
+   ],
+   "verify": [],
+   "source": "manual"
+  },
   {
    "id": "chroma-s2",
    "title": "Chroma Awards — Season 2",
@@ -51,6 +209,104 @@ window.GLOBAL_DATA = {
    "verify": [],
    "source": "manual",
    "checkedAt": "2026-12-23"
+  },
+  {
+   "id": "cartesianforms-2027",
+   "title": "CartesianForms: Architecture Reimagined (AI 건축 비주얼)",
+   "org": "PAACADEMY × FORMAS.AI",
+   "orgType": "플랫폼",
+   "orgTier": "mid",
+   "cat": "이미지·아트",
+   "deadline": "2027-01-04",
+   "tz": "UTC",
+   "recur": "once",
+   "cash": 5000,
+   "credit": 0,
+   "prizeText": "현금 풀 $5,000 + 이용권 등 (주최 측 표기 총 $120,000 상당)",
+   "who": "전 세계 18세 이상 (전문가·학생 부문, 5인 이하 팀 가능)",
+   "whoType": "전세계 누구나",
+   "fee": "paid",
+   "feeText": "1인당 $20 (환불 불가)",
+   "entry": "참가 등록 후 FORMAS AI 보드와 이미지·영상 제출",
+   "career": "platform",
+   "bonus": [
+    "OpenAI 후원"
+   ],
+   "note": "★ 참가 등록은 12/28에 먼저 닫힙니다. 건축 비주얼 3~5점과 약 12초 영상이 필요합니다. 총 $120,000은 대부분 현금이 아닌 이용권·혜택 가치입니다. 제출 마감 1/4 23:59 UTC(한국시간 1/5 08:59).",
+   "url": "https://paacademy.com/competitions/cartesianforms-architecture-reimagined",
+   "tags": [
+    "건축",
+    "참가비있음",
+    "등록마감주의"
+   ],
+   "verify": [
+    "prize"
+   ],
+   "source": "manual"
+  },
+  {
+   "id": "youcam-muse-mv-2027",
+   "title": "YouCam Muse AI 뮤직비디오 챌린지",
+   "org": "Perfect Corp.",
+   "orgType": "플랫폼",
+   "orgTier": "major",
+   "cat": "음악·MV",
+   "deadline": "2027-01-18",
+   "tz": "UTC+8",
+   "recur": "once",
+   "cash": 4400,
+   "credit": 0,
+   "prizeText": "현금 총 $4,400 (대상 $2,500)",
+   "who": "전 세계 작곡가·창작자",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "참가비 안내 없음 (공고 확인 필요)",
+   "entry": "YouCam Muse에서 제작 후 콘테스트 페이지에서 제출",
+   "career": "platform",
+   "bonus": [
+    "공식 채널 소개"
+   ],
+   "note": "오리지널 곡으로 만든 60초 이하 뮤직비디오(워터마크 유지). 마감은 1/18 낮 12시 대만 시간(한국시간 오후 1시).",
+   "url": "https://www.perfectcorp.com/consumer/blog/ai-music-video/youcam-muse-ai-music-video-challenge",
+   "tags": [
+    "뮤직비디오",
+    "숏폼"
+   ],
+   "verify": [
+    "fee"
+   ],
+   "source": "manual"
+  },
+  {
+   "id": "gossip-goblin-showrunner",
+   "title": "Gossip Goblin × Showrunner Competition",
+   "org": "Showrunner",
+   "orgType": "플랫폼",
+   "orgTier": "mid",
+   "cat": "AI 필름",
+   "deadline": "2027-02-26",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 20000,
+   "credit": 0,
+   "prizeText": "현금 총 $20,000 (최우수 $15,000 · 인기상 $2,000 · 각본·비주얼·연기상 각 $1,000)",
+   "who": "전 세계 창작자 (세부 자격은 공식 규정 확인)",
+   "whoType": "전세계 누구나",
+   "fee": "sub",
+   "feeText": "Showrunner Studio 구독 필요 여부 확인",
+   "entry": "Showrunner Studio에서 제작 후 제출",
+   "career": "platform",
+   "bonus": [],
+   "note": "Showrunner Studio로 만든 2~20분 영상. 지정 워터마크 필요, 제출 전 SNS 게시 금지. 일부 모음 사이트에는 12/15 마감으로 남아 있지만 공식 페이지는 2027-02-26입니다.",
+   "url": "https://www.showrunnerstudio.com/gossip-goblin",
+   "tags": [
+    "AI필름",
+    "장기접수"
+   ],
+   "verify": [
+    "fee"
+   ],
+   "source": "manual"
   },
   {
    "id": "pixverse-cpp",
@@ -88,6 +344,110 @@ window.GLOBAL_DATA = {
    "checkedAt": "2026-12-23"
   },
   {
+   "id": "kling-45-action-2026",
+   "title": "Kling 4.5 Preview 액션 필름 챌린지",
+   "org": "Kling AI",
+   "orgType": "플랫폼",
+   "orgTier": "top",
+   "cat": "AI 필름",
+   "deadline": "2026-12-28",
+   "tz": "UTC+8",
+   "recur": "once",
+   "cash": 25000,
+   "credit": 0,
+   "prizeText": "현금 총 $25,000 + 크레딧 (금상 $10,000 · 은상 3명 각 $5,000 · 동상 10명은 크레딧)",
+   "who": "전 세계 창작자 (거주지 기준 성인 · 팀 가능)",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "참가비 안내 없음 (공고 확인 필요)",
+   "entry": "Kling AI 이벤트 페이지에서 제출",
+   "career": "platform",
+   "bonus": [
+    "Kling 공식 이벤트"
+   ],
+   "note": "Kling 4.5 Preview로 격투·추격·스턴트·전투·재난 등 액션 영상을 만드는 공모. 마감은 공식 이벤트 탭의 남은 시간에서 계산한 값으로 한국시간 12/29 00:59 무렵. 총상금은 공식 표기, 등수별 금액은 외부 기사 기준. 세부 규정은 로그인 후 이벤트 페이지에서 확인.",
+   "url": "https://kling.ai/app/activity-zone",
+   "tags": [
+    "고액",
+    "AI필름",
+    "마감임박"
+   ],
+   "verify": [
+    "prize",
+    "fee"
+   ],
+   "source": "manual"
+  },
+  {
+   "id": "kling-45-animation-2026",
+   "title": "Kling 4.5 Preview 애니메이션 챌린지",
+   "org": "Kling AI",
+   "orgType": "플랫폼",
+   "orgTier": "top",
+   "cat": "AI 필름",
+   "deadline": "2026-12-30",
+   "tz": "UTC+8",
+   "recur": "once",
+   "cash": 47000,
+   "credit": 0,
+   "prizeText": "현금 총 $47,000 (등수별 금액은 공고 확인)",
+   "who": "전 세계 창작자",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "참가비 안내 없음 (공고 확인 필요)",
+   "entry": "Kling AI 이벤트 페이지에서 제출",
+   "career": "platform",
+   "bonus": [
+    "Kling 공식 이벤트"
+   ],
+   "note": "Kling 4.5 Preview로 만든 애니메이션 공모. 마감은 공식 이벤트 탭의 남은 시간에서 계산한 값으로 한국시간 12/31 00:59 무렵. 세부 규정은 로그인 후 이벤트 페이지에서 확인.",
+   "url": "https://kling.ai/app/activity-zone",
+   "tags": [
+    "고액",
+    "애니메이션",
+    "마감임박"
+   ],
+   "verify": [
+    "prize",
+    "fee"
+   ],
+   "source": "manual"
+  },
+  {
+   "id": "tapnow-no-extras-2026",
+   "title": "NO EXTRAS — HappyWan 글로벌 온라인 공모",
+   "org": "TapNow × HappyWan",
+   "orgType": "플랫폼",
+   "orgTier": "mid",
+   "cat": "AI 필름",
+   "deadline": "2026-12-25",
+   "tz": "UTC+8 추정",
+   "recur": "once",
+   "cash": 9000,
+   "credit": 0,
+   "prizeText": "현금 총 $9,000 + 150만 Tapies (1위 $3,000 · 2위 $1,800 · 3위 $1,200 · 우수상 10명 각 $150 · SNS상 $1,500)",
+   "who": "전 세계 창작자",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "참가비 안내 없음 (공고 확인 필요)",
+   "entry": "TapNow 이벤트 페이지에서 등록 후 제출",
+   "career": "platform",
+   "bonus": [
+    "SNS 반응 별도 시상"
+   ],
+   "note": "HappyWan으로 만든 60초 이상 오리지널 단편. 영어가 아닌 대사는 영어 자막 필요. 페이지의 마감 표기는 12/25 15:59이고 시간대가 없습니다. UTC라면 한국시간 12/26 00:59이지만, 확실하지 않으니 12/25 15:59 전에 제출하는 편이 안전합니다.",
+   "url": "https://app.tapnow.ai/event/84",
+   "tags": [
+    "AI필름",
+    "마감임박"
+   ],
+   "verify": [
+    "deadline",
+    "fee"
+   ],
+   "source": "manual"
+  },
+  {
    "id": "runway-fund",
    "title": "Runway Hundred Film Fund",
    "org": "Runway",
@@ -122,6 +482,235 @@ window.GLOBAL_DATA = {
    ],
    "source": "manual",
    "checkedAt": "2026-12-23"
+  },
+  {
+   "id": "pollo-christmas-miracle-2026",
+   "title": "Pollo AI × HappyWan Christmas Miracle Challenge",
+   "org": "Pollo AI",
+   "orgType": "플랫폼",
+   "orgTier": "mid",
+   "cat": "숏폼·소셜",
+   "deadline": "2026-12-25",
+   "tz": "EST",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "크레딧 — 5명 각 2,000 · 10명 각 1,000 · 첫 유효 출품 800",
+   "who": "전 세계 창작자",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "참가비 안내 없음",
+   "entry": "SNS 게시(#polloai #PolloChristmas #HappyWan) + 제출 폼",
+   "career": "platform",
+   "bonus": [
+    "참가만 해도 크레딧"
+   ],
+   "note": "Pollo AI 안에서 HappyWan으로 만든 15초 이상 영상(720p 이상, 워터마크 포함). 마감 12/25 23:59 EST(한국시간 12/26 13:59). 발표 1/8.",
+   "url": "https://pollo.ai/challenge/christmas-miracle",
+   "tags": [
+    "크레딧상금",
+    "크리스마스",
+    "마감임박"
+   ],
+   "verify": [],
+   "source": "manual"
+  },
+  {
+   "id": "pixai-christmas-2026",
+   "title": "PixAI 크리스마스 특별 콘테스트: A Gift Instead of Words",
+   "org": "PixAI",
+   "orgType": "플랫폼",
+   "orgTier": "mid",
+   "cat": "이미지·아트",
+   "deadline": "2026-12-31",
+   "tz": "KST",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "크레딧 총 5,000만 — 1등 2명 각 1,000만 · 2등 10명 각 150만 · 3등 50명 각 30만",
+   "who": "PixAI 이용자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "참가비 안내 없음",
+   "entry": "PixAI에서 생성 후 #PixAI Christmas 2026 태그로 게시",
+   "career": "platform",
+   "bonus": [
+    "62명 시상",
+    "복수 출품 가능"
+   ],
+   "note": "말로 하지 못한 한마디를 작품과 설명에 담는 주제. 일러스트·만화·애니메이션 모두 가능하고, 가장 좋아요가 많은 작품으로 순위를 매깁니다. 마감 시각은 페이지의 남은 시간에서 계산하면 12/31 자정 무렵(한국시간).",
+   "url": "https://pixai.art/contest/pixai-christmas-2026",
+   "tags": [
+    "크레딧상금",
+    "일러스트",
+    "크리스마스"
+   ],
+   "verify": [],
+   "source": "manual"
+  },
+  {
+   "id": "pixai-christmas-mv-2026",
+   "title": "PixAI 크리스마스 MV 기념 콘테스트: Clouded Window",
+   "org": "PixAI",
+   "orgType": "플랫폼",
+   "orgTier": "mid",
+   "cat": "이미지·아트",
+   "deadline": "2026-12-31",
+   "tz": "KST",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "크레딧 총 5,000만 — 1등 2명 각 1,000만 · 2등 10명 각 150만 · 3등 50명 각 30만",
+   "who": "PixAI 이용자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "참가비 안내 없음",
+   "entry": "PixAI에서 생성 후 #PixAI Christmas MV 태그로 게시 (X·인스타·틱톡·유튜브 응모도 가능)",
+   "career": "platform",
+   "bonus": [
+    "62명 시상",
+    "SNS 응모작 게스트 심사"
+   ],
+   "note": "공식 MV 'Clouded Window'에서 떠오르는 장면을 일러스트·만화·애니메이션으로 표현. 곡의 음원을 작품에 직접 쓰지 말라고 안내합니다. 마감 시각은 페이지의 남은 시간에서 계산하면 12/31 자정 무렵(한국시간).",
+   "url": "https://pixai.art/contest/pixai-christmas-mv",
+   "tags": [
+    "크레딧상금",
+    "일러스트",
+    "크리스마스"
+   ],
+   "verify": [],
+   "source": "manual"
+  },
+  {
+   "id": "xelta-global-2026",
+   "title": "Xelta AI Global Creator Challenge 2026",
+   "org": "Xelta AI",
+   "orgType": "플랫폼",
+   "orgTier": "small",
+   "cat": "AI 필름",
+   "deadline": "2027-01-01",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "iPhone 18 Pro",
+   "who": "전 세계 창작자",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "참가비 안내 없음",
+   "entry": "SNS 공개 게시 후 제출 폼에 링크 등록",
+   "career": "platform",
+   "bonus": [
+    "사용 도구 자유"
+   ],
+   "note": "어떤 AI 도구로든 만든 30초~5분 영상(1080p 이상). Xelta 로고와 지정 인트로를 넣어야 합니다. 마감 시간대는 공고에 없습니다.",
+   "url": "https://xelta.ai/contest",
+   "tags": [
+    "현물상금",
+    "도구자유"
+   ],
+   "verify": [],
+   "source": "manual"
+  },
+  {
+   "id": "flova-happywan-2026",
+   "title": "FlovaAI × HappyWan × Alibaba Cloud AI 영상 공모",
+   "org": "Flova AI · Alibaba Cloud",
+   "orgType": "플랫폼",
+   "orgTier": "mid",
+   "cat": "숏폼·소셜",
+   "deadline": "2026-12-31",
+   "tz": "UTC-8",
+   "recur": "once",
+   "cash": null,
+   "credit": 0,
+   "prizeText": "대상 최대 $70,000 (한 플랫폼에서 좋아요 100만 개 달성 시에만) · 크리에이티브상 5명 · 선착순 1,000명 1,000크레딧",
+   "who": "전 세계 창작자",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "참가비 안내 없음",
+   "entry": "틱톡·인스타 릴스·X 게시(#flovaai #happywan) 후 제출",
+   "career": "platform",
+   "bonus": [
+    "선착순 크레딧"
+   ],
+   "note": "2분 이상 영상으로 70% 이상을 Flova Agent의 HappyWan으로 제작하고 지정 로고를 넣어야 합니다. 대상은 조건부라 실제로 지급되지 않을 수 있습니다. 마감 12/31 23:59 UTC-8(한국시간 1/1 16:59).",
+   "url": "https://www.flova.ai/en/activity/flova-happywan-aliyun-video-creation/",
+   "tags": [
+    "조건부상금",
+    "해시태그응모"
+   ],
+   "verify": [
+    "prize"
+   ],
+   "source": "manual"
+  },
+  {
+   "id": "kling-holiday-sparks-11",
+   "title": "Kling Holiday Sparks #11: Glamorous Christmas",
+   "org": "Kling AI",
+   "orgType": "플랫폼",
+   "orgTier": "top",
+   "cat": "숏폼·소셜",
+   "deadline": "2026-12-30",
+   "tz": "UTC+8",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "크레딧 보상 (수량은 공고 확인)",
+   "who": "Kling 이용자",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "참가비 안내 없음 (공고 확인 필요)",
+   "entry": "Kling AI 이벤트 페이지에서 제출",
+   "career": "platform",
+   "bonus": [],
+   "note": "크리스마스 스타일링을 주제로 한 소규모 크레딧 챌린지. 마감은 공식 이벤트 탭의 남은 시간에서 계산한 값으로 한국시간 12/31 00:59 무렵.",
+   "url": "https://kling.ai/app/activity-zone",
+   "tags": [
+    "크레딧상금",
+    "크리스마스"
+   ],
+   "verify": [
+    "prize",
+    "fee"
+   ],
+   "source": "manual"
+  },
+  {
+   "id": "hf-wcc-zephyr",
+   "title": "Higgsfield WCC Special: Zephyr",
+   "org": "Higgsfield",
+   "orgType": "플랫폼",
+   "orgTier": "top",
+   "cat": "AI 필름",
+   "deadline": "2026-12-28",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "크레딧 총 500,000",
+   "who": "Higgsfield 이용자",
+   "whoType": "전세계 누구나",
+   "fee": "sub",
+   "feeText": "Higgsfield 구독 필요 여부 확인",
+   "entry": "Higgsfield 콘테스트 페이지에서 제출",
+   "career": "platform",
+   "bonus": [
+    "공식 세계관·캐릭터 제공"
+   ],
+   "note": "Zephyr 세계관을 배경으로 공식 캐릭터를 한 명 이상 등장시킨 60~180초 영상. 공식 목록은 12/28, 상세 페이지 데이터는 12/30으로 엇갈려 이른 날짜를 적었습니다.",
+   "url": "https://higgsfield.ai/contests/wcc-special-zephyr",
+   "tags": [
+    "크레딧상금",
+    "AI필름",
+    "마감임박"
+   ],
+   "verify": [
+    "deadline",
+    "fee"
+   ],
+   "source": "manual"
   },
   {
    "id": "nightcafe-daily",
@@ -501,41 +1090,6 @@ window.GLOBAL_DATA = {
    "checkedAt": "2026-12-23"
   },
   {
-   "id": "afc-rain-film-festival-barcelona-2027",
-   "title": "+RAIN Film Festival 2027 — Barcelona",
-   "org": "Universitat Pompeu Fabra (UPF)",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 필름",
-   "deadline": "2027-02-15",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 3240,
-   "credit": 0,
-   "prizeText": "현금 약 $3,240",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "Europe's first university-run international AI film festival, from UPF's communication and engineering departments with the Generalitat de Catalunya, Barcelona City Council and the CCCB. International call for films generated wholly or partially with AI, with meaningful creative use of AI required; open worldwide to entrants 18+. Prizes for the 2027 edition are not yet published; the 2026 (4th) ed",
-   "url": "https://www.upf.edu/web/rainfilmfest",
-   "tags": [
-    "영화제"
-   ],
-   "verify": [
-    "prize",
-    "deadline"
-   ],
-   "source": "aifilmcontests",
-   "alsoFrom": [
-    "melies"
-   ],
-   "checkedAt": "2026-12-23"
-  },
-  {
    "id": "afc-hong-kong-ai-international-film-festival-2027",
    "title": "Hong Kong AI International Film Festival (HKAIIFF) 2027",
    "org": "HKAIIFF",
@@ -722,6 +1276,41 @@ window.GLOBAL_DATA = {
    "tags": [],
    "verify": [],
    "source": "aifilmcontests",
+   "checkedAt": "2026-12-23"
+  },
+  {
+   "id": "afc-rain-film-festival-barcelona-2027",
+   "title": "+RAIN Film Festival 2027 — Barcelona",
+   "org": "Universitat Pompeu Fabra (UPF)",
+   "orgType": "영화제",
+   "orgTier": "mid",
+   "cat": "AI 필름",
+   "deadline": "2027-02-15",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 3240,
+   "credit": 0,
+   "prizeText": "현금 약 $3,240",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료",
+   "entry": "영화제 폼 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "Europe's first university-run international AI film festival, from UPF's communication and engineering departments with the Generalitat de Catalunya, Barcelona City Council and the CCCB. International call for films generated wholly or partially with AI, with meaningful creative use of AI required; open worldwide to entrants 18+. Prizes for the 2027 edition are not yet published; the 2026 (4th) ed",
+   "url": "https://www.upf.edu/web/rainfilmfest",
+   "tags": [
+    "영화제"
+   ],
+   "verify": [
+    "prize",
+    "deadline"
+   ],
+   "source": "aifilmcontests",
+   "alsoFrom": [
+    "melies"
+   ],
    "checkedAt": "2026-12-23"
   },
   {
@@ -2429,38 +3018,6 @@ window.GLOBAL_DATA = {
    "checkedAt": "2026-12-23"
   },
   {
-   "id": "mel-ai-film-award-2027-at-the-1-billion-foll",
-   "title": "AI Film Award 2027 at the 1 Billion Followers Summit",
-   "org": "AI Film Award 2027 at the 1 Billion Followers Summit",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 필름",
-   "deadline": null,
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료(확인 필요)",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "melies.co 디렉터리 등재 기간 2027-01-08 ~ 2027-01-10. 이 날짜는 행사 일정일 수 있어 마감일로 쓰지 않았습니다 — 출품 마감·참가비·상금은 공식 페이지에서 확인하세요.",
-   "url": "https://www.1billionsummit.com/ai-award-2027",
-   "tags": [
-    "영화제"
-   ],
-   "verify": [
-    "prize",
-    "deadline"
-   ],
-   "source": "melies",
-   "checkedAt": "2026-12-23"
-  },
-  {
    "id": "mel-turquoise-ai-film-festival-2027",
    "title": "Turquoise AI Film Festival 2027",
    "org": "Turquoise AI Film Festival 2027",
@@ -2642,38 +3199,6 @@ window.GLOBAL_DATA = {
    "bonus": [],
    "note": "melies.co 디렉터리 등재 기간 2027-04-25 ~ 2027-04-25. 이 날짜는 행사 일정일 수 있어 마감일로 쓰지 않았습니다 — 출품 마감·참가비·상금은 공식 페이지에서 확인하세요.",
    "url": "https://www.daseinfilmfestival.com/",
-   "tags": [
-    "영화제"
-   ],
-   "verify": [
-    "prize",
-    "deadline"
-   ],
-   "source": "melies",
-   "checkedAt": "2026-12-23"
-  },
-  {
-   "id": "mel-runway-ai-festival-2027",
-   "title": "Runway AI Festival 2027",
-   "org": "Runway AI Festival 2027",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 필름",
-   "deadline": null,
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료(확인 필요)",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "melies.co 디렉터리 등재 기간 2027-06-10 ~ 2027-07-02. 이 날짜는 행사 일정일 수 있어 마감일로 쓰지 않았습니다 — 출품 마감·참가비·상금은 공식 페이지에서 확인하세요.",
-   "url": "https://melies.co/ai-film-festivals#runway-ai-festival-2027",
    "tags": [
     "영화제"
    ],
