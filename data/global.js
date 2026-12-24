@@ -2,19 +2,82 @@
    사람이 관리하는 값은 data/manual.*.json 에 넣고
    `python scripts/update_contests.py` 를 다시 실행하세요. */
 window.GLOBAL_DATA = {
- "generatedAt": "2026-12-23T02:26:36+00:00",
+ "generatedAt": "2026-12-24T01:25:44+00:00",
  "_meta": {
   "autoCount": 78,
-  "finalCount": 105,
-  "manualCount": 41,
+  "finalCount": 109,
+  "manualCount": 45,
   "bySource": {
-   "manual": 27,
+   "manual": 31,
    "aifilmcontests": 71,
    "melies": 7
   },
   "warnings": []
  },
  "contests": [
+  {
+   "orgType": "플랫폼",
+   "whoType": "전세계 누구나",
+   "recur": "once",
+   "credit": 0,
+   "id": "pollo-jp-christmas-2026",
+   "title": "Pollo AI 크리스마스 영상 챌린지 (일본)",
+   "org": "Pollo AI",
+   "orgTier": "mid",
+   "cat": "숏폼·소셜",
+   "deadline": "2026-12-25",
+   "tz": "JST",
+   "cash": 800,
+   "prizeText": "현금 총 123,000엔 + 10,000크레딧 (20명)",
+   "who": "창작자 누구나 (국가 제한 안내 없음 · 일본어로 운영)",
+   "fee": "free",
+   "feeText": "참가비 안내 없음",
+   "entry": "X에서 @PolloAIJP 팔로우 후 공식 글 인용 게시 + 제출 폼",
+   "career": "platform",
+   "bonus": [
+    "출품 수 제한 없음"
+   ],
+   "note": "Pollo MCP 2.0으로 만든 20~40초 크리스마스 영상. 지정 해시태그와 워터마크가 필요합니다. 달러 금액은 대략 환산한 값. 마감 12/25 23:59 JST(한국시간과 같음). 발표 1/7. 같은 회사의 Christmas Miracle Challenge와는 별개입니다.",
+   "url": "https://pollo.ai/ja/hub/pollo-ai-christmas-video-challenge-2026",
+   "tags": [
+    "크리스마스",
+    "일본",
+    "마감임박"
+   ],
+   "verify": [],
+   "source": "manual"
+  },
+  {
+   "orgType": "플랫폼",
+   "whoType": "전세계 누구나",
+   "recur": "once",
+   "credit": 0,
+   "id": "der-whimsy-christmas-2026",
+   "title": "Der Whimsy Christmas AI 영상 공모",
+   "org": "DER.run",
+   "orgTier": "small",
+   "cat": "AI 필름",
+   "deadline": "2026-12-31",
+   "tz": "UTC+8",
+   "cash": 1000,
+   "prizeText": "1위 $500 · 2위 $300 · 3위 $200 (USDT 지급) + 선착순 유효 출품 300명 50크레딧",
+   "who": "전 세계 18세 이상 (DER 계정 필요)",
+   "fee": "free",
+   "feeText": "무료 (영상 제작 크레딧은 본인 부담)",
+   "entry": "DER.run에서 제작 후 제출",
+   "career": "platform",
+   "bonus": [
+    "선착순 크레딧"
+   ],
+   "note": "Der.run에서 만든 30초 이상 오리지널 크리스마스 영상(16:9 또는 21:9). 상금은 현금이 아니라 암호화폐 USDT로 지급됩니다. 마감 12/31 23:59 UTC+8(한국시간 1/1 00:59).",
+   "url": "https://der.run/christmas",
+   "tags": [
+    "크리스마스",
+    "USDT지급"
+   ],
+   "verify": [],
+   "source": "manual"
+  },
   {
    "id": "remipop-christmas-2026",
    "title": "Remipop Christmas Challenge",
@@ -484,6 +547,38 @@ window.GLOBAL_DATA = {
    "checkedAt": "2026-12-23"
   },
   {
+   "orgType": "영화제",
+   "whoType": "전세계 누구나",
+   "recur": "once",
+   "credit": 0,
+   "id": "ai-visual-awards-2026",
+   "title": "AI Visual Awards 2026",
+   "org": "Muse Layer",
+   "orgTier": "small",
+   "cat": "AI 필름",
+   "deadline": "2027-01-20",
+   "tz": "현지",
+   "cash": 0,
+   "prizeText": "현금 없음 — 인증서·인터뷰·뉴욕 상영 기회·MuseRelay Lite 2년",
+   "who": "AI로 만들거나 함께 만든 작품",
+   "fee": "paid",
+   "feeText": "$5~$25 (12/31까지 할인)",
+   "entry": "공식 사이트에서 등록 후 제출",
+   "career": "festival",
+   "bonus": [
+    "뉴욕 상영 가능성"
+   ],
+   "note": "단편·애니메이션·세로 영상·뮤직비디오·광고·사진 등 10개 부문. 할인 참가비는 사진 $5, 단편류 $10, 장편·시리즈 $20입니다. 마감 시각과 시간대는 공고에 없습니다.",
+   "url": "https://aivisualawards.com/?lang=en",
+   "tags": [
+    "참가비있음",
+    "사진",
+    "단편"
+   ],
+   "verify": [],
+   "source": "manual"
+  },
+  {
    "id": "pollo-christmas-miracle-2026",
    "title": "Pollo AI × HappyWan Christmas Miracle Challenge",
    "org": "Pollo AI",
@@ -610,6 +705,41 @@ window.GLOBAL_DATA = {
     "도구자유"
    ],
    "verify": [],
+   "source": "manual"
+  },
+  {
+   "orgType": "플랫폼",
+   "whoType": "전세계 누구나",
+   "recur": "once",
+   "credit": 0,
+   "id": "meshy-z-axis-2027",
+   "title": "Z-Axis Awards (AI 3D 창작)",
+   "org": "Meshy",
+   "orgTier": "mid",
+   "cat": "이미지·아트",
+   "deadline": "2027-01-24",
+   "tz": "현지",
+   "cash": null,
+   "prizeText": "총 $300,000 규모 (부문별 최고 $10,000 · 현금 비중은 공고 확인)",
+   "who": "전 세계 18세 이상 (팀 가능)",
+   "fee": "free",
+   "feeText": "무료",
+   "entry": "공식 사이트에서 제출",
+   "career": "platform",
+   "bonus": [
+    "70명 이상 시상",
+    "OpenAI 후원"
+   ],
+   "note": "AI로 만든 3D 에셋을 하나 이상 쓰고 3D가 중심인 작품을 겨루는 공모. 3D 프린팅·게임·영상·테이블탑·가상 세계·로보틱스 6개 부문. 마감과 상금 규모는 Meshy 공식 발표, 세부 조건은 외부 기사 기준입니다.",
+   "url": "https://www.meshy.ai/z-axis-awards",
+   "tags": [
+    "3D",
+    "무료",
+    "초고액"
+   ],
+   "verify": [
+    "prize"
+   ],
    "source": "manual"
   },
   {
