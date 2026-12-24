@@ -590,7 +590,7 @@
    "deadlineEvidence": "",
    "confidence": "none",
    "cashUsd": 0,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "higgsfield-contest-open-source",
     "title": "Contest Open Source — Rooms • Higgsfield",
@@ -963,7 +963,7 @@
    "deadlineEvidence": "(LD endDate 2026-10-28 는 이미 지남 — 무시) ",
    "confidence": "none",
    "cashUsd": 0,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "higgsfield-wcc-impossible-camera",
     "title": "WCC#1: Impossible Camera | Higgsfield Contests",
@@ -1005,7 +1005,7 @@
    "deadlineEvidence": "(LD endDate 2026-11-25 는 이미 지남 — 무시) ",
    "confidence": "none",
    "cashUsd": 0,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "higgsfield-wcc-the-escape",
     "title": "WCC#5: The Escape | Higgsfield Contests",
@@ -1047,7 +1047,7 @@
    "deadlineEvidence": "(LD endDate 2026-12-02 는 이미 지남 — 무시) ",
    "confidence": "none",
    "cashUsd": 0,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "higgsfield-wcc-the-fixed-frame",
     "title": "WCC#6: The Fixed Frame | Higgsfield Contests",
@@ -1089,7 +1089,7 @@
    "deadlineEvidence": "(LD endDate 2026-11-04 는 이미 지남 — 무시) ",
    "confidence": "none",
    "cashUsd": 0,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "higgsfield-wcc-the-place-you-know",
     "title": "WCC#2: The Place You Know | Higgsfield Contests",
@@ -1131,7 +1131,7 @@
    "deadlineEvidence": "(LD endDate 2026-11-11 는 이미 지남 — 무시) ",
    "confidence": "none",
    "cashUsd": 0,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "higgsfield-wcc-the-whole-scene",
     "title": "WCC#3: The Whole Scene | Higgsfield Contests",
@@ -1173,7 +1173,7 @@
    "deadlineEvidence": "(LD endDate 2026-11-18 는 이미 지남 — 무시) ",
    "confidence": "none",
    "cashUsd": 0,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "higgsfield-wcc-without-a-word",
     "title": "WCC#4: Without a Word | Higgsfield Contests",
@@ -3021,7 +3021,7 @@
    "deadlineEvidence": "unced, you make the film and submit it within 48 hours. Period: December 7, 2026 12:00 to December 9, 11:59 (UTC) Theme: show some",
    "confidence": "medium",
    "cashUsd": 500000,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "higgsfield-i-made-a-short-film-for-a-48-hour-hac",
     "title": "I Made a Short Film for a 48-Hour Hackathon with Happy Wan (Wan 4): It Follows the Prompt Well, but Stutters on Camera Moves",
