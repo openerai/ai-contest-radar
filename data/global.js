@@ -2,20 +2,17 @@
    사람이 관리하는 값은 data/manual.*.json 에 넣고
    `python scripts/update_contests.py` 를 다시 실행하세요. */
 window.GLOBAL_DATA = {
- "generatedAt": "2026-12-25T01:12:50+00:00",
+ "generatedAt": "2026-12-25T01:25:08+00:00",
  "_meta": {
-  "autoCount": 98,
-  "finalCount": 115,
-  "manualCount": 45,
+  "autoCount": 84,
+  "finalCount": 116,
+  "manualCount": 46,
   "bySource": {
-   "manual": 31,
+   "manual": 32,
    "aifilmcontests": 77,
    "melies": 7
   },
-  "warnings": [
-   "링커리어 20페이지에 Activity 0개",
-   "Devpost 수집 0건 — API 응답 형식 변경 의심"
-  ]
+  "warnings": []
  },
  "contests": [
   {
@@ -282,6 +279,40 @@ window.GLOBAL_DATA = {
    "verify": [],
    "source": "manual",
    "checkedAt": "2026-12-25"
+  },
+  {
+   "id": "hf-arena-zero-2027",
+   "title": "Higgsfield Arena Zero Contest",
+   "org": "Higgsfield",
+   "orgType": "플랫폼",
+   "orgTier": "top",
+   "cat": "AI 필름",
+   "deadline": "2027-01-06",
+   "tz": "UTC",
+   "recur": "once",
+   "cash": 50000,
+   "credit": 0,
+   "prizeText": "그랑프리 현금 $50,000 + Originals 제작 지원 · 1~3위 각 300,000크레딧 · 결선 진출작 각 50,000크레딧",
+   "who": "전 세계 18세 이상",
+   "whoType": "전세계 누구나",
+   "fee": "sub",
+   "feeText": "Higgsfield 구독 필요 여부 확인",
+   "entry": "YouTube·Instagram 공개 게시 후 Higgsfield 콘테스트 프로젝트에서 제출",
+   "career": "platform",
+   "bonus": [
+    "Originals 프리미어 행사",
+    "출품 수 제한 없음"
+   ],
+   "note": "Arena Zero 세계관으로 5~15분짜리 에피소드를 Higgsfield에서 제작하는 공모. 제출 창구는 12/30 22:00 UTC(한국시간 12/31 07:00)에 열리고 1/6 22:00 UTC(한국시간 1/7 07:00)에 닫힙니다.",
+   "url": "https://higgsfield.ai/contests/arena-zero",
+   "tags": [
+    "고액",
+    "AI필름"
+   ],
+   "verify": [
+    "fee"
+   ],
+   "source": "manual"
   },
   {
    "id": "cartesianforms-2027",
@@ -1245,41 +1276,6 @@ window.GLOBAL_DATA = {
    "checkedAt": "2026-12-25"
   },
   {
-   "id": "afc-rain-film-festival-barcelona-2027",
-   "title": "+RAIN Film Festival 2027 — Barcelona",
-   "org": "Universitat Pompeu Fabra (UPF)",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 필름",
-   "deadline": "2027-02-15",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 3240,
-   "credit": 0,
-   "prizeText": "현금 약 $3,240",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "Europe's first university-run international AI film festival, from UPF's communication and engineering departments with the Generalitat de Catalunya, Barcelona City Council and the CCCB. International call for films generated wholly or partially with AI, with meaningful creative use of AI required; open worldwide to entrants 18+. Prizes for the 2027 edition are not yet published; the 2026 (4th) ed",
-   "url": "https://www.upf.edu/web/rainfilmfest",
-   "tags": [
-    "영화제"
-   ],
-   "verify": [
-    "prize",
-    "deadline"
-   ],
-   "source": "aifilmcontests",
-   "alsoFrom": [
-    "melies"
-   ],
-   "checkedAt": "2026-12-25"
-  },
-  {
    "id": "afc-hong-kong-ai-international-film-festival-2027",
    "title": "Hong Kong AI International Film Festival (HKAIIFF) 2027",
    "org": "HKAIIFF",
@@ -1466,6 +1462,98 @@ window.GLOBAL_DATA = {
    "tags": [],
    "verify": [],
    "source": "aifilmcontests",
+   "checkedAt": "2026-12-25"
+  },
+  {
+   "id": "afc-nexmuse-ai-music-video-contest-2027",
+   "title": "NEXMUSE AI Music Video Contest 2027",
+   "org": "AI Art Co., Ltd. (NEXMUSE)",
+   "orgType": "영화제",
+   "orgTier": "mid",
+   "cat": "음악·MV",
+   "deadline": "2027-01-31",
+   "tz": "KST",
+   "recur": "once",
+   "cash": 15000,
+   "credit": 0,
+   "prizeText": "총 2,100만원 (32명)",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료",
+   "entry": "영화제 폼 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "주최 측이 제공하는 AI 아이돌 캐릭터 24명 중 하나를 골라 AI 뮤직비디오를 만드는 공모. 공식 일정은 1/31 24:00 KST 마감입니다. 일부 모음 사이트에는 12/28로 적혀 있어 다릅니다. 달러 금액은 대략 환산한 값.",
+   "url": "https://www.nexmuse.kr",
+   "tags": [],
+   "verify": [],
+   "source": "aifilmcontests",
+   "checkedAt": "2026-12-25",
+   "overridden": true
+  },
+  {
+   "id": "afc-ai-action-alibaba-cloud-ai-film-competition",
+   "title": "AI Action | Alibaba Cloud AI Film Competition",
+   "org": "Alibaba Cloud",
+   "orgType": "플랫폼",
+   "orgTier": "mid",
+   "cat": "AI 필름",
+   "deadline": "2027-01-14",
+   "tz": "UTC 추정",
+   "recur": "once",
+   "cash": 168000,
+   "credit": 0,
+   "prizeText": "현금 총 120만 위안 — 중·장편 금상 35만 · 단편 금상 20만 위안 등 + Mac mini 10대 · 스마트폰 5대",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료",
+   "entry": "TapNow 이벤트 페이지에서 등록 후 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "Alibaba Cloud의 HappyWan으로 만든 오리지널 영상 공모. 단편(3~15분 미만)은 AI 영상의 75% 이상, 15분 이상은 55% 이상을 HappyWan으로 제작해야 합니다. 마감 표기는 1/14 15:59이고 시간대가 없습니다. 달러 금액은 대략 환산한 값.",
+   "url": "https://app.tapnow.ai/event/87",
+   "tags": [],
+   "verify": [
+    "deadline"
+   ],
+   "source": "aifilmcontests",
+   "overridden": true
+  },
+  {
+   "id": "afc-rain-film-festival-barcelona-2027",
+   "title": "+RAIN Film Festival 2027 — Barcelona",
+   "org": "Universitat Pompeu Fabra (UPF)",
+   "orgType": "영화제",
+   "orgTier": "mid",
+   "cat": "AI 필름",
+   "deadline": "2027-02-15",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 3240,
+   "credit": 0,
+   "prizeText": "현금 약 $3,240",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료",
+   "entry": "영화제 폼 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "Europe's first university-run international AI film festival, from UPF's communication and engineering departments with the Generalitat de Catalunya, Barcelona City Council and the CCCB. International call for films generated wholly or partially with AI, with meaningful creative use of AI required; open worldwide to entrants 18+. Prizes for the 2027 edition are not yet published; the 2026 (4th) ed",
+   "url": "https://www.upf.edu/web/rainfilmfest",
+   "tags": [
+    "영화제"
+   ],
+   "verify": [
+    "prize",
+    "deadline"
+   ],
+   "source": "aifilmcontests",
+   "alsoFrom": [
+    "melies"
+   ],
    "checkedAt": "2026-12-25"
   },
   {
@@ -1937,34 +2025,6 @@ window.GLOBAL_DATA = {
    "checkedAt": "2026-12-25"
   },
   {
-   "id": "afc-ai-action-alibaba-cloud-ai-film-competition",
-   "title": "AI Action | Alibaba Cloud AI Film Competition",
-   "org": "Alibaba Cloud",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 광고",
-   "deadline": "2027-01-14",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "Free, worldwide competition run by Alibaba Cloud for films made mainly with its HappyWan video model: HappyWan must make at least 75% of AI-generated running time in shorts (3 to under 15 min) and 55% in films of 15+ min. Work must be created after Dec 8, 2026. Pick one of five themes (Narrative Short, Science Fiction 2027, Human Stories, Public Service Film, Advertising). Entries close Jan 14, 20",
-   "url": "https://app.tapnow.ai/event/87",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests"
-  },
-  {
    "id": "afc-5-minute-ai-shorts-2027",
    "title": "5-Minute AI Shorts 2027",
    "org": "Green Screen Studios",
@@ -2227,35 +2287,6 @@ window.GLOBAL_DATA = {
    "bonus": [],
    "note": "A Korean AI video contest where entrants make a trailer, up to 2 minutes, for an original story — no finished film required. Judged on story originality and emotional impact over how much AI was used; open worldwide, ages 14+, in Korean, English or Vietnamese.",
    "url": "https://storyleague.co.kr/",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests",
-   "checkedAt": "2026-12-25"
-  },
-  {
-   "id": "afc-nexmuse-ai-music-video-contest-2027",
-   "title": "NEXMUSE AI Music Video Contest 2027",
-   "org": "AI Art Co., Ltd. (NEXMUSE)",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "음악·MV",
-   "deadline": "2027-01-31",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "An international AI music video contest where entrants build an original AI-made song and video around one of 24 AI idol-hopeful characters NEXMUSE provides, with winning tracks getting a professional re-arrangement and an official idol-album debut.",
-   "url": "https://www.nexmuse.kr",
    "tags": [],
    "verify": [
     "prize"
