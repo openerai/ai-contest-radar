@@ -2355,7 +2355,7 @@
    "deadlineEvidence": "the shortlist, as well as three Finalists and 12 Honorable Mentions. Submissions close on January 6, 2027, at 22:00 UTC. Arena Zer",
    "confidence": "high",
    "cashUsd": 50000,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "higgsfield-arena-zero-contest-win-for-an-origina",
     "title": "Arena Zero Contest: Win $50,000 for an Original Episode",
@@ -2394,7 +2394,7 @@
    "deadlineEvidence": "JSON-LD Event.endDate",
    "confidence": "high",
    "cashUsd": 0,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "higgsfield-arena-zero",
     "title": "Arena Zero Contest • Higgsfield",
@@ -2435,7 +2435,7 @@
    "deadlineEvidence": "JSON-LD Event.endDate",
    "confidence": "high",
    "cashUsd": 0,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "pixai-pixai-tsubaki35",
     "title": "PixAI Tsubaki 3.5 Creation Contest: Illustration × Manga | PixAI",
@@ -2968,7 +2968,7 @@
    "deadlineEvidence": "this option. And of course, you're welcome to combine both options! 📅 Submission deadline January 10, 2027, inclusive. You've got",
    "confidence": "high",
    "cashUsd": 0,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "civitai-merry-christmas-100000-buzz-art-contest",
     "title": "Merry Christmas! 🎄 100,000 Buzz Art Contest | Civitai",

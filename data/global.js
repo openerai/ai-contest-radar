@@ -2,51 +2,50 @@
    사람이 관리하는 값은 data/manual.*.json 에 넣고
    `python scripts/update_contests.py` 를 다시 실행하세요. */
 window.GLOBAL_DATA = {
- "generatedAt": "2026-12-25T01:25:08+00:00",
+ "generatedAt": "2026-12-26T01:24:40+00:00",
  "_meta": {
   "autoCount": 84,
-  "finalCount": 116,
-  "manualCount": 46,
+  "finalCount": 113,
+  "manualCount": 47,
   "bySource": {
-   "manual": 32,
-   "aifilmcontests": 77,
+   "manual": 30,
+   "aifilmcontests": 76,
    "melies": 7
   },
   "warnings": []
  },
  "contests": [
   {
+   "id": "hf-arena-zero-2027",
+   "title": "Higgsfield Arena Zero Contest",
+   "org": "Higgsfield",
    "orgType": "플랫폼",
-   "whoType": "전세계 누구나",
+   "orgTier": "top",
+   "cat": "AI 필름",
+   "deadline": "2027-01-06",
+   "tz": "UTC",
    "recur": "once",
+   "cash": 50000,
    "credit": 0,
-   "id": "pollo-jp-christmas-2026",
-   "title": "Pollo AI 크리스마스 영상 챌린지 (일본)",
-   "org": "Pollo AI",
-   "orgTier": "mid",
-   "cat": "숏폼·소셜",
-   "deadline": "2026-12-25",
-   "tz": "JST",
-   "cash": 800,
-   "prizeText": "현금 총 123,000엔 + 10,000크레딧 (20명)",
-   "who": "창작자 누구나 (국가 제한 안내 없음 · 일본어로 운영)",
+   "prizeText": "그랑프리 현금 $50,000 · 결선 3편 각 300,000크레딧 · 장려상 12편 각 50,000크레딧",
+   "who": "전 세계 18세 이상",
+   "whoType": "전세계 누구나",
    "fee": "free",
-   "feeText": "참가비 안내 없음",
-   "entry": "X에서 @PolloAIJP 팔로우 후 공식 글 인용 게시 + 제출 폼",
+   "feeText": "무료 계정도 참가 가능 (생성 크레딧은 본인 부담)",
+   "entry": "YouTube·Instagram 공개 게시 후 Higgsfield 콘테스트 프로젝트에서 제출",
    "career": "platform",
    "bonus": [
+    "Originals 프리미어 행사",
     "출품 수 제한 없음"
    ],
-   "note": "Pollo MCP 2.0으로 만든 20~40초 크리스마스 영상. 지정 해시태그와 워터마크가 필요합니다. 달러 금액은 대략 환산한 값. 마감 12/25 23:59 JST(한국시간과 같음). 발표 1/7. 같은 회사의 Christmas Miracle Challenge와는 별개입니다.",
-   "url": "https://pollo.ai/ja/hub/pollo-ai-christmas-video-challenge-2026",
+   "note": "Arena Zero 세계관으로 5~15분짜리 에피소드를 Higgsfield에서 제작하는 공모. 제출 창구는 12/30 22:00 UTC(한국시간 12/31 07:00)에 열리고 1/6 22:00 UTC(한국시간 1/7 07:00)에 닫힙니다.",
+   "url": "https://higgsfield.ai/contests/arena-zero",
    "tags": [
-    "크리스마스",
-    "일본",
-    "마감임박"
+    "고액",
+    "AI필름"
    ],
    "verify": [],
-   "source": "manual",
-   "checkedAt": "2026-12-25"
+   "source": "manual"
   },
   {
    "orgType": "플랫폼",
@@ -105,6 +104,40 @@ window.GLOBAL_DATA = {
    "tags": [
     "소액",
     "진입장벽낮음",
+    "크리스마스"
+   ],
+   "verify": [],
+   "source": "manual",
+   "checkedAt": "2026-12-25"
+  },
+  {
+   "id": "pixai-christmas-mv-2026",
+   "title": "PixAI 크리스마스 MV 기념 콘테스트: Clouded Window",
+   "org": "PixAI",
+   "orgType": "플랫폼",
+   "orgTier": "mid",
+   "cat": "이미지·아트",
+   "deadline": "2026-12-31",
+   "tz": "JST",
+   "recur": "once",
+   "cash": 2000,
+   "credit": 0,
+   "prizeText": "크레딧 총 5,000만 (62명) + SNS 부문 아마존 기프트카드 총 $2,000",
+   "who": "PixAI 이용자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "참가비 안내 없음",
+   "entry": "PixAI에서 생성 후 #PixAI Christmas MV 태그로 게시 (X·인스타·틱톡·유튜브 응모도 가능)",
+   "career": "platform",
+   "bonus": [
+    "62명 시상",
+    "SNS 응모작 게스트 심사"
+   ],
+   "note": "공식 MV 'Clouded Window'에서 떠오르는 장면을 일러스트·만화·애니메이션으로 표현. 곡의 음원을 작품에 직접 쓰지 말라고 안내합니다. SNS 응모는 #PixAIXmasMV로 게시한 뒤 등록 폼에 링크까지 내야 합니다. 마감 12/31 23:59 JST(한국시간과 같음).",
+   "url": "https://pixai.art/contest/pixai-christmas-mv",
+   "tags": [
+    "크레딧상금",
+    "일러스트",
     "크리스마스"
    ],
    "verify": [],
@@ -279,40 +312,6 @@ window.GLOBAL_DATA = {
    "verify": [],
    "source": "manual",
    "checkedAt": "2026-12-25"
-  },
-  {
-   "id": "hf-arena-zero-2027",
-   "title": "Higgsfield Arena Zero Contest",
-   "org": "Higgsfield",
-   "orgType": "플랫폼",
-   "orgTier": "top",
-   "cat": "AI 필름",
-   "deadline": "2027-01-06",
-   "tz": "UTC",
-   "recur": "once",
-   "cash": 50000,
-   "credit": 0,
-   "prizeText": "그랑프리 현금 $50,000 + Originals 제작 지원 · 1~3위 각 300,000크레딧 · 결선 진출작 각 50,000크레딧",
-   "who": "전 세계 18세 이상",
-   "whoType": "전세계 누구나",
-   "fee": "sub",
-   "feeText": "Higgsfield 구독 필요 여부 확인",
-   "entry": "YouTube·Instagram 공개 게시 후 Higgsfield 콘테스트 프로젝트에서 제출",
-   "career": "platform",
-   "bonus": [
-    "Originals 프리미어 행사",
-    "출품 수 제한 없음"
-   ],
-   "note": "Arena Zero 세계관으로 5~15분짜리 에피소드를 Higgsfield에서 제작하는 공모. 제출 창구는 12/30 22:00 UTC(한국시간 12/31 07:00)에 열리고 1/6 22:00 UTC(한국시간 1/7 07:00)에 닫힙니다.",
-   "url": "https://higgsfield.ai/contests/arena-zero",
-   "tags": [
-    "고액",
-    "AI필름"
-   ],
-   "verify": [
-    "fee"
-   ],
-   "source": "manual"
   },
   {
    "id": "cartesianforms-2027",
@@ -523,41 +522,6 @@ window.GLOBAL_DATA = {
    "checkedAt": "2026-12-25"
   },
   {
-   "id": "tapnow-no-extras-2026",
-   "title": "NO EXTRAS — HappyWan 글로벌 온라인 공모",
-   "org": "TapNow × HappyWan",
-   "orgType": "플랫폼",
-   "orgTier": "mid",
-   "cat": "AI 필름",
-   "deadline": "2026-12-25",
-   "tz": "UTC+8 추정",
-   "recur": "once",
-   "cash": 9000,
-   "credit": 0,
-   "prizeText": "현금 총 $9,000 + 150만 Tapies (1위 $3,000 · 2위 $1,800 · 3위 $1,200 · 우수상 10명 각 $150 · SNS상 $1,500)",
-   "who": "전 세계 창작자",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "참가비 안내 없음 (공고 확인 필요)",
-   "entry": "TapNow 이벤트 페이지에서 등록 후 제출",
-   "career": "platform",
-   "bonus": [
-    "SNS 반응 별도 시상"
-   ],
-   "note": "HappyWan으로 만든 60초 이상 오리지널 단편. 영어가 아닌 대사는 영어 자막 필요. 페이지의 마감 표기는 12/25 15:59이고 시간대가 없습니다. UTC라면 한국시간 12/26 00:59이지만, 확실하지 않으니 12/25 15:59 전에 제출하는 편이 안전합니다.",
-   "url": "https://app.tapnow.ai/event/84",
-   "tags": [
-    "AI필름",
-    "마감임박"
-   ],
-   "verify": [
-    "deadline",
-    "fee"
-   ],
-   "source": "manual",
-   "checkedAt": "2026-12-25"
-  },
-  {
    "id": "runway-fund",
    "title": "Runway Hundred Film Fund",
    "org": "Runway",
@@ -594,6 +558,39 @@ window.GLOBAL_DATA = {
    "checkedAt": "2026-12-25"
   },
   {
+   "id": "pixai-tsubaki35-2027",
+   "title": "PixAI Tsubaki 3.5 창작 콘테스트: 일러스트 × 만화",
+   "org": "PixAI",
+   "orgType": "플랫폼",
+   "orgTier": "mid",
+   "cat": "이미지·아트",
+   "deadline": "2027-01-12",
+   "tz": "KST",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "크레딧 총 5,000만 — 1등 2명 각 1,000만 · 2등 10명 각 150만 · 3등 50명 각 30만",
+   "who": "PixAI 이용자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "참가비 안내 없음",
+   "entry": "PixAI에서 생성 후 #PixAI Tsubaki 3.5 태그로 게시 (X 응모도 가능)",
+   "career": "platform",
+   "bonus": [
+    "62명 시상",
+    "복수 출품 가능"
+   ],
+   "note": "Tsubaki 3.5 모델의 새 모드로 만든 일러스트·만화 공모. 모든 출품작은 Tsubaki 3.5로 만들어야 하고, 가장 좋아요가 많은 작품으로 순위를 매깁니다. 마감 시각은 페이지의 남은 시간에서 계산하면 1/12 자정 무렵(한국시간).",
+   "url": "https://pixai.art/contest/pixai-tsubaki35",
+   "tags": [
+    "크레딧상금",
+    "일러스트",
+    "만화"
+   ],
+   "verify": [],
+   "source": "manual"
+  },
+  {
    "orgType": "영화제",
    "whoType": "전세계 누구나",
    "recur": "once",
@@ -627,39 +624,6 @@ window.GLOBAL_DATA = {
    "checkedAt": "2026-12-25"
   },
   {
-   "id": "pollo-christmas-miracle-2026",
-   "title": "Pollo AI × HappyWan Christmas Miracle Challenge",
-   "org": "Pollo AI",
-   "orgType": "플랫폼",
-   "orgTier": "mid",
-   "cat": "숏폼·소셜",
-   "deadline": "2026-12-25",
-   "tz": "EST",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "크레딧 — 5명 각 2,000 · 10명 각 1,000 · 첫 유효 출품 800",
-   "who": "전 세계 창작자",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "참가비 안내 없음",
-   "entry": "SNS 게시(#polloai #PolloChristmas #HappyWan) + 제출 폼",
-   "career": "platform",
-   "bonus": [
-    "참가만 해도 크레딧"
-   ],
-   "note": "Pollo AI 안에서 HappyWan으로 만든 15초 이상 영상(720p 이상, 워터마크 포함). 마감 12/25 23:59 EST(한국시간 12/26 13:59). 발표 1/8.",
-   "url": "https://pollo.ai/challenge/christmas-miracle",
-   "tags": [
-    "크레딧상금",
-    "크리스마스",
-    "마감임박"
-   ],
-   "verify": [],
-   "source": "manual",
-   "checkedAt": "2026-12-25"
-  },
-  {
    "id": "pixai-christmas-2026",
    "title": "PixAI 크리스마스 특별 콘테스트: A Gift Instead of Words",
    "org": "PixAI",
@@ -684,40 +648,6 @@ window.GLOBAL_DATA = {
    ],
    "note": "말로 하지 못한 한마디를 작품과 설명에 담는 주제. 일러스트·만화·애니메이션 모두 가능하고, 가장 좋아요가 많은 작품으로 순위를 매깁니다. 마감 시각은 페이지의 남은 시간에서 계산하면 12/31 자정 무렵(한국시간).",
    "url": "https://pixai.art/contest/pixai-christmas-2026",
-   "tags": [
-    "크레딧상금",
-    "일러스트",
-    "크리스마스"
-   ],
-   "verify": [],
-   "source": "manual",
-   "checkedAt": "2026-12-25"
-  },
-  {
-   "id": "pixai-christmas-mv-2026",
-   "title": "PixAI 크리스마스 MV 기념 콘테스트: Clouded Window",
-   "org": "PixAI",
-   "orgType": "플랫폼",
-   "orgTier": "mid",
-   "cat": "이미지·아트",
-   "deadline": "2026-12-31",
-   "tz": "KST",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "크레딧 총 5,000만 — 1등 2명 각 1,000만 · 2등 10명 각 150만 · 3등 50명 각 30만",
-   "who": "PixAI 이용자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "참가비 안내 없음",
-   "entry": "PixAI에서 생성 후 #PixAI Christmas MV 태그로 게시 (X·인스타·틱톡·유튜브 응모도 가능)",
-   "career": "platform",
-   "bonus": [
-    "62명 시상",
-    "SNS 응모작 게스트 심사"
-   ],
-   "note": "공식 MV 'Clouded Window'에서 떠오르는 장면을 일러스트·만화·애니메이션으로 표현. 곡의 음원을 작품에 직접 쓰지 말라고 안내합니다. 마감 시각은 페이지의 남은 시간에서 계산하면 12/31 자정 무렵(한국시간).",
-   "url": "https://pixai.art/contest/pixai-christmas-mv",
    "tags": [
     "크레딧상금",
     "일러스트",
@@ -1111,33 +1041,6 @@ window.GLOBAL_DATA = {
     "deadline"
    ],
    "source": "manual",
-   "checkedAt": "2026-12-25"
-  },
-  {
-   "id": "afc-santa-auditions-2026",
-   "title": "Santa Auditions (Magnific x Kling)",
-   "org": "Magnific & Kling (Kuaishou)",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 광고",
-   "deadline": "2026-12-25",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 50000,
-   "credit": 0,
-   "prizeText": "현금 약 $50,000",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "A branded $50,000 AI film contest: make a 15-60 second audition film casting your best fictional Santa candidate, generated with Kling 4.0 inside Magnific, then post it publicly to enter.",
-   "url": "https://www.magnific.com/santa-auditions",
-   "tags": [],
-   "verify": [],
-   "source": "aifilmcontests",
    "checkedAt": "2026-12-25"
   },
   {
