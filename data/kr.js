@@ -2,19 +2,19 @@
    사람이 관리하는 값은 data/manual.*.json 에 넣고
    `python scripts/update_contests.py` 를 다시 실행하세요. */
 window.KR_DATA = {
- "generatedAt": "2026-12-25T01:11:53+00:00",
+ "generatedAt": "2026-12-27T00:23:34+00:00",
  "_meta": {
   "autoCount": 72,
-  "finalCount": 58,
+  "finalCount": 57,
   "manualCount": 12,
   "bySource": {
    "manual": 6,
-   "linkareer": 41,
+   "linkareer": 40,
    "aifactory": 2,
    "wevity": 9
   },
   "warnings": [
-   "링커리어 20페이지에 Activity 0개"
+   "링커리어 19페이지에 Activity 0개"
   ]
  },
  "contests": [
@@ -476,7 +476,7 @@ window.KR_DATA = {
    "deadline": "2027-01-10",
    "prizeTotal": 7300000,
    "prizeMin": null,
-   "prizeMax": null,
+   "prizeMax": 10000000,
    "prizeApprox": false,
    "prizeBucket": "730만 원",
    "topPrize": "시상규모 730만 원",
@@ -491,7 +491,10 @@ window.KR_DATA = {
     "UCC"
    ],
    "verify": [],
-   "source": "linkareer"
+   "source": "linkareer",
+   "alsoFrom": [
+    "wevity"
+   ]
   },
   {
    "id": "linkareer-371712",
@@ -663,33 +666,6 @@ window.KR_DATA = {
    "tags": [
     "과학",
     "공학",
-    "홈페이지"
-   ],
-   "verify": [],
-   "source": "linkareer"
-  },
-  {
-   "id": "linkareer-370823",
-   "title": "AiM 크리스마스 캐롤 '대놓고 AI' 작곡 공모전",
-   "host": "나인뮤직 아카데미",
-   "hostType": "기타",
-   "cat": "아이디어·기획",
-   "start": "2026-12-11",
-   "deadline": "2026-12-25",
-   "prizeTotal": 1000000,
-   "prizeMin": null,
-   "prizeMax": null,
-   "prizeApprox": false,
-   "prizeBucket": "100만 원",
-   "topPrize": "시상규모 100만 원",
-   "who": "대상 제한 없음",
-   "whoType": "전국민",
-   "bonus": [],
-   "note": "링커리어 자동 수집. 접수 2026-12-11 ~ 2026-12-25. 공모분야 예체능/패션 홈페이지 지원 스크랩 0 스크랩한 사용자 전체보기 ( 0 명).",
-   "url": "https://linkareer.com/activity/370823",
-   "tags": [
-    "예체능",
-    "패션",
     "홈페이지"
    ],
    "verify": [],
