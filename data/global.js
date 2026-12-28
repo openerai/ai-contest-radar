@@ -2,19 +2,79 @@
    사람이 관리하는 값은 data/manual.*.json 에 넣고
    `python scripts/update_contests.py` 를 다시 실행하세요. */
 window.GLOBAL_DATA = {
- "generatedAt": "2026-12-27T01:26:08+00:00",
+ "generatedAt": "2026-12-28T01:25:16+00:00",
  "_meta": {
-  "autoCount": 86,
-  "finalCount": 117,
-  "manualCount": 52,
+  "autoCount": 83,
+  "finalCount": 120,
+  "manualCount": 55,
   "bySource": {
-   "manual": 34,
+   "manual": 37,
    "aifilmcontests": 78,
    "melies": 5
   },
   "warnings": []
  },
  "contests": [
+  {
+   "id": "picsart-seedance26-2027",
+   "title": "Picsart × Seedance 2.6: My Best Creation",
+   "org": "Picsart",
+   "orgType": "플랫폼",
+   "orgTier": "major",
+   "cat": "AI 필름",
+   "tz": "UTC",
+   "recur": "once",
+   "cash": 25000,
+   "credit": 0,
+   "prizeText": "현금 총 $25,000 — 심사위원 선정 5명 각 $5,000",
+   "who": "만 18세 이상 Picsart 계정 보유자 (이탈리아·브라질·일본·퀘벡 등 제외)",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료 (구매 불필요)",
+   "career": "platform",
+   "bonus": [],
+   "verify": [],
+   "deadline": "2027-01-04",
+   "entry": "Picsart 챌린지 페이지에서 제출 (다른 곳에서 만든 영상 업로드 가능)",
+   "note": "Seedance 2.6으로 만든 15초~4분, 1080p 오리지널 영상. 주제는 자유이고 계정당 3편까지. 마감은 1/4 15:00 UTC(한국시간 1/5 0시), 발표는 1/7. 제외 국가 목록에 한국은 없습니다.",
+   "url": "https://picsart.com/challenges/picsart-x-seedance-26-my-best-creation-6b292c3ffc49c0cd042b5f66/",
+   "tags": [
+    "Seedance",
+    "주제자유"
+   ],
+   "source": "manual"
+  },
+  {
+   "id": "picsart-firegoat-2027",
+   "title": "Picsart: Made with Firegoat 1.0",
+   "org": "Picsart",
+   "orgType": "플랫폼",
+   "orgTier": "major",
+   "cat": "AI 필름",
+   "tz": "UTC",
+   "recur": "once",
+   "cash": 25000,
+   "credit": 0,
+   "prizeText": "현금 총 $25,000 — 심사위원 선정 5명 각 $5,000",
+   "who": "만 18세 이상 Picsart 계정 보유자 (이탈리아·브라질·일본·퀘벡 등 제외)",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료 (구매 불필요)",
+   "career": "platform",
+   "bonus": [
+    "좋아요 수는 심사와 무관"
+   ],
+   "verify": [],
+   "deadline": "2027-01-07",
+   "entry": "Picsart 챌린지 페이지에서 제출",
+   "note": "핵심 화면을 Picsart의 Firegoat 1.0으로 만든 10초 이상 오리지널 영상. 편집과 소리 추가는 가능하고 계정당 3편까지. 마감은 1/7 15:00 UTC(한국시간 1/8 0시), 발표는 1/10쯤. 제외 국가 목록에 한국은 없습니다.",
+   "url": "https://picsart.com/challenges/made-with-firegoat10-6b2a8a15fc49c0cd045e480f/",
+   "tags": [
+    "Firegoat",
+    "주제자유"
+   ],
+   "source": "manual"
+  },
   {
    "id": "ai-media-award-2027",
    "title": "AI Media Award 2027 (스위스)",
@@ -888,6 +948,41 @@ window.GLOBAL_DATA = {
    "checkedAt": "2026-12-27"
   },
   {
+   "id": "indywood-ai-cinefest-2027",
+   "title": "Indywood International AI Cinefest (IIAC) 시즌 2",
+   "org": "Indywood",
+   "orgType": "영화제",
+   "orgTier": "small",
+   "cat": "AI 필름",
+   "deadline": "2027-02-01",
+   "tz": "현지",
+   "recur": "once",
+   "cash": null,
+   "credit": 0,
+   "prizeText": "최우수 2편 현금(금액 미공개) · 특별상 25개 부문",
+   "who": "전 세계 제작자·감독",
+   "whoType": "전세계 누구나",
+   "fee": "paid",
+   "feeText": "$20~$27 (1/25까지 $22, 학생 할인 있음)",
+   "entry": "FilmFreeway로 제출",
+   "career": "festival",
+   "bonus": [
+    "인도 극장 상영"
+   ],
+   "note": "제작 과정의 70% 이상에 AI를 쓴 30분 이하 작품(2023년 이후 완성). 1인 2편까지, 비영어 작품은 영어 자막 필요. 규정에는 2/1 마감, 접수 일정표에는 4/5까지로 달라 이른 쪽을 적었습니다. 행사는 4/22 인도 케랄라.",
+   "url": "https://filmfreeway.com/IndywoodInternationalAICinefest",
+   "tags": [
+    "참가비있음",
+    "단편",
+    "인도"
+   ],
+   "verify": [
+    "deadline",
+    "prize"
+   ],
+   "source": "manual"
+  },
+  {
    "id": "kling-holiday-sparks-11",
    "title": "Kling Holiday Sparks #11: Glamorous Christmas",
    "org": "Kling AI",
@@ -1197,36 +1292,6 @@ window.GLOBAL_DATA = {
    "verify": [],
    "source": "aifilmcontests",
    "checkedAt": "2026-12-27"
-  },
-  {
-   "id": "afc-berlin-ai-film-festival-2026",
-   "title": "Berlin AI Film Festival (2nd Edition)",
-   "org": "Berlin AI Film Festival",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 필름",
-   "deadline": "2026-12-31",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "paid",
-   "feeText": "참가비 있음 · $10–$40 by deadline tier (Gold members $9–$36); extended dea",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "Second edition of the Berlin AI film festival accepting both 100% AI-generated films and hybrid works with meaningful AI integration. Low entry fees ($10–$40 depending on deadline tier). Event February 16–17, 2027.",
-   "url": "https://filmfreeway.com/AIBerlin",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests",
-   "checkedAt": "2026-12-27",
-   "overridden": true
   },
   {
    "id": "afc-whos-the-goat-global-aigc-creator-competition-2026",
@@ -1590,6 +1655,36 @@ window.GLOBAL_DATA = {
     "melies"
    ],
    "checkedAt": "2026-12-27"
+  },
+  {
+   "id": "afc-berlin-ai-film-festival-2026",
+   "title": "Berlin AI Film Festival (2nd Edition)",
+   "org": "Berlin AI Film Festival",
+   "orgType": "영화제",
+   "orgTier": "mid",
+   "cat": "AI 필름",
+   "deadline": "2026-12-31",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "상금 정보는 공고 확인",
+   "who": "전 세계 창작자 누구나",
+   "whoType": "전세계 누구나",
+   "fee": "paid",
+   "feeText": "참가비 있음 · $10–$40 by deadline tier (Gold members $9–$36); extended dea",
+   "entry": "영화제 폼 제출",
+   "career": "festival",
+   "bonus": [],
+   "note": "Second edition of the Berlin AI film festival accepting both 100% AI-generated films and hybrid works with meaningful AI integration. Low entry fees ($10–$40 depending on deadline tier). Event February 16–17, 2027.",
+   "url": "https://filmfreeway.com/AIBerlin",
+   "tags": [],
+   "verify": [
+    "prize"
+   ],
+   "source": "aifilmcontests",
+   "checkedAt": "2026-12-27",
+   "overridden": true
   },
   {
    "id": "afc-metamorph-tapnow-winter-2027",
