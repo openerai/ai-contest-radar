@@ -2,7 +2,7 @@
    사람이 관리하는 값은 data/manual.*.json 에 넣고
    `python scripts/update_contests.py` 를 다시 실행하세요. */
 window.GLOBAL_DATA = {
- "generatedAt": "2026-12-28T01:25:16+00:00",
+ "generatedAt": "2026-12-28T02:02:29+00:00",
  "_meta": {
   "autoCount": 83,
   "finalCount": 120,
@@ -812,6 +812,39 @@ window.GLOBAL_DATA = {
    "checkedAt": "2026-12-27"
   },
   {
+   "id": "hf-wcc-zephyr",
+   "title": "Higgsfield WCC Special: Zephyr",
+   "org": "Higgsfield",
+   "orgType": "플랫폼",
+   "orgTier": "top",
+   "cat": "AI 필름",
+   "deadline": "2026-12-28",
+   "tz": "UTC",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "크레딧 총 500,000 — 1등 150,000 · 2등 100,000 · 3등 70,000 · 장려상 5편 각 30,000 · 스타일상 30,000",
+   "who": "Higgsfield 계정 보유자 (무료 계정 포함, 나이 조건은 규정 확인)",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료 계정도 참가 가능 (생성 크레딧은 본인 부담)",
+   "entry": "Higgsfield 콘테스트 페이지에서 제출",
+   "career": "platform",
+   "bonus": [
+    "공식 세계관·캐릭터 제공"
+   ],
+   "note": "마감은 12/28 16:59 UTC(한국시간 12/29 01:59), 발표는 12/30. Zephyr 공식 캐릭터를 한 명 이상 등장시킨 60~180초 가로 영상(16:9 또는 21:9). AI 이미지·영상 생성은 모두 Higgsfield에서 해야 하고 1인 1편이며 마감 전 교체할 수 있습니다.",
+   "url": "https://higgsfield.ai/contests/wcc-special-zephyr",
+   "tags": [
+    "크레딧상금",
+    "AI필름",
+    "마감임박"
+   ],
+   "verify": [],
+   "source": "manual",
+   "checkedAt": "2026-12-27"
+  },
+  {
    "id": "pixai-christmas-2026",
    "title": "PixAI 크리스마스 특별 콘테스트: A Gift Instead of Words",
    "org": "PixAI",
@@ -1010,42 +1043,6 @@ window.GLOBAL_DATA = {
    ],
    "verify": [
     "prize",
-    "fee"
-   ],
-   "source": "manual",
-   "checkedAt": "2026-12-27"
-  },
-  {
-   "id": "hf-wcc-zephyr",
-   "title": "Higgsfield WCC Special: Zephyr",
-   "org": "Higgsfield",
-   "orgType": "플랫폼",
-   "orgTier": "top",
-   "cat": "AI 필름",
-   "deadline": "2026-12-28",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "크레딧 총 500,000",
-   "who": "Higgsfield 이용자",
-   "whoType": "전세계 누구나",
-   "fee": "sub",
-   "feeText": "Higgsfield 구독 필요 여부 확인",
-   "entry": "Higgsfield 콘테스트 페이지에서 제출",
-   "career": "platform",
-   "bonus": [
-    "공식 세계관·캐릭터 제공"
-   ],
-   "note": "Zephyr 세계관을 배경으로 공식 캐릭터를 한 명 이상 등장시킨 60~180초 영상. 공식 목록은 12/28, 상세 페이지 데이터는 12/30으로 엇갈려 이른 날짜를 적었습니다.",
-   "url": "https://higgsfield.ai/contests/wcc-special-zephyr",
-   "tags": [
-    "크레딧상금",
-    "AI필름",
-    "마감임박"
-   ],
-   "verify": [
-    "deadline",
     "fee"
    ],
    "source": "manual",
