@@ -2,19 +2,106 @@
    사람이 관리하는 값은 data/manual.*.json 에 넣고
    `python scripts/update_contests.py` 를 다시 실행하세요. */
 window.GLOBAL_DATA = {
- "generatedAt": "2026-12-28T02:02:29+00:00",
+ "generatedAt": "2026-12-29T01:26:22+00:00",
  "_meta": {
   "autoCount": 83,
-  "finalCount": 120,
-  "manualCount": 55,
+  "finalCount": 127,
+  "manualCount": 64,
   "bySource": {
-   "manual": 37,
+   "manual": 44,
    "aifilmcontests": 78,
    "melies": 5
   },
   "warnings": []
  },
  "contests": [
+  {
+   "id": "emergent-video-fest-2027",
+   "title": "Richard Rawlings × Emergent AI Video Fest",
+   "org": "Emergent",
+   "orgType": "플랫폼",
+   "orgTier": "mid",
+   "cat": "숏폼·소셜",
+   "deadline": "2027-01-08",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 26400,
+   "credit": 0,
+   "prizeText": "현금 총 $26,400 — 1등 $10,000 · 2등 $3,000 · 3등 $2,000 · 4~20등 각 $200 · 21~100등 각 $100",
+   "who": "전 세계 만 18세 이상, 공개 SNS 계정 보유자",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료 (생성 크레딧 필요, 첫 렌더링은 무료)",
+   "entry": "Emergent 등록 후 제작, SNS 공개 게시",
+   "career": "platform",
+   "bonus": [],
+   "note": "영상의 90% 이상을 Emergent Video Agent로 만들고 최종 편집도 거기서 해야 합니다. 추천 수로 순위를 정합니다. 원래 12/23 마감이던 것이 공식 페이지에서 1/8로 바뀌었고, 마감 시각과 시간대는 공고에 없습니다.",
+   "url": "https://emergent.sh/ai-contests/richard-rawlings-emergent-ai-video-fest",
+   "tags": [
+    "숏폼",
+    "SNS투표",
+    "마감연장"
+   ],
+   "verify": [],
+   "source": "manual"
+  },
+  {
+   "id": "piclumen-happywan-2027",
+   "title": "PicLumen × HappyWan 크리에이터 챌린지",
+   "org": "PicLumen × HappyWan",
+   "orgType": "플랫폼",
+   "orgTier": "mid",
+   "cat": "AI 필름",
+   "deadline": "2027-01-14",
+   "tz": "UTC+8",
+   "recur": "once",
+   "cash": 2250,
+   "credit": 0,
+   "prizeText": "현금 총 $2,250 + 190,000 Lumens — 대상 $1,500 · 부문상 3명 각 $250",
+   "who": "만 18세 이상 PicLumen 계정 보유자 (서비스·지급 가능 국가)",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료 (구매 불필요)",
+   "entry": "공식 챌린지 페이지 또는 Discord 채널에 제출",
+   "career": "platform",
+   "bonus": [],
+   "note": "PicLumen의 HappyWan으로 만든 장면이 전체 길이의 70% 이상이어야 합니다. MP4 480p 이상, 16:9 또는 9:16. 마감은 1/14 23:59 UTC+8(한국시간 1/15 00:59). 가능 국가 목록은 공고에 없습니다.",
+   "url": "https://www.piclumen.com/piclumen-happywan-creator-challenge/",
+   "tags": [
+    "HappyWan"
+   ],
+   "verify": [],
+   "source": "manual"
+  },
+  {
+   "id": "nekomimi-ai-2027",
+   "title": "제19대 냐코 시키부 고양이 귀 일러스트 — AI 부문 (일본)",
+   "org": "Interlink",
+   "orgType": "플랫폼",
+   "orgTier": "small",
+   "cat": "이미지·아트",
+   "deadline": "2027-01-11",
+   "tz": "JST",
+   "recur": "once",
+   "cash": 620,
+   "credit": 0,
+   "prizeText": "대상 5만 엔 · 입선 9명 각 5천 엔",
+   "who": "나이·성별·국적 무관",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "참가비 안내 없음",
+   "entry": "이메일 또는 공식 SNS 메시지로 제출",
+   "career": "platform",
+   "bonus": [],
+   "note": "사쿠라미미(중성화한 길고양이 표시)를 주제로 한 세로 고양이 귀 일러스트. 그림 안에 '.moe'를 넣고, 사용한 AI 도구를 적어야 합니다. 1MB 이하 GIF·JPG·PNG. 달러 금액은 대략 환산한 값.",
+   "url": "https://www.575.moe/nekomimi/",
+   "tags": [
+    "일러스트",
+    "일본"
+   ],
+   "verify": [],
+   "source": "manual"
+  },
   {
    "id": "picsart-seedance26-2027",
    "title": "Picsart × Seedance 2.6: My Best Creation",
@@ -375,6 +462,71 @@ window.GLOBAL_DATA = {
    "checkedAt": "2026-12-27"
   },
   {
+   "id": "tapnow-kling-animation-2027",
+   "title": "Kling 오리지널 애니메이션 공모 — TapNow 트랙",
+   "org": "TapNow × Kling AI",
+   "orgType": "플랫폼",
+   "orgTier": "major",
+   "cat": "AI 필름",
+   "deadline": "2027-01-15",
+   "tz": "UTC+8",
+   "recur": "once",
+   "cash": 60000,
+   "credit": 0,
+   "prizeText": "현금 총 $60,000 — 1등 $20,000 · 시리즈상·IP상 각 $8,000 · 캐릭터상 등 2개 각 $3,000 · 입선 100편 각 $100 + 포인트",
+   "who": "국가·나이 조건 안내 없음 (글로벌 공모)",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "참가비 안내 없음 (공고 확인 필요)",
+   "entry": "TapNow 이벤트 페이지에서 등록 후 제출",
+   "career": "platform",
+   "bonus": [
+    "Kling NEXTGEN 제작 지원 기회"
+   ],
+   "note": "Kling 4.5 Preview로 만든 오리지널 애니메이션 첫 화. 시리즈상은 완성된 2화 이상이 필요합니다. 마감은 1/15 23:59 베이징 시간(한국시간 1/16 00:59). 1편은 평가를 거쳐 Kling NEXTGEN 제작 지원($150,000 규모) 기회를 얻을 수 있습니다.",
+   "url": "https://app.tapnow.ai/event/88",
+   "tags": [
+    "Kling",
+    "애니메이션",
+    "고액"
+   ],
+   "verify": [
+    "fee"
+   ],
+   "source": "manual"
+  },
+  {
+   "id": "soundboost-video-awards-2026",
+   "title": "SoundBoost Video Awards 2026",
+   "org": "SoundBoost",
+   "orgType": "플랫폼",
+   "orgTier": "small",
+   "cat": "음악·MV",
+   "deadline": "2027-01-15",
+   "tz": "ET",
+   "recur": "once",
+   "cash": 2100,
+   "credit": 0,
+   "prizeText": "현금 총 $2,100 — 최우수 뮤직비디오 $1,000·$300·$200 · 스토리·촬영·색감상 각 $200",
+   "who": "국가·나이 조건 안내 없음",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "참가비 안내 없음 (공고 확인 필요)",
+   "entry": "SoundBoost Discover에 공개 게시하면 자동 응모",
+   "career": "platform",
+   "bonus": [],
+   "note": "2026-12-01 이후 새로 시작한 프로젝트로 만든 1분 넘는 AI 뮤직비디오. 주제와 출품 수 제한이 없습니다. 마감은 미국 동부시간 1/15 자정 전(한국시간 1/16 오후 2시쯤).",
+   "url": "https://mastering.soundboost.ai/awards/2026",
+   "tags": [
+    "뮤직비디오",
+    "주제자유"
+   ],
+   "verify": [
+    "fee"
+   ],
+   "source": "manual"
+  },
+  {
    "id": "cartesianforms-2027",
    "title": "CartesianForms: Architecture Reimagined (AI 건축 비주얼)",
    "org": "PAACADEMY × FORMAS.AI",
@@ -511,40 +663,37 @@ window.GLOBAL_DATA = {
    "checkedAt": "2026-12-27"
   },
   {
-   "id": "kling-45-action-2026",
-   "title": "Kling 4.5 Preview 액션 필름 챌린지",
-   "org": "Kling AI",
+   "id": "mvland-happyshrimp-2027",
+   "title": "MVLAND × HappyShrimp AI 뮤직비디오 공모 (중국)",
+   "org": "MVLAND",
    "orgType": "플랫폼",
-   "orgTier": "top",
-   "cat": "AI 필름",
-   "deadline": "2026-12-28",
-   "tz": "UTC+8",
+   "orgTier": "mid",
+   "cat": "음악·MV",
+   "deadline": "2027-01-05",
+   "tz": "UTC+8 추정",
    "recur": "once",
-   "cash": 25000,
+   "cash": 14000,
    "credit": 0,
-   "prizeText": "현금 총 $25,000 + 크레딧 (금상 $10,000 · 은상 3명 각 $5,000 · 동상 10명은 크레딧)",
-   "who": "전 세계 창작자 (거주지 기준 성인 · 팀 가능)",
+   "prizeText": "현금 총 10만 위안 — 프로 부문 금상 1.5만 · 은상 각 1만 · 동상 각 5천 / 신인 부문 금상 3,500위안 등 + 크레딧",
+   "who": "국적·거주지 제한 안내 없음 (18세 미만은 보호자 동의)",
    "whoType": "전세계 누구나",
    "fee": "free",
    "feeText": "참가비 안내 없음 (공고 확인 필요)",
-   "entry": "Kling AI 이벤트 페이지에서 제출",
+   "entry": "HappyShrimp로 곡, MVLAND로 영상 제작 후 SNS 게시·공식 페이지 제출",
    "career": "platform",
-   "bonus": [
-    "Kling 공식 이벤트"
-   ],
-   "note": "Kling 4.5 Preview로 격투·추격·스턴트·전투·재난 등 액션 영상을 만드는 공모. 마감은 공식 이벤트 탭의 남은 시간에서 계산한 값으로 한국시간 12/29 00:59 무렵. 총상금은 공식 표기, 등수별 금액은 외부 기사 기준. 세부 규정은 로그인 후 이벤트 페이지에서 확인.",
-   "url": "https://kling.ai/app/activity-zone",
+   "bonus": [],
+   "note": "영상의 80% 이상을 HappyWan으로 만든 30초 이상 AI 뮤직비디오. 공고는 중국어이고, 해외에서 상금을 받는 방법은 안내돼 있지 않습니다. 마감은 1/5 23:59이며 시간대 표기가 없습니다. 달러 금액은 대략 환산한 값.",
+   "url": "https://mvland.cn/activity/3",
    "tags": [
-    "고액",
-    "AI필름",
-    "마감임박"
+    "뮤직비디오",
+    "HappyWan",
+    "중국어공고"
    ],
    "verify": [
-    "prize",
+    "deadline",
     "fee"
    ],
-   "source": "manual",
-   "checkedAt": "2026-12-27"
+   "source": "manual"
   },
   {
    "id": "kling-45-animation-2026",
@@ -617,6 +766,97 @@ window.GLOBAL_DATA = {
    ],
    "source": "manual",
    "checkedAt": "2026-12-27"
+  },
+  {
+   "id": "athana-awards-s1-2027",
+   "title": "Athana Awards 시즌 1",
+   "org": "Athana",
+   "orgType": "플랫폼",
+   "orgTier": "small",
+   "cat": "숏폼·소셜",
+   "deadline": "2027-02-15",
+   "tz": "PT",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "현금 없음 — 조회수상·심사위원상 각 Athana Growth 1년 이용권 · 10편 1개월 이용권",
+   "who": "Athana 계정 보유자 (무료 계정 포함)",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "참가비 안내 없음",
+   "entry": "인스타그램 릴스 게시 후 공식 페이지에 링크와 파일 제출",
+   "career": "platform",
+   "bonus": [],
+   "note": "15~60초 AI 단편. 도구는 자유이고 1인 5편까지. 접수는 1/1에 열리고 2/15 23:59 PT(한국시간 2/16 16:59)에 닫힙니다. 릴스에 공식 배지와 지정 문구가 필요합니다.",
+   "url": "https://athana.ai/contests/athana-awards-season-1",
+   "tags": [
+    "도구자유",
+    "숏폼"
+   ],
+   "verify": [],
+   "source": "manual"
+  },
+  {
+   "id": "neec-u25-ai-2027",
+   "title": "U25 AI 이미지네이션 콘테스트 (일본)",
+   "org": "일본공학원전문학교",
+   "orgType": "플랫폼",
+   "orgTier": "small",
+   "cat": "이미지·아트",
+   "deadline": "2027-01-31",
+   "tz": "JST",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "아마존 기프트카드 — 그랑프리 20만 엔 · 준그랑프리 2명 각 5만 엔 · 심사위원상 2만 엔 · 우수상 4명 각 5천 엔",
+   "who": "2027-01-31 기준 만 25세 미만 (18세 미만은 보호자 동의)",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "무료",
+   "entry": "공식 응모 페이지에서 업로드",
+   "career": "platform",
+   "bonus": [],
+   "note": "'메이드·집사'를 주제로 생성 AI로 만든 오리지널 캐릭터 이미지 또는 5~30초 영상. 1인 1점, 미발표작만 가능합니다. 국적·거주지 조건은 공고에 없습니다. 마감 1/31 23:59.",
+   "url": "https://www.neec.ac.jp/project/contest/ai/2026/",
+   "tags": [
+    "만25세미만",
+    "캐릭터",
+    "일본"
+   ],
+   "verify": [],
+   "source": "manual"
+  },
+  {
+   "id": "clio-meta-nextgen-ai-2027",
+   "title": "Clio × Meta Next Generation AI Creative Award 2027",
+   "org": "Clio Awards × Meta",
+   "orgType": "플랫폼",
+   "orgTier": "top",
+   "cat": "AI 광고",
+   "deadline": "2027-02-19",
+   "tz": "EST",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "현금 없음 — Clio 특별상 · 뉴욕 시상식 항공·숙박(2인까지) · Muse by Clio 소개",
+   "who": "경력 5년 이하 광고·크리에이티브 종사자와 학생 (팀 가능)",
+   "whoType": "업계 한정",
+   "fee": "paid",
+   "feeText": "$15 (1/15까지) · 이후 $20",
+   "entry": "Clio 공식 페이지에서 출품",
+   "career": "platform",
+   "bonus": [
+    "뉴욕 시상식 초청"
+   ],
+   "note": "핵심 아이디어 하나를 여러 타깃용 영상·이미지·카피로 펼친 캠페인. Meta AI 도구를 하나 이상 의미 있게 쓰고, 작업 과정과 사용 도구를 밝혀야 합니다. 마감 2/19 23:59 EST(한국시간 2/20 13:59).",
+   "url": "https://info.clios.com/the-clio-and-meta-next-generation-ai-creative-award",
+   "tags": [
+    "참가비있음",
+    "광고",
+    "신인"
+   ],
+   "verify": [],
+   "source": "manual"
   },
   {
    "id": "bali-ai-film-festival-2027",
@@ -806,39 +1046,6 @@ window.GLOBAL_DATA = {
     "참가비있음",
     "사진",
     "단편"
-   ],
-   "verify": [],
-   "source": "manual",
-   "checkedAt": "2026-12-27"
-  },
-  {
-   "id": "hf-wcc-zephyr",
-   "title": "Higgsfield WCC Special: Zephyr",
-   "org": "Higgsfield",
-   "orgType": "플랫폼",
-   "orgTier": "top",
-   "cat": "AI 필름",
-   "deadline": "2026-12-28",
-   "tz": "UTC",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "크레딧 총 500,000 — 1등 150,000 · 2등 100,000 · 3등 70,000 · 장려상 5편 각 30,000 · 스타일상 30,000",
-   "who": "Higgsfield 계정 보유자 (무료 계정 포함, 나이 조건은 규정 확인)",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료 계정도 참가 가능 (생성 크레딧은 본인 부담)",
-   "entry": "Higgsfield 콘테스트 페이지에서 제출",
-   "career": "platform",
-   "bonus": [
-    "공식 세계관·캐릭터 제공"
-   ],
-   "note": "마감은 12/28 16:59 UTC(한국시간 12/29 01:59), 발표는 12/30. Zephyr 공식 캐릭터를 한 명 이상 등장시킨 60~180초 가로 영상(16:9 또는 21:9). AI 이미지·영상 생성은 모두 Higgsfield에서 해야 하고 1인 1편이며 마감 전 교체할 수 있습니다.",
-   "url": "https://higgsfield.ai/contests/wcc-special-zephyr",
-   "tags": [
-    "크레딧상금",
-    "AI필름",
-    "마감임박"
    ],
    "verify": [],
    "source": "manual",
