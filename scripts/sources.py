@@ -779,6 +779,10 @@ def fetch_aifilmcontests(max_items: int = 90) -> list[dict]:
             fee, fee_text = "paid", f"참가비 있음 · {price[:60]}"
 
         cash = parse_cash_usd(desc)
+        # 설명에 상금 없이 참가비만 있으면 그 금액이 잡힌다('$99 per work').
+        # 총상금이 $100 미만인 대회는 없으므로 참가비로 보고 버린다.
+        if cash and cash < 100:
+            cash = None
         slug = url.rstrip("/").split("/")[-1]
 
         out.append({
