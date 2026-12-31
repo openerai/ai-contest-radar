@@ -298,6 +298,16 @@
    "reason": "ended",
    "why": "공식 페이지: 2026-12-05 접수 마감",
    "cross": []
+  },
+  {
+   "id": "cartesianforms-2027",
+   "title": "CartesianForms: Architecture Reimagined (AI 건축 비주얼)",
+   "url": "https://paacademy.com/competitions/cartesianforms-architecture-reimagined",
+   "source": "manual",
+   "retiredAt": "2026-12-31",
+   "reason": "ended",
+   "why": "공식 페이지: 참가 등록 2026-12-28 마감 (기등록자만 1/4까지 제출)",
+   "cross": []
   }
  ]
 }

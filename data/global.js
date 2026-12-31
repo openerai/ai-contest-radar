@@ -2,19 +2,81 @@
    사람이 관리하는 값은 data/manual.*.json 에 넣고
    `python scripts/update_contests.py` 를 다시 실행하세요. */
 window.GLOBAL_DATA = {
- "generatedAt": "2026-12-30T01:25:44+00:00",
+ "generatedAt": "2026-12-31T01:25:54+00:00",
  "_meta": {
-  "autoCount": 82,
-  "finalCount": 125,
-  "manualCount": 66,
+  "autoCount": 79,
+  "finalCount": 124,
+  "manualCount": 70,
   "bySource": {
-   "manual": 46,
-   "aifilmcontests": 74,
+   "manual": 47,
+   "aifilmcontests": 72,
    "melies": 5
   },
   "warnings": []
  },
  "contests": [
+  {
+   "recur": "once",
+   "credit": 0,
+   "whoType": "전세계 누구나",
+   "bonus": [
+    "제작 중인 프로젝트에 최대 100,000크레딧 지원 가능",
+    "출품 수 제한 없음"
+   ],
+   "verify": [],
+   "id": "hf-animation-2027",
+   "title": "Higgsfield Animation Contest",
+   "org": "Higgsfield",
+   "orgType": "플랫폼",
+   "orgTier": "top",
+   "cat": "AI 필름",
+   "deadline": "2027-01-26",
+   "tz": "UTC",
+   "cash": 500000,
+   "prizeText": "현금 총 $500,000 — 1등 $150,000 · 2등 $75,000 · 3등 $55,000 · 관객상 $55,000 · 부문상 12편 각 $10,000 · 장려상 9편 각 $5,000",
+   "who": "전 세계 18세 이상 (제재 대상국 제외, 최대 4인 팀)",
+   "fee": "free",
+   "feeText": "무료 계정도 참가 가능 (생성 크레딧은 본인 부담)",
+   "entry": "YouTube·Instagram·X 공개 게시 후 Higgsfield 콘테스트 프로젝트에서 제출",
+   "career": "platform",
+   "note": "3~20분 애니메이션을 Higgsfield 콘테스트 프로젝트에서 제작하는 공모. 스타일·장르 자유, 16:9 또는 21:9. 기존 IP·실존 인물·기존 곡은 쓸 수 없습니다. 제출 창구는 1/15 22:00 UTC(한국시간 1/16 07:00)에 열리고 1/26 22:00 UTC(한국시간 1/27 07:00)에 닫힙니다.",
+   "url": "https://higgsfield.ai/contests/animation-contest",
+   "tags": [
+    "고액",
+    "애니메이션"
+   ],
+   "source": "manual"
+  },
+  {
+   "recur": "once",
+   "credit": 0,
+   "whoType": "전세계 누구나",
+   "bonus": [],
+   "verify": [],
+   "id": "cine-prague-ai-2027",
+   "title": "Cine Prague 2027 — AI 부문 (체코)",
+   "org": "Cine Prague",
+   "orgType": "영화제",
+   "orgTier": "small",
+   "cat": "AI 필름",
+   "deadline": "2027-08-18",
+   "tz": "현지",
+   "cash": 1000,
+   "prizeText": "영화제 전체 그랑프리 $1,000 1편 · 부문 수상은 트로피·증서",
+   "who": "전 세계 누구나 (체코 프리미어 필요)",
+   "fee": "paid",
+   "feeText": "3/18까지 $19, 이후 $188 (부문별, 환불 불가)",
+   "entry": "FilmFreeway 제출",
+   "career": "festival",
+   "note": "AI 단편·다큐·광고·뮤직비디오 4개 부문이 있고 각 5분 이하입니다. $1,000은 AI 부문 전용이 아니라 영화제 전체 그랑프리입니다. 3/18 조기 접수가 끝나면 참가비가 크게 오릅니다.",
+   "url": "https://filmfreeway.com/CinePrague",
+   "tags": [
+    "참가비있음",
+    "단편",
+    "체코"
+   ],
+   "source": "manual"
+  },
   {
    "id": "emergent-video-fest-2027",
    "title": "Richard Rawlings × Emergent AI Video Fest",
@@ -567,41 +629,6 @@ window.GLOBAL_DATA = {
    "checkedAt": "2026-12-29"
   },
   {
-   "id": "cartesianforms-2027",
-   "title": "CartesianForms: Architecture Reimagined (AI 건축 비주얼)",
-   "org": "PAACADEMY × FORMAS.AI",
-   "orgType": "플랫폼",
-   "orgTier": "mid",
-   "cat": "이미지·아트",
-   "deadline": "2027-01-04",
-   "tz": "UTC",
-   "recur": "once",
-   "cash": 5000,
-   "credit": 0,
-   "prizeText": "현금 풀 $5,000 + 이용권 등 (주최 측 표기 총 $120,000 상당)",
-   "who": "전 세계 18세 이상 (전문가·학생 부문, 5인 이하 팀 가능)",
-   "whoType": "전세계 누구나",
-   "fee": "paid",
-   "feeText": "1인당 $20 (환불 불가)",
-   "entry": "참가 등록 후 FORMAS AI 보드와 이미지·영상 제출",
-   "career": "platform",
-   "bonus": [
-    "OpenAI 후원"
-   ],
-   "note": "★ 참가 등록은 12/28에 먼저 닫힙니다. 건축 비주얼 3~5점과 약 12초 영상이 필요합니다. 총 $120,000은 대부분 현금이 아닌 이용권·혜택 가치입니다. 제출 마감 1/4 23:59 UTC(한국시간 1/5 08:59).",
-   "url": "https://paacademy.com/competitions/cartesianforms-architecture-reimagined",
-   "tags": [
-    "건축",
-    "참가비있음",
-    "등록마감주의"
-   ],
-   "verify": [
-    "prize"
-   ],
-   "source": "manual",
-   "checkedAt": "2026-12-29"
-  },
-  {
    "id": "youcam-muse-mv-2027",
    "title": "YouCam Muse AI 뮤직비디오 챌린지",
    "org": "Perfect Corp.",
@@ -731,42 +758,6 @@ window.GLOBAL_DATA = {
    ],
    "verify": [
     "deadline",
-    "fee"
-   ],
-   "source": "manual",
-   "checkedAt": "2026-12-29"
-  },
-  {
-   "id": "kling-45-animation-2026",
-   "title": "Kling 4.5 Preview 애니메이션 챌린지",
-   "org": "Kling AI",
-   "orgType": "플랫폼",
-   "orgTier": "top",
-   "cat": "AI 필름",
-   "deadline": "2026-12-30",
-   "tz": "UTC+8",
-   "recur": "once",
-   "cash": 47000,
-   "credit": 0,
-   "prizeText": "현금 총 $47,000 (등수별 금액은 공고 확인)",
-   "who": "전 세계 창작자",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "참가비 안내 없음 (공고 확인 필요)",
-   "entry": "Kling AI 이벤트 페이지에서 제출",
-   "career": "platform",
-   "bonus": [
-    "Kling 공식 이벤트"
-   ],
-   "note": "Kling 4.5 Preview로 만든 애니메이션 공모. 마감은 공식 이벤트 탭의 남은 시간에서 계산한 값으로 한국시간 12/31 00:59 무렵. 세부 규정은 로그인 후 이벤트 페이지에서 확인.",
-   "url": "https://kling.ai/app/activity-zone",
-   "tags": [
-    "고액",
-    "애니메이션",
-    "마감임박"
-   ],
-   "verify": [
-    "prize",
     "fee"
    ],
    "source": "manual",
@@ -1196,6 +1187,69 @@ window.GLOBAL_DATA = {
    "checkedAt": "2026-12-29"
   },
   {
+   "recur": "once",
+   "credit": 0,
+   "whoType": "전세계 누구나",
+   "bonus": [],
+   "verify": [
+    "fee"
+   ],
+   "id": "ai-for-good-film-2027",
+   "title": "AI for Good Film Festival 2027 (UN ITU)",
+   "org": "ITU · AI for Good",
+   "orgType": "영화제",
+   "orgTier": "major",
+   "cat": "AI 필름",
+   "deadline": "2027-05-01",
+   "tz": "CEST",
+   "cash": 0,
+   "prizeText": "현금 없음 — 결선작 서밋 초청(연사 패스)·상영, 수상작 트로피",
+   "who": "전 세계 창작자 (팀당 1편)",
+   "fee": "free",
+   "feeText": "참가비 안내 없음",
+   "entry": "1/15부터 공식 사이트에서 다운로드 링크로 제출",
+   "career": "festival",
+   "note": "접수는 1/15에 열립니다. AI가 제작 과정의 핵심이어야 하고(전부 AI일 필요는 없음), 2026-09-01~2027-05-01에 완성한 1~10분 작품이어야 합니다. 영어가 아니면 영어 자막 필요. 마감 5/1 23:59 CEST(한국시간 5/2 06:59).",
+   "url": "https://aiforgood.itu.int/ai-for-good-film-festival/",
+   "tags": [
+    "UN",
+    "단편"
+   ],
+   "source": "manual"
+  },
+  {
+   "recur": "once",
+   "credit": 0,
+   "whoType": "전세계 누구나",
+   "bonus": [],
+   "verify": [
+    "prize"
+   ],
+   "id": "upstream-ai-short-2027",
+   "title": "Upstream AI Short Film Festival 2027 (에스토니아)",
+   "org": "Upstream",
+   "orgType": "영화제",
+   "orgTier": "small",
+   "cat": "AI 필름",
+   "deadline": "2027-07-01",
+   "tz": "현지",
+   "cash": 0,
+   "prizeText": "상금 정보는 공고 확인",
+   "who": "전 세계 창작자 (러시아·벨라루스 제외, 에스토니아 프리미어 필요)",
+   "fee": "paid",
+   "feeText": "1/1까지 무료, 5/1까지 €7, 7/1까지 €15",
+   "entry": "Festhome 제출",
+   "career": "festival",
+   "note": "AI를 주된 도구로 쓴 15분 이하 16:9 단편. 광고와 순수 뮤직비디오는 받지 않습니다. 영어·에스토니아어가 아니면 자막을 영상에 넣어야 합니다. 행사는 2027년 8월 13~15일 탈린.",
+   "url": "https://filmmakers.festhome.com/festival/upstream-ai-short-film-festival",
+   "tags": [
+    "조기무료",
+    "단편",
+    "에스토니아"
+   ],
+   "source": "manual"
+  },
+  {
    "orgType": "플랫폼",
    "whoType": "전세계 누구나",
    "recur": "once",
@@ -1238,7 +1292,7 @@ window.GLOBAL_DATA = {
    "orgType": "플랫폼",
    "orgTier": "mid",
    "cat": "숏폼·소셜",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-14",
    "tz": "UTC-8",
    "recur": "once",
    "cash": null,
@@ -1253,11 +1307,12 @@ window.GLOBAL_DATA = {
    "bonus": [
     "선착순 크레딧"
    ],
-   "note": "2분 이상 영상으로 70% 이상을 Flova Agent의 HappyWan으로 제작하고 지정 로고를 넣어야 합니다. 대상은 조건부라 실제로 지급되지 않을 수 있습니다. 마감 12/31 23:59 UTC-8(한국시간 1/1 16:59).",
+   "note": "2분 이상 영상으로 70% 이상을 Flova Agent의 HappyWan으로 제작하고 지정 로고를 넣어야 합니다. 대상은 조건부라 실제로 지급되지 않을 수 있습니다. 원래 12/31이던 마감이 공식 페이지에서 1/14로 바뀌었습니다. 마감 1/14 23:59 UTC-8(한국시간 1/15 16:59).",
    "url": "https://www.flova.ai/en/activity/flova-happywan-aliyun-video-creation/",
    "tags": [
     "조건부상금",
-    "해시태그응모"
+    "해시태그응모",
+    "마감연장"
    ],
    "verify": [
     "prize"
@@ -1297,39 +1352,6 @@ window.GLOBAL_DATA = {
    "verify": [
     "deadline",
     "prize"
-   ],
-   "source": "manual",
-   "checkedAt": "2026-12-29"
-  },
-  {
-   "id": "kling-holiday-sparks-11",
-   "title": "Kling Holiday Sparks #11: Glamorous Christmas",
-   "org": "Kling AI",
-   "orgType": "플랫폼",
-   "orgTier": "top",
-   "cat": "숏폼·소셜",
-   "deadline": "2026-12-30",
-   "tz": "UTC+8",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "크레딧 보상 (수량은 공고 확인)",
-   "who": "Kling 이용자",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "참가비 안내 없음 (공고 확인 필요)",
-   "entry": "Kling AI 이벤트 페이지에서 제출",
-   "career": "platform",
-   "bonus": [],
-   "note": "크리스마스 스타일링을 주제로 한 소규모 크레딧 챌린지. 마감은 공식 이벤트 탭의 남은 시간에서 계산한 값으로 한국시간 12/31 00:59 무렵.",
-   "url": "https://kling.ai/app/activity-zone",
-   "tags": [
-    "크레딧상금",
-    "크리스마스"
-   ],
-   "verify": [
-    "prize",
-    "fee"
    ],
    "source": "manual",
    "checkedAt": "2026-12-29"
@@ -1547,33 +1569,6 @@ window.GLOBAL_DATA = {
     "deadline"
    ],
    "source": "manual",
-   "checkedAt": "2026-12-29"
-  },
-  {
-   "id": "afc-dobogo-ai-series-awards-2027",
-   "title": "Dobogó AI Series Awards 2027",
-   "org": "Fanaai, Inc. (Dobogó)",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "앱·개발",
-   "deadline": "2026-12-30",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 30000,
-   "credit": 0,
-   "prizeText": "현금 약 $30,000",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "$30,000 prize pool for AI-made drama series — one of the larger episodic-AI purses out there. Submit a pilot episode (4+ min per episode, 16:9, 1080p+) and synopsis in any of nine genres; any AI tool, any language. Entries go through preliminary, main (30 teams) and final (12 teams) rounds, with every entry premiering on the Dobogó app on Jan 4, 2027 — viewer likes count for 60–70% of the score, p",
-   "url": "https://studio.dobogo.app/awards/",
-   "tags": [],
-   "verify": [],
-   "source": "aifilmcontests",
    "checkedAt": "2026-12-29"
   },
   {
@@ -1974,35 +1969,6 @@ window.GLOBAL_DATA = {
    "bonus": [],
    "note": "A São Paulo short-film festival that added a dedicated AI Narrative Short category — low-cost entry ($9–11) for films under 40 minutes built with AI-generated scripts, AI-assisted editing, or AI-generated VFX. Open worldwide to films completed after January 1, 2020, in any language with English, Spanish, or Portuguese subtitles. Multiple entries allowed, each with a separate fee. In-person festiva",
    "url": "https://filmfreeway.com/shortwayfestival",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests",
-   "checkedAt": "2026-12-29"
-  },
-  {
-   "id": "afc-metamorph-tapnow-winter-2027",
-   "title": "MetaMorph x TapNow — Winter Activation",
-   "org": "MetaMorph × TapNow",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 필름",
-   "deadline": "2026-12-30",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "Second of four free seasonal AI filmmaking competitions leading to the MetaMorph AI Award 2027; at least 50% of each film must be generated with TapNow on a public canvas.",
-   "url": "https://filmfreeway.com/MetaMorphxTapNow",
    "tags": [],
    "verify": [
     "prize"

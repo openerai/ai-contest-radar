@@ -2396,7 +2396,7 @@
    "deadlineEvidence": "inside a contest project, non-commercial (OWL-NC-1.0). Deadline: December 29, 01:59 KST (December 28, 16:59 UTC). Prize pool: 500",
    "confidence": "medium",
    "cashUsd": 0,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "higgsfield-how-i-earned-17-rp-and-finished-a-72-",
     "title": "How I Earned 17 RP and Finished a 72-Second Contest Film for 2.5 Credits",
@@ -2438,7 +2438,7 @@
    "deadlineEvidence": "JSON-LD Event.endDate",
    "confidence": "high",
    "cashUsd": 500000,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "higgsfield-animation-contest",
     "title": "Animation Contest: $500,000 Prize Pool | Higgsfield",
@@ -2969,7 +2969,7 @@
    "deadlineEvidence": "f 3k Buzz. Maximum 2 LoRAs may be used, one of which must be mine. The contest runs until December 27, 2:00 PM UTC. 👍 2 0 1 2 3 4",
    "confidence": "medium",
    "cashUsd": 0,
-   "status": "new",
+   "status": "done",
    "draft": {
     "id": "civitai-contest-for-3k-buzz-the-image-with-the-h",
     "title": "Contest for 3k Buzz. The image with the highest number of reactions. | Civitai",
@@ -3011,7 +3011,7 @@
    "deadlineEvidence": "Kling 4.5 Preview Animation Challenge bring your own animated creations to life! 14 hours before deadline $47,000 USD Cash Prize Pool 58263",
    "confidence": "none",
    "cashUsd": 47000,
-   "status": "new",
+   "status": "done",
    "via": "render",
    "draft": {
     "id": "kling-ai-activity-zone",
@@ -3053,7 +3053,7 @@
    "deadlineEvidence": "Holiday Sparks #11: Glamorous Christmas Bring Your Christmas Glam to Life! 14 hours before deadline Credits 17689",
    "confidence": "none",
    "cashUsd": 0,
-   "status": "new",
+   "status": "done",
    "via": "render",
    "draft": {
     "id": "kling-ai-activity-zone",
