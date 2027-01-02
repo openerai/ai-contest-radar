@@ -2,19 +2,83 @@
    사람이 관리하는 값은 data/manual.*.json 에 넣고
    `python scripts/update_contests.py` 를 다시 실행하세요. */
 window.GLOBAL_DATA = {
- "generatedAt": "2027-01-01T01:25:39+00:00",
+ "generatedAt": "2027-01-02T01:26:24+00:00",
  "_meta": {
-  "autoCount": 72,
-  "finalCount": 118,
-  "manualCount": 73,
+  "autoCount": 71,
+  "finalCount": 119,
+  "manualCount": 77,
   "bySource": {
-   "manual": 46,
-   "aifilmcontests": 67,
+   "manual": 50,
+   "aifilmcontests": 64,
    "melies": 5
   },
   "warnings": []
  },
  "contests": [
+  {
+   "recur": "once",
+   "credit": 0,
+   "whoType": "전세계 누구나",
+   "bonus": [
+    "Kling NEXTGEN 제작 지원 기회"
+   ],
+   "verify": [],
+   "id": "seko-kling-animation-2027",
+   "title": "Kling 오리지널 애니메이션 공모 — Seko 트랙 (중국)",
+   "org": "Seko(SenseTime) × Kling AI",
+   "tz": "UTC+8 추정",
+   "cash": 42000,
+   "prizeText": "현금 총 30만 위안(약 $42,000) + 30만 포인트 — 1등 5만 · 3편 각 2만 · 5편 각 1만 · 16편 각 5천 · 30편 각 2천 위안",
+   "who": "개인 또는 5인 이하 팀 (국가 조건 안내 없음, 16세 이상 권장)",
+   "entry": "SNS 3곳 이상 게시 후 Seko 이벤트 페이지에서 제출",
+   "note": "Seko에서 Kling 4.5 Preview로 만든 2~10분 오리지널 애니메이션 첫 화(1080p 이상). 기존 IP의 2차 창작은 안 됩니다. 해외 SNS 게시도 인정합니다. 공고가 중국어입니다. 마감 1/15 23:59(중국 시간이면 한국시간 1/16 00:59). 달러 금액은 대략 환산한 값.",
+   "url": "https://seko.sensetime.com/activity/2135657359904649217",
+   "tags": [
+    "Kling",
+    "애니메이션",
+    "중국어"
+   ],
+   "orgType": "플랫폼",
+   "orgTier": "major",
+   "cat": "AI 필름",
+   "deadline": "2027-01-15",
+   "fee": "free",
+   "feeText": "참가비 안내 없음 (생성 비용은 공고 확인)",
+   "career": "platform",
+   "source": "manual"
+  },
+  {
+   "recur": "once",
+   "credit": 0,
+   "whoType": "전세계 누구나",
+   "bonus": [
+    "Kling NEXTGEN 제작 지원 기회"
+   ],
+   "verify": [],
+   "id": "nadou-kling-animation-2027",
+   "title": "Kling 오리지널 애니메이션 공모 — Nadou Pro 트랙 (중국)",
+   "org": "Nadou Pro(iQIYI) × Kling AI",
+   "tz": "UTC+8 추정",
+   "cash": 28000,
+   "prizeText": "트랙 상금 20만 위안(약 $28,000) — 1등 6만 · 2등 3편 각 3만 · 3등 5편 각 1만 위안",
+   "who": "모든 창작자 (국가 조건 안내 없음)",
+   "entry": "Nadou Pro에서 참가 신청 후 작품 등록, 지정 SNS 3곳 이상 게시",
+   "note": "Kling 4.5 Preview와 Nadou Pro로 만든 2~10분 오리지널 애니메이션(1080p 이상, 미공개작). 공고와 플랫폼이 중국어입니다. 마감 1/15, 시각과 시간대는 공고에 없습니다. 달러 금액은 대략 환산한 값.",
+   "url": "https://nadoupro.iqiyi.com/hub/work/2854",
+   "tags": [
+    "Kling",
+    "애니메이션",
+    "중국어"
+   ],
+   "orgType": "플랫폼",
+   "orgTier": "major",
+   "cat": "AI 필름",
+   "deadline": "2027-01-15",
+   "fee": "free",
+   "feeText": "참가비 안내 없음 (생성 비용은 공고 확인)",
+   "career": "platform",
+   "source": "manual"
+  },
   {
    "recur": "once",
    "credit": 0,
@@ -466,6 +530,40 @@ window.GLOBAL_DATA = {
    "checkedAt": "2026-12-31"
   },
   {
+   "recur": "once",
+   "credit": 0,
+   "whoType": "전세계 누구나",
+   "bonus": [
+    "99m 대형 스크린 전시"
+   ],
+   "verify": [
+    "fee"
+   ],
+   "id": "tapnow-dinosaur-age-2027",
+   "title": "DINOSAUR AGE: AI 몰입형 영상 작가 공모 (상하이)",
+   "org": "Hero Dome × TapNow",
+   "orgType": "플랫폼",
+   "orgTier": "mid",
+   "cat": "AI 필름",
+   "deadline": "2027-01-07",
+   "tz": "UTC+8",
+   "cash": 64000,
+   "prizeText": "전속 작가상 20만 위안(약 $28,000, 미선정 가능) · 커미션 12만·8만 위안 · 부문상 2개 각 3만 위안 · 결선 20~25팀 제작비 각 2만 위안",
+   "who": "전 세계 창작자 (국적·거주지 무관)",
+   "fee": "free",
+   "feeText": "참가비 안내 없음",
+   "entry": "포트폴리오·대표작 1~3편·3면 스크린 기획안을 신청서로 제출",
+   "career": "festival",
+   "note": "공룡 시대를 주제로 한 99m 대형 스크린용 영상 공모. 1차는 포트폴리오와 기획안만 내고, 통과하면 데모와 약 5분짜리 본편을 만듭니다. AI 분량의 80% 이상은 TapNow로 제작. 심사·전시 때 팀 대표 또는 대리인이 상하이에 가야 합니다. 1차 마감 1/7 23:59 베이징 시간(한국시간 1/8 00:59).",
+   "url": "https://app.tapnow.ai/event/86",
+   "tags": [
+    "고액",
+    "현장참석필요",
+    "마감임박"
+   ],
+   "source": "manual"
+  },
+  {
    "id": "tapnow-kling-animation-2027",
    "title": "Kling 오리지널 애니메이션 공모 — TapNow 트랙",
    "org": "TapNow × Kling AI",
@@ -702,6 +800,36 @@ window.GLOBAL_DATA = {
    ],
    "source": "manual",
    "checkedAt": "2026-12-31"
+  },
+  {
+   "recur": "once",
+   "credit": 0,
+   "whoType": "전세계 누구나",
+   "bonus": [],
+   "verify": [],
+   "id": "ai-shorts-london-2027",
+   "title": "AI Shorts London Film Festival 2027",
+   "org": "AI Shorts London",
+   "orgType": "영화제",
+   "orgTier": "small",
+   "cat": "AI 필름",
+   "deadline": "2027-01-21",
+   "tz": "현지",
+   "cash": 0,
+   "prizeText": "현금 안내 없음 — 작품상·감독상·AI 활용상 등 9개 부문",
+   "who": "장르 제한 없음 (국가 조건 안내 없음)",
+   "fee": "paid",
+   "feeText": "부문당 $17",
+   "entry": "FilmFreeway 제출",
+   "career": "festival",
+   "note": "2025-01-01 이후 완성한 40분 이하 작품. 각본·영상·음성·음악·편집 중 하나에 AI가 뚜렷하게 쓰여야 하고, 사용한 AI 도구를 모두 크레딧에 적어야 합니다. 영어 대사 또는 영어 자막 필요. 상영은 2/7 런던.",
+   "url": "https://filmfreeway.com/AIShortsLondonFilmFestival",
+   "tags": [
+    "참가비있음",
+    "단편",
+    "영국"
+   ],
+   "source": "manual"
   },
   {
    "orgType": "플랫폼",
@@ -1124,38 +1252,6 @@ window.GLOBAL_DATA = {
    "checkedAt": "2026-12-31"
   },
   {
-   "id": "xelta-global-2026",
-   "title": "Xelta AI Global Creator Challenge 2026",
-   "org": "Xelta AI",
-   "orgType": "플랫폼",
-   "orgTier": "small",
-   "cat": "AI 필름",
-   "deadline": "2027-01-01",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "iPhone 18 Pro",
-   "who": "전 세계 창작자",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "참가비 안내 없음",
-   "entry": "SNS 공개 게시 후 제출 폼에 링크 등록",
-   "career": "platform",
-   "bonus": [
-    "사용 도구 자유"
-   ],
-   "note": "어떤 AI 도구로든 만든 30초~5분 영상(1080p 이상). Xelta 로고와 지정 인트로를 넣어야 합니다. 마감 시간대는 공고에 없습니다.",
-   "url": "https://xelta.ai/contest",
-   "tags": [
-    "현물상금",
-    "도구자유"
-   ],
-   "verify": [],
-   "source": "manual",
-   "checkedAt": "2026-12-31"
-  },
-  {
    "recur": "once",
    "credit": 0,
    "whoType": "전세계 누구나",
@@ -1287,6 +1383,40 @@ window.GLOBAL_DATA = {
    ],
    "verify": [
     "prize"
+   ],
+   "source": "manual",
+   "checkedAt": "2026-12-31"
+  },
+  {
+   "id": "xelta-global-2026",
+   "title": "Xelta AI Global Creator Challenge 2026",
+   "org": "Xelta AI",
+   "orgType": "플랫폼",
+   "orgTier": "small",
+   "cat": "AI 필름",
+   "deadline": "2027-01-31",
+   "tz": "현지",
+   "recur": "once",
+   "cash": 0,
+   "credit": 0,
+   "prizeText": "iPhone 18 Pro",
+   "who": "전 세계 창작자",
+   "whoType": "전세계 누구나",
+   "fee": "free",
+   "feeText": "참가비 안내 없음",
+   "entry": "SNS 공개 게시 후 제출 폼에 링크 등록",
+   "career": "platform",
+   "bonus": [
+    "사용 도구 자유"
+   ],
+   "note": "어떤 AI 도구로든 만든 30초~5분 영상(1080p 이상). Xelta 로고와 지정 인트로를 넣어야 합니다. 공식 페이지 상단은 마감을 1/31로 안내하지만 아래쪽 일정에는 1/1이 그대로 남아 있습니다. 응모 전에 확인하세요. 시간대는 공고에 없습니다.",
+   "url": "https://xelta.ai/contest",
+   "tags": [
+    "현물상금",
+    "도구자유"
+   ],
+   "verify": [
+    "deadline"
    ],
    "source": "manual",
    "checkedAt": "2026-12-31"
@@ -1772,38 +1902,6 @@ window.GLOBAL_DATA = {
    "checkedAt": "2026-12-31"
   },
   {
-   "id": "afc-omni-tokyo-2027",
-   "title": "OMNI International AI Film Festival — Tokyo 2027 (First Edition)",
-   "org": "OMNI International AI Film Festival",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 광고",
-   "deadline": "2027-01-01",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "Tokyo's first OMNI AI film festival: a one-day screening, awards ceremony and talks for AI-made short films, animation and 30-second commercials at Digital Hollywood University's Surugadai Hall on January 16, 2027, judged by a jury including film director Shusuke Kaneko. Free to enter via FilmFreeway; English subtitles required for films with dialogue.",
-   "url": "https://www.omnitokyo.com/2027/",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests",
-   "alsoFrom": [
-    "aifilmcontests"
-   ],
-   "checkedAt": "2026-12-31"
-  },
-  {
    "id": "afc-omni-errata-2027",
    "title": "OMNI: ERRATA 2027",
    "org": "OMNI International AI Film Festival",
@@ -2091,35 +2189,6 @@ window.GLOBAL_DATA = {
    "bonus": [],
    "note": "A tight, low-fee format built for fast AI shorts: 5 minutes or under, judged across 9 categories including a dedicated Best Use of AI award. Screens at Green Screen Studios in Saint Paul, Minnesota on January 31, 2027 — one of the cheapest entry fees on the circuit.",
    "url": "https://filmfreeway.com/5-MinuteAIShorts",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests",
-   "checkedAt": "2026-12-31"
-  },
-  {
-   "id": "afc-indian-pixels-ai-film-festival-2027",
-   "title": "Indian Pixels AI Film Festival 2027",
-   "org": "Indian Pixels",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 필름",
-   "deadline": "2027-01-15",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "free",
-   "feeText": "무료",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "Free to enter, ₹2,30,000 in total prizes — one of the few AI film contests built specifically for Indian creators. Theme: 'Stories of India.' Residents of India aged 18+ (minors with guardian consent) can submit up to 3 films, 1–3 minutes long, made with any AI tool — Indian Pixels itself offers Veo 3, Kling, Seedance, Wan, Runway and Suno music among 200+ models. Submit via YouTube link and form;",
-   "url": "https://www.indianpixels.com/ai-film-festival",
    "tags": [],
    "verify": [
     "prize"
@@ -2686,34 +2755,6 @@ window.GLOBAL_DATA = {
    ],
    "source": "aifilmcontests",
    "checkedAt": "2026-12-31"
-  },
-  {
-   "id": "afc-waiff-mumbai-2027",
-   "title": "WAIFF Mumbai 2027 — World AI Film Festival India",
-   "org": "World AI Film Festival (WAIFF) / Optimuss Exhibitions",
-   "orgType": "영화제",
-   "orgTier": "mid",
-   "cat": "AI 필름",
-   "deadline": "2027-02-25",
-   "tz": "현지",
-   "recur": "once",
-   "cash": 0,
-   "credit": 0,
-   "prizeText": "상금 정보는 공고 확인",
-   "who": "전 세계 창작자 누구나",
-   "whoType": "전세계 누구나",
-   "fee": "paid",
-   "feeText": "참가비 있음 · INR 6,000 (by Jan 31, 2027); INR 8,700 (Feb 1-15, 2027); INR",
-   "entry": "영화제 폼 제출",
-   "career": "festival",
-   "bonus": [],
-   "note": "India's national edition of the World AI Film Festival, held in Mumbai. Open to filmmakers, digital artists, directors, producers and emerging talents from across India, including the Indian diaspora. Six competition categories celebrate AI-assisted audiovisual storytelling; five works selected by the Indian jury advance to WAIFF Cannes 2027.",
-   "url": "https://worldaifilmfestival.com/mumbai/",
-   "tags": [],
-   "verify": [
-    "prize"
-   ],
-   "source": "aifilmcontests"
   },
   {
    "id": "afc-genflick-ai-film-festival-2027",
